@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T01:13:07Z",
+ "generated": "2026-11-29T10:12:03Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1808,
  "counts": {
-  "red": 16,
+  "red": 14,
   "orange": 34,
-  "green": 28
+  "green": 27
  },
  "sources": [
   {
@@ -56,7 +56,7 @@
    "ransomware": 1,
    "epss_high": 2,
    "epss_known": 42,
-   "news": 34
+   "news": 31
   },
   "timeline": [
    {
@@ -284,11 +284,6 @@
     "n": 2
    },
    {
-    "id": "CWE-636",
-    "name": "",
-    "n": 2
-   },
-   {
     "id": "CWE-91",
     "name": "",
     "n": 2
@@ -296,6 +291,11 @@
    {
     "id": "CWE-918",
     "name": "Server-side request forgery",
+    "n": 2
+   },
+   {
+    "id": "CWE-636",
+    "name": "",
     "n": 2
    },
    {
@@ -348,7 +348,7 @@
    },
    {
     "name": "Exploited in the wild",
-    "n": 2
+    "n": 1
    },
    {
     "name": "Data breach",
@@ -409,16 +409,6 @@
   ],
   "news_cves": [
    {
-    "cve": "CVE-2026-136716",
-    "n": 2,
-    "kev": true
-   },
-   {
-    "cve": "CVE-2026-132165",
-    "n": 1,
-    "kev": true
-   },
-   {
     "cve": "CVE-2026-120705",
     "n": 1,
     "kev": true
@@ -429,7 +419,7 @@
     "kev": true
    },
    {
-    "cve": "CVE-2026-133275",
+    "cve": "CVE-2026-136716",
     "n": 1,
     "kev": true
    },
@@ -446,7 +436,7 @@
    },
    {
     "name": "The Hacker News",
-    "n": 14
+    "n": 11
    },
    {
     "name": "The Record",
@@ -702,10 +692,6 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
     },
     {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
-    },
-    {
      "label": "CISA advisories",
      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
     }
@@ -795,68 +781,6 @@
    "ai": {
     "what": "Research survey and data collection platform",
     "summary": "Someone with no login can run commands on the server by abusing a public survey link and data import. Research teams and administrators running REDCap should apply the fix quickly."
-   }
-  },
-  {
-   "id": "CVE-2026-132165",
-   "type": "vuln",
-   "title": "Drupal Core Remote Code Execution Vulnerability",
-   "cve": "CVE-2026-132165",
-   "vendor": "Drupal",
-   "product": "Core",
-   "date": "2026-11-24",
-   "summary": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-11-27",
-   "epss": 0.13979,
-   "cvss": {
-    "score": 8.1,
-    "version": "3.1",
-    "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "by": "CISA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
-    },
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
-    }
-   ],
-   "cwes": [
-    "CWE-636"
-   ],
-   "score": 73,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 14% chance of exploitation in 30 days",
-     "points": 3
-    },
-    {
-     "label": "CVSS 8.1 high severity",
-     "points": 5
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    },
-    {
-     "label": "In the news this week",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Content management system for websites",
-    "summary": "Attackers can take over an existing site or run code via the installer page, sometimes by reinstalling the software. Site owners should block public access to the installer and update."
    }
   },
   {
@@ -1290,6 +1214,60 @@
    }
   },
   {
+   "id": "CVE-2026-132165",
+   "type": "vuln",
+   "title": "Drupal Core Remote Code Execution Vulnerability",
+   "cve": "CVE-2026-132165",
+   "vendor": "Drupal",
+   "product": "Core",
+   "date": "2026-11-24",
+   "summary": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-11-27",
+   "epss": 0.13979,
+   "cvss": {
+    "score": 8.1,
+    "version": "3.1",
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "by": "CISA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
+    }
+   ],
+   "cwes": [
+    "CWE-636"
+   ],
+   "score": 68,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 14% chance of exploitation in 30 days",
+     "points": 3
+    },
+    {
+     "label": "CVSS 8.1 high severity",
+     "points": 5
+    },
+    {
+     "label": "Added in the last 7 days",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Content management system for websites",
+    "summary": "Attackers can take over an existing site or run code via the installer page, sometimes by reinstalling the software. Site owners should block public access to the installer and update."
+   }
+  },
+  {
    "id": "CVE-2026-115731",
    "type": "vuln",
    "title": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
@@ -1659,64 +1637,6 @@
    }
   },
   {
-   "id": "CVE-2026-133275",
-   "type": "vuln",
-   "title": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
-   "cve": "CVE-2026-133275",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "date": "2026-11-25",
-   "summary": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-11-28",
-   "epss": 0.00903,
-   "cvss": {
-    "score": 5.3,
-    "version": "3.1",
-    "severity": "MEDIUM",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275"
-    },
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
-    }
-   ],
-   "cwes": [
-    "CWE-434"
-   ],
-   "score": 65,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 1% chance of exploitation in 30 days",
-     "points": 0
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    },
-    {
-     "label": "In the news this week",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Business phone and collaboration server software",
-    "summary": "Weak file checks in the conferencing part let an outsider with no login upload any type of file to the server. This could allow malware to be planted; IT staff running these systems should patch."
-   }
-  },
-  {
    "id": "CVE-2026-132224",
    "type": "vuln",
    "title": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
@@ -1981,54 +1901,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-   "type": "news",
-   "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-   "date": "2026-11-26",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [
-    "CVE-2026-132165",
-    "CVE-2026-136716"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
-    }
-   ],
-   "signals": [
-    "Exploited in the wild"
-   ],
-   "actors": [],
-   "score": 60,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Exploited in the wild in the headline",
-     "points": 20
-    },
-    {
-     "label": "Mentions exploited CVE-2026-132165",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Drupal warned of a highly critical Drupal core flaw, CVE-2026-136716, already exploited in the wild to take over sites. It is linked to CVE-2026-132165 and concerns remaining vulnerable installation states.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
    "id": "CVE-2026-133324",
    "type": "vuln",
    "title": "Mitel MiCollab Not Failing Securely Vulnerability",
@@ -2076,6 +1948,56 @@
    "ai": {
     "what": "Business phone and collaboration server software",
     "summary": "A flaw in the meeting and conferencing part lets an outsider with no login bypass security checks and perform unauthorised actions. IT staff running office phone and meeting systems should patch."
+   }
+  },
+  {
+   "id": "CVE-2026-133275",
+   "type": "vuln",
+   "title": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "cve": "CVE-2026-133275",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "date": "2026-11-25",
+   "summary": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-11-28",
+   "epss": 0.00903,
+   "cvss": {
+    "score": 5.3,
+    "version": "3.1",
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275"
+    }
+   ],
+   "cwes": [
+    "CWE-434"
+   ],
+   "score": 60,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 1% chance of exploitation in 30 days",
+     "points": 0
+    },
+    {
+     "label": "Added in the last 7 days",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Business phone and collaboration server software",
+    "summary": "Weak file checks in the conferencing part let an outsider with no login upload any type of file to the server. This could allow malware to be planted; IT staff running these systems should patch."
    }
   },
   {
@@ -2988,47 +2910,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-   "type": "news",
-   "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-   "date": "2026-11-26",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [
-    "CVE-2026-133275"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 40,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Mentions exploited CVE-2026-133275",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "CISA added 10 flaws to its KEV catalog, including five Mitel MiCollab vulnerabilities disclosed the previous week, indicating active exploitation. Products from Juniper, Vates, and Danfoss are also affected.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
    "id": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
    "type": "news",
    "title": "College Board confirms data breach after unauthorized password changes",
@@ -3902,41 +3783,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-   "type": "news",
-   "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-   "date": "2026-11-26",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Researchers found 13 malicious NuGet packages posing as WinUI 3 and WPF button controls and disguised as take-home job assessments. They target Windows .NET developers, and building or running the projects triggers the malicious behaviour.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
    "type": "news",
    "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
@@ -4083,8 +3929,8 @@
  ],
  "geo": {
   "window_days": 30,
-  "total": 1115,
-  "located": 946,
+  "total": 1113,
+  "located": 945,
   "countries": [
    {
     "cc": "US",
@@ -4110,7 +3956,7 @@
      },
      {
       "name": "Professional Services",
-      "n": 66
+      "n": 67
      },
      {
       "name": "Manufacturing",
@@ -4503,38 +4349,6 @@
     ]
    },
    {
-    "cc": "MY",
-    "n": 11,
-    "groups": [
-     {
-      "name": "qilin",
-      "n": 2
-     },
-     {
-      "name": "braincipher",
-      "n": 1
-     },
-     {
-      "name": "medusalocker",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 4
-     },
-     {
-      "name": "Government & Defense",
-      "n": 2
-     },
-     {
-      "name": "Other",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "AU",
     "n": 10,
     "groups": [
@@ -4626,6 +4440,38 @@
      },
      {
       "name": "Healthcare",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "MY",
+    "n": 10,
+    "groups": [
+     {
+      "name": "qilin",
+      "n": 2
+     },
+     {
+      "name": "braincipher",
+      "n": 1
+     },
+     {
+      "name": "medusalocker",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 4
+     },
+     {
+      "name": "Government & Defense",
+      "n": 2
+     },
+     {
+      "name": "Other",
       "n": 1
      }
     ]
@@ -6363,21 +6209,21 @@
     "sectors": [
      {
       "name": "Professional Services",
-      "n": 12
+      "n": 13
      },
      {
       "name": "Manufacturing",
       "n": 6
      },
      {
-      "name": "Education",
-      "n": 3
+      "name": "Technology",
+      "n": 2
      }
     ],
     "countries": [
      {
       "cc": "US",
-      "n": 8
+      "n": 9
      },
      {
       "cc": "MX",
@@ -7070,6 +6916,12 @@
   "recent": [
    {
     "d": "2026-11-28",
+    "cc": "US",
+    "g": "rhysida",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-11-28",
     "cc": "AR",
     "g": "puppeteer",
     "s": "Technology"
@@ -7301,18 +7153,12 @@
     "cc": "US",
     "g": "metaencryptor",
     "s": "Healthcare"
-   },
-   {
-    "d": "2026-11-26",
-    "cc": "GP",
-    "g": "rhysida",
-    "s": "Agriculture and Food Production"
    }
   ],
   "days": [
    {
     "date": "2026-10-30",
-    "n": 16
+    "n": 13
    },
    {
     "date": "2026-10-31",
@@ -7428,7 +7274,7 @@
    },
    {
     "date": "2026-11-28",
-    "n": 7
+    "n": 8
    },
    {
     "date": "2026-11-29",
@@ -7581,48 +7427,48 @@
   },
   "profiles_at": "2026-11-25T14:11:00.532536+00:00",
   "since": {
-   "209811713": "2126589140015985117",
+   "209811713": "2126956016810229805",
    "50026664": "2126784081820299556",
    "1290332482374598658": "2126328629499953513",
-   "41258937": "2126654844995874888",
+   "41258937": "2126957370224095585",
    "4487645412": "2126443457895965162",
    "54316357": "2124929241330364647",
    "935278274845974528": "2125658276868341846",
    "217462908": "2125655976581681574",
-   "1158139840866791424": "2126811780748132670",
+   "1158139840866791424": "2126853625372705280",
    "702994808181170176": "2125899205852188766",
    "1324374317484793856": "2126054623618166967",
-   "6821102": "2125571896678732227",
+   "6821102": "2126970836599066676",
    "964227358218649600": "2126692165082390902",
    "24683268": "2125614985388933453",
-   "1540951016": "2126767221922029738",
+   "1540951016": "2126892571700109772",
    "86973588": "2124975291571613803"
   },
   "fetched_at": {
-   "thehackersnews": "2026-11-29T01:13:07.361482+00:00",
-   "bleepincomputer": "2026-11-29T01:13:07.361482+00:00",
-   "therecord_media": "2026-11-29T01:13:07.361482+00:00",
-   "securityweek": "2026-11-29T01:13:07.361482+00:00",
-   "unit42_intel": "2026-11-29T01:13:07.361482+00:00",
-   "esetresearch": "2026-11-29T01:13:07.361482+00:00",
-   "ciscotalos": "2026-11-29T01:13:07.361482+00:00",
-   "googlecloudsec": "2026-11-29T01:13:07.361482+00:00",
-   "msftsecintel": "2026-11-29T01:13:07.361482+00:00",
-   "vxunderground": "2026-11-29T01:13:07.361482+00:00",
-   "projectzerobugs": "2026-11-29T01:13:07.361482+00:00",
-   "thezdi": "2026-11-29T01:13:07.361482+00:00",
-   "watchtowrcyber": "2026-11-29T01:13:07.361482+00:00",
-   "sans_isc": "2026-11-29T01:13:07.361482+00:00",
-   "cisagov": "2026-11-29T01:13:07.361482+00:00",
-   "enisa_eu": "2026-11-29T01:13:07.361482+00:00",
-   "cert_eu": "2026-11-29T01:13:07.361482+00:00",
-   "shadowserver": "2026-11-29T01:13:07.361482+00:00",
-   "gossithedog": "2026-11-29T01:13:07.361482+00:00",
-   "malwaretechblog": "2026-11-29T01:13:07.361482+00:00"
+   "thehackersnews": "2026-11-29T10:12:03.554834+00:00",
+   "bleepincomputer": "2026-11-29T10:12:03.554834+00:00",
+   "therecord_media": "2026-11-29T10:12:03.554834+00:00",
+   "securityweek": "2026-11-29T10:12:03.554834+00:00",
+   "unit42_intel": "2026-11-29T10:12:03.554834+00:00",
+   "esetresearch": "2026-11-29T10:12:03.554834+00:00",
+   "ciscotalos": "2026-11-29T10:12:03.554834+00:00",
+   "googlecloudsec": "2026-11-29T10:12:03.554834+00:00",
+   "msftsecintel": "2026-11-29T10:12:03.554834+00:00",
+   "vxunderground": "2026-11-29T10:12:03.554834+00:00",
+   "projectzerobugs": "2026-11-29T10:12:03.554834+00:00",
+   "thezdi": "2026-11-29T10:12:03.554834+00:00",
+   "watchtowrcyber": "2026-11-29T10:12:03.554834+00:00",
+   "sans_isc": "2026-11-29T10:12:03.554834+00:00",
+   "cisagov": "2026-11-29T10:12:03.554834+00:00",
+   "enisa_eu": "2026-11-29T10:12:03.554834+00:00",
+   "cert_eu": "2026-11-29T10:12:03.554834+00:00",
+   "shadowserver": "2026-11-29T10:12:03.554834+00:00",
+   "gossithedog": "2026-11-29T10:12:03.554834+00:00",
+   "malwaretechblog": "2026-11-29T10:12:03.554834+00:00"
   },
   "budget": {
    "day": "2026-11-29",
-   "used": 3
+   "used": 9
   },
   "accounts": [
    {
@@ -7708,6 +7554,122 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2126970836599066676",
+    "uid": "6821102",
+    "cat": "Vulnerabilities",
+    "at": "2026-11-29T09:25:39.000Z",
+    "text": "YARA-X 1.24.0 Release https://t.co/EqryaCsfns https://t.co/IXTrsplsO0",
+    "urls": [
+     {
+      "u": "https://t.co/EqryaCsfns",
+      "d": "isc.sans.edu/diary/33542"
+     },
+     {
+      "u": "https://t.co/IXTrsplsO0",
+      "d": "pic.x.com/IXTrsplsO0"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2126970832736137303",
+    "uid": "6821102",
+    "cat": "Vulnerabilities",
+    "at": "2026-11-29T09:25:38.000Z",
+    "text": "Wireshark 4.6.10 Released https://t.co/Ia91HgcrQv https://t.co/JdeLYtNJAk",
+    "urls": [
+     {
+      "u": "https://t.co/Ia91HgcrQv",
+      "d": "isc.sans.edu/diary/33540"
+     },
+     {
+      "u": "https://t.co/JdeLYtNJAk",
+      "d": "pic.x.com/JdeLYtNJAk"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2126957370224095585",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-11-29T08:32:08.000Z",
+    "text": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted https://t.co/yvnzZxTEBf",
+    "urls": [
+     {
+      "u": "https://t.co/yvnzZxTEBf",
+      "d": "securityweek.com/hackers-got-in…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2126956016810229805",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-11-29T08:26:45.000Z",
+    "text": "🚨 UPDATE: Cacti patches #4HTTP2ROOT zero-day.\n\nFixes have been merged across all active branches to address the unauthenticated RCE vulnerability chain in Cacti 1.2.31.\n\nVersion 1.2.32 is pending. Don't wait — apply the patches now.\n\nPatch links & mitigations: https://t.co/UTmtSKtnPa",
+    "urls": [
+     {
+      "u": "https://t.co/UTmtSKtnPa",
+      "d": "thehackernews.com/2026/11/unpatc…"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "4HTTP2ROOT"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Zero-day"
+    ]
+   },
+   {
+    "id": "2126892571700109772",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-11-29T04:14:39.000Z",
+    "text": "I'm personally not scared of earthquakes and actually kind of enjoy them a bit. But the part that really fucks with your head is aftershocks.\n\nlarge earthquakes tend to cause hundreds of smaller ones. But large earthquakes can also be preceded by smaller ones. And you have no way of knowing if the earthquake you're currently experiencing is a big one that will be followed by smaller ones, or a smaller that will be followed by bigger ones.\n\nDuring the 2019 Ridgecrest earthquake, there was a 6.4m followed by 1,400 earthquakes ranging from magnitude 2.5 - 5.4.\n\nPeople assumed they were aftershocks, until a day later when the fault spat out a 7.1m (magnitudes are logarithmic so that is 11x more powerful and feels around 5x more violent in terms of shaking).\n\nSo aftershocks make people super jumpy. Because any one of the hundreds or thousands of earthquakes that follow could just be an aftershock, or a foreshock to something even bigger.\n\nFor a lot of people it's basically days of psychological torture. Especially when you get into earthquakes this big, because anything bigger starts absolutely wrecking shit.\n\nAlso, lol. I just got hit by a big earthquake right as I was finishing typing this.🙃",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2126853625372705280",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-11-29T01:39:53.000Z",
+    "text": "yeah so p much on thanksgiving someone was ddosing vxug but i didnt notice because it was a holiday\n\ni didnt even kno until asked \"hey why was it down on thanksgiving?\"\n\nbro, we are NOT a business. if you ddos the site we deadass just walk away and let you do your thing",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2126811780748132670",
     "uid": "1158139840866791424",
@@ -9323,300 +9285,26 @@
     "cves": [],
     "kev": [],
     "signals": []
-   },
-   {
-    "id": "2125880581636689988",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-11-26T09:13:22.000Z",
-    "text": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting https://t.co/vVu0CJQaqH",
-    "urls": [
-     {
-      "u": "https://t.co/vVu0CJQaqH",
-      "d": "securityweek.com/drupal-install…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125872551888891955",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-11-26T08:41:27.000Z",
-    "text": "1Password Breach Exposes Customer Data, Internal Source Code https://t.co/4ErMxi5dMH",
-    "urls": [
-     {
-      "u": "https://t.co/4ErMxi5dMH",
-      "d": "securityweek.com/1password-brea…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2125857485752029470",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-11-26T07:41:35.000Z",
-    "text": "⚠️ Jenkins has disclosed 21 security flaws across 11 plugins, including sandbox bypasses that let attackers with limited permissions execute arbitrary code on CI/CD controllers.\n\nBuild pipelines, credentials, and deployment secrets could be at risk.\n\nSee which plugins need patching: https://t.co/bp0cV8IvKO",
-    "urls": [
-     {
-      "u": "https://t.co/bp0cV8IvKO",
-      "d": "jenkins.io/security/advis…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125848056444887230",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-11-26T07:04:07.000Z",
-    "text": "‼️ BREAKING - Drupal warns of a new highly critical site takeover flaw (CVE-2026-136716) already under active exploitation.\n\nEven sites patched against Fail2Install may remain vulnerable if their installer is still exposed.\n\nCheck your exposure: https://t.co/0h3WXdvZte",
-    "urls": [
-     {
-      "u": "https://t.co/0h3WXdvZte",
-      "d": "thehackernews.com/2026/11/drupal…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [
-     "CVE-2026-136716"
-    ],
-    "kev": [],
-    "signals": [
-     "Exploited in the wild"
-    ]
-   },
-   {
-    "id": "2125843640056791275",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-11-26T06:46:34.000Z",
-    "text": "🚨 Hackers are exploiting 10 vulnerabilities across Mitel, Juniper, Vates and Danfoss products — including a 10/10 command injection flaw in MiCollab.\n\nCISA has added all 10 to its KEV catalog, with a Nov. 28 federal patch deadline for 8.\n\nFull list of CVEs → https://t.co/9NaHQWUmXN",
-    "urls": [
-     {
-      "u": "https://t.co/9NaHQWUmXN",
-      "d": "thehackernews.com/2026/11/hacker…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125831318701527339",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-11-26T05:57:37.000Z",
-    "text": "Do I have meetings? Sometimes. My employer has my tucked away. They know I get scared easily and am basically non verbal. They just give me the goop and I do my thing. Haven't spoken to my boss in about 8 months.",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125829118495486243",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-11-26T05:48:52.000Z",
-    "text": "⚠️ Todoist confirms a data breach affecting 6% of its users.\n\nA stolen developer credential gave hackers access to production systems, exposing password hashes, API tokens and connected Outlook email data.\n\nHere's what was stolen and who's affected: https://t.co/UNDvu05lYT https://t.co/pL5oLw0vZs",
-    "urls": [
-     {
-      "u": "https://t.co/UNDvu05lYT",
-      "d": "todoist.com/help/todoist/g…"
-     },
-     {
-      "u": "https://t.co/pL5oLw0vZs",
-      "d": "pic.x.com/pL5oLw0vZs"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2125828343010390326",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-11-26T05:45:47.000Z",
-    "text": "Let me tell you about my tech job doing malware research. This is, hand on the Bible, my actual day to day\n\n> 10am\n> wake up\n> take a shit\n> get out of bed\n> stumble across house to office\n> slide trash off desk onto floor\n> over 9000 empty monster cans\n> open new monster \n> take galactic hit off vape\n> entire body numb for 30 seconds\n> check the goop (malware)\n> try to remember what was doing\n> stare at IDA for hours on end\n> check social media\n> post picture of cat\n> go back to goop (malware)\n> read daily malware analysis reports\n> like 100000 a week\n> skim them mostly\n> same shit different day\n> open another monster\n> vaping nonstop\n> maybe open Visual Studio \n> not Visual Studio Code\n> not a coward\n> think of goop (malware) ideas\n> nothing\n> check social media \n> post dumb shit some more\n> 2pm\n> stumble out of office\n> wife says I smell bad\n> take a bunch of prescription medication \n> fall asleep for 2 hours\n> 5pm\n> eat dinner wife made\n> open another monster\n> watch baby from ??? until ???\n> hang out with baby\n> wrestle with baby\n> watch Ms Rachel\n> stack blocks \n> read books to baby\n> baby gets eepy\n> 9pm\n> put baby to sleep\n> wife on baby night time shift\n> stumble back into office\n> open monster\n> remember haven't had any water\n> chug two bottles of water\n> bonk goop (malware more)\n> realize haven't showered\n> shower\n> 4am\n> tired\n> take sleeping pills\n> stumble into bed\n> black out almost instantly",
-    "urls": [
-     {
-      "u": "https://t.co/5LiyZs3aI1",
-      "d": "x.com/Ruby_Miller89/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125816930322043066",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-11-26T05:00:26.000Z",
-    "text": "🚨 Your AI coding agent could install malware just by searching the web.\n\nNew research from AIR’s Niv Hoffman, Shay Lempert, and Shahar Levy reveals that all 8 tested search APIs returned known-malicious content, with up to 1 in 45 searches surfacing malicious or risky results.\n\nSee how attackers exploit this: https://t.co/kTT93t6RcG",
-    "urls": [
-     {
-      "u": "https://t.co/kTT93t6RcG",
-      "d": "thehackernews.com/expert-insight…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125813044622319747",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-11-26T04:45:00.000Z",
-    "text": "Two Newly Disclosed GeoServer Vulnerabilities Under Attack https://t.co/qTVd88GznK",
-    "urls": [
-     {
-      "u": "https://t.co/qTVd88GznK",
-      "d": "securityweek.com/two-newly-disc…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125797945224393071",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-11-26T03:45:00.000Z",
-    "text": "ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties https://t.co/DxSXUArX5j",
-    "urls": [
-     {
-      "u": "https://t.co/DxSXUArX5j",
-      "d": "securityweek.com/shinyhunters-c…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125794171856572768",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-11-26T03:30:00.000Z",
-    "text": "US Treasury’s FinCEN Disconnects Systems Following Cyber Incident https://t.co/i23wVasI5G",
-    "urls": [
-     {
-      "u": "https://t.co/i23wVasI5G",
-      "d": "securityweek.com/us-treasurys-f…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125775086343094531",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-11-26T02:14:10.000Z",
-    "text": "Coding makes companies money, cybersecurity loses companies money. By what metric will cybersecurity ever be a bigger industry that coding?\n\nGreg should attend a board meeting at basically any company, probably even his own, and try asking them for $100 to buy Yubikeys. https://t.co/n7H62H9JdV",
-    "urls": [
-     {
-      "u": "https://t.co/n7H62H9JdV",
-      "d": "x.com/theinformation…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125767949944574003",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-11-26T01:45:48.000Z",
-    "text": "I was gonna be snarky and ask how it's Waymo's fault, and also why he's tweeting away a free loot drop, but then I saw the reply he added a few comments down.\n\nHe called Waymo support to report the issue and they said they'd call the police and tell them he was in the Waymo and had a gun. Bro almost got swiss cheesed by customer support.",
-    "urls": [
-     {
-      "u": "https://t.co/DRXOPTP6B2",
-      "d": "x.com/stefanoscalia/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": true,
-    "cves": [],
-    "kev": [],
-    "signals": []
    }
   ],
   "digest": {
-   "key": "v1|2126526501592146356,2126537873604174110,2126544082050949238,2126544494036439434,2126589140015985117,2126639743358369841,2126654844995874888,2126666227162472794,2126692165082390902,2126700948793724963,2126730908359336400,2126734751381823585,2126734753139179631,2126735781075321045,2126749618121654580,2126750305601945843,2126754908443656641,2126767221922029738,2126784081820299556,2126811780748132670",
-   "overview": "Vendor and supply-chain compromises, an AI-assisted breach at College Board, and a string of password manager incidents dominate; most reports are single-source and name no CVEs.",
+   "key": "v1|2126639743358369841,2126654844995874888,2126666227162472794,2126692165082390902,2126700948793724963,2126730908359336400,2126734751381823585,2126734753139179631,2126735781075321045,2126749618121654580,2126750305601945843,2126754908443656641,2126767221922029738,2126784081820299556,2126811780748132670,2126853625372705280,2126892571700109772,2126956016810229805,2126957370224095585,2126970832736137303,2126970836599066676",
+   "overview": "Today's picture is dominated by an unauthenticated RCE zero-day in Cacti with patches available, a supply-chain RAT in two Windows utilities, and several data breaches at education, enterprise and government organizations.",
    "themes": [
     {
-     "title": "Trusted software and vendor compromises",
-     "summary": "Trusted software channels and vendors were hit. BleepinComputer reports Q-Dir and DesktopOK Windows utilities were compromised to push a Python RAT. SecurityWeek reports SAP confirmed a cyberattack, with source code reportedly compromised. SecurityWeek also reports Hex package manager warned of a potential data breach. Each is a single-source report with limited detail.",
+     "title": "Cacti unauthenticated RCE zero-day patched",
+     "summary": "Two sources report that Cacti has patched a zero-day, dubbed #4HTTP2ROOT, which is an unauthenticated remote code execution chain affecting Cacti 1.2.31. The Hacker News says fixes are merged across all active branches, with version 1.2.32 pending, and urges users to apply patches now. BleepingComputer confirms a patch has been released.",
      "posts": [
-      "2126700948793724963",
-      "2126639743358369841",
-      "2126526501592146356"
+      "2126956016810229805",
+      "2126784081820299556"
      ],
      "cves": [],
-     "level": "orange",
+     "level": "red",
      "sources": 2
     },
     {
-     "title": "College Board breach via AI-found flaw",
-     "summary": "BleepinComputer reports College Board confirmed a data breach after threat actors used AI tools to find a vulnerability in its professional account signup page. Attackers accessed personal information and reset student passwords. A vendor storing financial aid data was also breached in a suspected linked attack.",
+     "title": "College Board breach via AI-found signup flaw",
+     "summary": "BleepingComputer reports that College Board, which runs AP and SAT exams, confirmed a breach after threat actors used AI tools to find a vulnerability in its professional account signup page. Attackers accessed personal information and reset student passwords. A vendor storing financial aid data was also reportedly breached in a suspected linked attack.",
      "posts": [
       "2126734751381823585",
       "2126734753139179631"
@@ -9626,29 +9314,30 @@
      "sources": 1
     },
     {
-     "title": "Cacti patch and Colorado data breach",
-     "summary": "BleepinComputer says Cacti has released a patch for a vulnerability, but the post does not name the flaw or give a CVE. SecurityWeek reports a Colorado data breach that potentially affects 100,000 people. Both are single-source items with few details.",
+     "title": "Breaches at SAP, Air Force cloud, Colorado",
+     "summary": "SecurityWeek reports three separate incidents: SAP confirmed a cyberattack, with source code reportedly compromised; hackers got into an Air Force cloud computing system, though critical parts were reportedly not affected; and a Colorado data breach potentially impacts 100,000 people. The posts give few technical details.",
      "posts": [
-      "2126784081820299556",
+      "2126639743358369841",
+      "2126957370224095585",
       "2126654844995874888"
      ],
      "cves": [],
      "level": "orange",
-     "sources": 2
+     "sources": 1
     },
     {
-     "title": "pCloud Pass hit amid password manager incidents",
-     "summary": "TheHackersNews reports pCloud Pass is the third password manager hit by a cyberattack this month. User emails were exposed, and users reported suspicious sign-in alerts despite having 2FA enabled. pCloud denies that vault data was compromised. Only this single source covers the incident.",
+     "title": "Q-Dir and DesktopOK utilities push Python RAT",
+     "summary": "BleepingComputer reports that the Q-Dir and DesktopOK Windows utilities were compromised to distribute a Python remote access trojan. The post gives no further technical detail, so defenders should verify these tools' versions and integrity.",
      "posts": [
-      "2126589140015985117"
+      "2126700948793724963"
      ],
      "cves": [],
      "level": "green",
      "sources": 1
     }
    ],
-   "based_on": 20,
-   "at": "2026-11-29T01:13:07Z",
+   "based_on": 21,
+   "at": "2026-11-29T10:12:03Z",
    "model": "claude-haiku-5-5"
   }
  },
