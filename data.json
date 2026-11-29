@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T10:12:03Z",
+ "generated": "2026-11-29T20:25:04Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1808,
  "counts": {
   "red": 14,
   "orange": 34,
-  "green": 27
+  "green": 23
  },
  "sources": [
   {
@@ -56,7 +56,7 @@
    "ransomware": 1,
    "epss_high": 2,
    "epss_known": 42,
-   "news": 31
+   "news": 27
   },
   "timeline": [
    {
@@ -217,11 +217,11 @@
    },
    {
     "name": "10 to 49%",
-    "n": 10
+    "n": 11
    },
    {
     "name": "Under 10%",
-    "n": 30
+    "n": 29
    },
    {
     "name": "No score yet",
@@ -246,11 +246,11 @@
     "n": 2
    },
    {
-    "name": "OSGeo",
+    "name": "Cisco",
     "n": 2
    },
    {
-    "name": "Cisco",
+    "name": "OSGeo",
     "n": 2
    },
    {
@@ -377,16 +377,6 @@
     ]
    },
    {
-    "name": "PolinRider",
-    "n": 1,
-    "links": [
-     {
-      "label": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
-     }
-    ]
-   },
-   {
     "name": "Vinci RAT",
     "n": 1,
     "links": [
@@ -436,7 +426,7 @@
    },
    {
     "name": "The Hacker News",
-    "n": 11
+    "n": 7
    },
    {
     "name": "The Record",
@@ -794,7 +784,7 @@
    "summary": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "due": "2026-11-28",
-   "epss": 0.07309,
+   "epss": 0.12422,
    "cvss": {
     "score": 10.0,
     "version": "3.1",
@@ -812,7 +802,7 @@
    "cwes": [
     "CWE-78"
    ],
-   "score": 72,
+   "score": 73,
    "level": "red",
    "reasons": [
     {
@@ -820,8 +810,8 @@
      "points": 50
     },
     {
-     "label": "EPSS 7% chance of exploitation in 30 days",
-     "points": 2
+     "label": "EPSS 12% chance of exploitation in 30 days",
+     "points": 3
     },
     {
      "label": "CVSS 10.0 critical severity",
@@ -1485,6 +1475,60 @@
    }
   },
   {
+   "id": "CVE-2026-76466",
+   "type": "vuln",
+   "title": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
+   "cve": "CVE-2026-76466",
+   "vendor": "Cisco",
+   "product": "Expressway Series",
+   "date": "2026-11-20",
+   "summary": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-11-23",
+   "epss": 0.02697,
+   "cvss": {
+    "score": 9.8,
+    "version": "3.1",
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76466"
+    }
+   ],
+   "cwes": [
+    "CWE-798"
+   ],
+   "score": 66,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 3% chance of exploitation in 30 days",
+     "points": 1
+    },
+    {
+     "label": "CVSS 9.8 critical severity",
+     "points": 10
+    },
+    {
+     "label": "Added in the last 14 days",
+     "points": 5
+    }
+   ],
+   "ai": {
+    "what": "Video and voice gateway appliance",
+    "summary": "Remote attackers can run commands with full administrator rights on clustered devices through the database service, using built-in hidden credentials. Administrators should patch without delay."
+   }
+  },
+  {
    "id": "CVE-2026-90436",
    "type": "vuln",
    "title": "Apache Axis Unsafe Reflection Vulnerability",
@@ -1688,60 +1732,6 @@
    "ai": {
     "what": "Website testing and optimisation tool",
     "summary": "Attackers can impersonate existing customer users and alter site scripts, spreading malicious code to visitors of affected websites. Website owners using it should check and apply fixes."
-   }
-  },
-  {
-   "id": "CVE-2026-76466",
-   "type": "vuln",
-   "title": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
-   "cve": "CVE-2026-76466",
-   "vendor": "Cisco",
-   "product": "Expressway Series",
-   "date": "2026-11-20",
-   "summary": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-11-23",
-   "epss": 0.01116,
-   "cvss": {
-    "score": 9.8,
-    "version": "3.1",
-    "severity": "CRITICAL",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76466"
-    }
-   ],
-   "cwes": [
-    "CWE-798"
-   ],
-   "score": 65,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 1% chance of exploitation in 30 days",
-     "points": 0
-    },
-    {
-     "label": "CVSS 9.8 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Video and voice gateway appliance",
-    "summary": "Remote attackers can run commands with full administrator rights on clustered devices through the database service, using built-in hidden credentials. Administrators should patch without delay."
    }
   },
   {
@@ -2910,6 +2900,49 @@
    }
   },
   {
+   "id": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "type": "news",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "date": "2026-11-29",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+    }
+   ],
+   "signals": [
+    "Data breach"
+   ],
+   "actors": [],
+   "score": 30,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    },
+    {
+     "label": "Data breach in the headline",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "summary": "New Balance Japan disclosed a third-party data breach that exposed about 3.74 million customer records from its online store.",
+    "sector": "Retail",
+    "actors": [],
+    "malware": [],
+    "tactic": "Exfiltration",
+    "countries": [
+     "JP"
+    ]
+   }
+  },
+  {
    "id": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
    "type": "news",
    "title": "College Board confirms data breach after unauthorized password changes",
@@ -3164,43 +3197,37 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+   "id": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
    "type": "news",
-   "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-   "date": "2026-11-26",
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "date": "2026-11-29",
    "sources": [
-    "The Hacker News"
+    "BleepingComputer"
    ],
    "cves": [],
    "ransomware": false,
    "links": [
     {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
     }
    ],
-   "signals": [
-    "Data breach"
-   ],
+   "signals": [],
    "actors": [],
-   "score": 30,
+   "score": 20,
    "level": "green",
    "reasons": [
     {
      "label": "Reported by a tracked source",
      "points": 20
-    },
-    {
-     "label": "Data breach in the headline",
-     "points": 10
     }
    ],
    "ai": {
-    "summary": "1Password disclosed an incident in which an attacker accessed some backend systems and customer information, including via a GitHub account breach that reportedly exposed source code. Customer password vaults and secrets were said not to be accessed.",
+    "summary": "Webz.io launched five self-service dark web APIs that let security teams find breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. Includes free monthly credits.",
     "sector": "Technology",
     "actors": [],
     "malware": [],
-    "tactic": "Exfiltration",
+    "tactic": "",
     "countries": []
    }
   },
@@ -3273,41 +3300,6 @@
     "actors": [],
     "malware": [],
     "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-   "type": "news",
-   "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-   "date": "2026-11-27",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A weekly roundup covering NGINX services at risk, over 250 malicious browser extensions, AI server hijacking, and other security stories.",
-    "sector": "",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
     "countries": []
    }
   },
@@ -3781,156 +3773,12 @@
     "tactic": "Credential Access",
     "countries": []
    }
-  },
-  {
-   "id": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-   "type": "news",
-   "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-   "date": "2026-11-26",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Push Security measures phishing kits by breakthrough rate, the share of attacks that bypass email security, web gateways, and safe browsing to reach users.",
-    "sector": "",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-   "type": "news",
-   "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-   "date": "2026-11-26",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
-    }
-   ],
-   "signals": [],
-   "actors": [
-    "PolinRider"
-   ],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "The North Korea-linked PolinRider campaign planted a Python loader in over 7,600 GitHub repositories, possibly active since February 2025, hidden in utils packages or conftest.py.",
-    "sector": "Technology",
-    "actors": [
-     "PolinRider"
-    ],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-   "type": "news",
-   "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-   "date": "2026-11-26",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "NordVPN promotes Black Friday and Cyber Monday discounts of up to 78% on VPN plans plus three extra months. This is a commercial offer, not a security incident.",
-    "sector": "",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-   "type": "news",
-   "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-   "date": "2026-11-26",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "OpenAI fixed a bug that wrongly discounted GPT-6.2 usage, so users will reach GPT usage limits about 40% faster than before. This is not a security incident.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": []
-   }
   }
  ],
  "geo": {
   "window_days": 30,
-  "total": 1113,
-  "located": 945,
+  "total": 1119,
+  "located": 951,
   "countries": [
    {
     "cc": "US",
@@ -3945,18 +3793,18 @@
       "n": 27
      },
      {
-      "name": "soulgroup",
-      "n": 22
+      "name": "qilin",
+      "n": 23
      }
     ],
     "sectors": [
      {
       "name": "Healthcare",
-      "n": 78
+      "n": 77
      },
      {
       "name": "Professional Services",
-      "n": 67
+      "n": 68
      },
      {
       "name": "Manufacturing",
@@ -3966,7 +3814,7 @@
    },
    {
     "cc": "CA",
-    "n": 57,
+    "n": 58,
     "groups": [
      {
       "name": "n0n",
@@ -3988,7 +3836,7 @@
      },
      {
       "name": "Healthcare",
-      "n": 7
+      "n": 8
      },
      {
       "name": "Other",
@@ -3998,7 +3846,7 @@
    },
    {
     "cc": "DE",
-    "n": 52,
+    "n": 53,
     "groups": [
      {
       "name": "thegentlemen",
@@ -4030,7 +3878,7 @@
    },
    {
     "cc": "GB",
-    "n": 37,
+    "n": 38,
     "groups": [
      {
       "name": "n0n",
@@ -4055,7 +3903,7 @@
       "n": 7
      },
      {
-      "name": "Financial Services",
+      "name": "Other",
       "n": 3
      }
     ]
@@ -4094,7 +3942,7 @@
    },
    {
     "cc": "IT",
-    "n": 20,
+    "n": 21,
     "groups": [
      {
       "name": "n0n",
@@ -4137,7 +3985,7 @@
       "n": 3
      },
      {
-      "name": "rhysida",
+      "name": "eclipse",
       "n": 2
      }
     ],
@@ -4147,11 +3995,11 @@
       "n": 4
      },
      {
-      "name": "Healthcare",
+      "name": "Energy & Utilities",
       "n": 2
      },
      {
-      "name": "Manufacturing",
+      "name": "Healthcare",
       "n": 2
      }
     ]
@@ -4254,11 +4102,11 @@
    },
    {
     "cc": "AR",
-    "n": 12,
+    "n": 11,
     "groups": [
      {
       "name": "thegentlemen",
-      "n": 4
+      "n": 3
      },
      {
       "name": "safepay",
@@ -4272,7 +4120,7 @@
     "sectors": [
      {
       "name": "Technology",
-      "n": 3
+      "n": 2
      },
      {
       "name": "Financial Services",
@@ -4281,6 +4129,38 @@
      {
       "name": "Manufacturing",
       "n": 2
+     }
+    ]
+   },
+   {
+    "cc": "AU",
+    "n": 11,
+    "groups": [
+     {
+      "name": "qilin",
+      "n": 5
+     },
+     {
+      "name": "spacebears",
+      "n": 1
+     },
+     {
+      "name": "lockbit5",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Other",
+      "n": 4
+     },
+     {
+      "name": "Professional Services",
+      "n": 1
+     },
+     {
+      "name": "Healthcare",
+      "n": 1
      }
     ]
    },
@@ -4344,38 +4224,6 @@
      },
      {
       "name": "Other",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "AU",
-    "n": 10,
-    "groups": [
-     {
-      "name": "qilin",
-      "n": 4
-     },
-     {
-      "name": "spacebears",
-      "n": 1
-     },
-     {
-      "name": "lockbit5",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 3
-     },
-     {
-      "name": "Professional Services",
-      "n": 1
-     },
-     {
-      "name": "Healthcare",
       "n": 1
      }
     ]
@@ -4477,38 +4325,6 @@
     ]
    },
    {
-    "cc": "PH",
-    "n": 10,
-    "groups": [
-     {
-      "name": "safepay",
-      "n": 2
-     },
-     {
-      "name": "qilin",
-      "n": 2
-     },
-     {
-      "name": "endzone",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 2
-     },
-     {
-      "name": "Other",
-      "n": 2
-     },
-     {
-      "name": "Transportation",
-      "n": 2
-     }
-    ]
-   },
-   {
     "cc": "SG",
     "n": 10,
     "groups": [
@@ -4536,6 +4352,38 @@
      },
      {
       "name": "Energy & Utilities",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "PH",
+    "n": 9,
+    "groups": [
+     {
+      "name": "safepay",
+      "n": 2
+     },
+     {
+      "name": "qilin",
+      "n": 2
+     },
+     {
+      "name": "endzone",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 2
+     },
+     {
+      "name": "Other",
+      "n": 2
+     },
+     {
+      "name": "Financial Services",
       "n": 1
      }
     ]
@@ -4701,6 +4549,38 @@
     ]
    },
    {
+    "cc": "CN",
+    "n": 6,
+    "groups": [
+     {
+      "name": "pixelleaks",
+      "n": 2
+     },
+     {
+      "name": "aurora",
+      "n": 1
+     },
+     {
+      "name": "vexy ransomware",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 3
+     },
+     {
+      "name": "Manufacturing",
+      "n": 1
+     },
+     {
+      "name": "Healthcare",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "NL",
     "n": 6,
     "groups": [
@@ -4824,38 +4704,6 @@
      },
      {
       "name": "Other",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "CN",
-    "n": 5,
-    "groups": [
-     {
-      "name": "pixelleaks",
-      "n": 2
-     },
-     {
-      "name": "aurora",
-      "n": 1
-     },
-     {
-      "name": "auditteam",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 3
-     },
-     {
-      "name": "Manufacturing",
-      "n": 1
-     },
-     {
-      "name": "Healthcare",
       "n": 1
      }
     ]
@@ -5269,6 +5117,22 @@
     ]
    },
    {
+    "cc": "BG",
+    "n": 2,
+    "groups": [
+     {
+      "name": "vexy ransomware",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "EG",
     "n": 2,
     "groups": [
@@ -5487,22 +5351,6 @@
     "sectors": []
    },
    {
-    "cc": "BG",
-    "n": 1,
-    "groups": [
-     {
-      "name": "vexy ransomware",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "BJ",
     "n": 1,
     "groups": [
@@ -5631,6 +5479,22 @@
     "groups": [
      {
       "name": "rhysida",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Government & Defense",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "GH",
+    "n": 1,
+    "groups": [
+     {
+      "name": "eclipse",
       "n": 1
      }
     ],
@@ -5964,7 +5828,7 @@
    },
    {
     "name": "thegentlemen",
-    "n": 86,
+    "n": 84,
     "last": "2026-11-23",
     "sectors": [
      {
@@ -5973,7 +5837,7 @@
      },
      {
       "name": "Technology",
-      "n": 15
+      "n": 13
      },
      {
       "name": "Healthcare",
@@ -5983,7 +5847,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 22
+      "n": 21
      },
      {
       "cc": "DE",
@@ -6007,8 +5871,8 @@
    },
    {
     "name": "qilin",
-    "n": 68,
-    "last": "2026-11-28",
+    "n": 70,
+    "last": "2026-11-29",
     "sectors": [
      {
       "name": "Manufacturing",
@@ -6026,18 +5890,18 @@
     "countries": [
      {
       "cc": "US",
-      "n": 22
+      "n": 23
      },
      {
       "cc": "DE",
       "n": 6
      },
      {
-      "cc": "GB",
-      "n": 4
+      "cc": "AU",
+      "n": 5
      },
      {
-      "cc": "AU",
+      "cc": "GB",
       "n": 4
      },
      {
@@ -6133,33 +5997,6 @@
     "origin": ""
    },
    {
-    "name": "silentransomgroup",
-    "n": 37,
-    "last": "2026-11-25",
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 18
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 13
-     },
-     {
-      "cc": "DE",
-      "n": 1
-     },
-     {
-      "cc": "GB",
-      "n": 1
-     }
-    ],
-    "about": "Silentransomgroup is described in the notes as a former Conti team, also tracked as Chatty Spider and UNC3753. The notes give no further details on its operations or targets.",
-    "origin": ""
-   },
-   {
     "name": "safepay",
     "n": 36,
     "last": "2026-11-24",
@@ -6203,17 +6040,44 @@
     "origin": ""
    },
    {
-    "name": "rhysida",
-    "n": 33,
-    "last": "2026-11-28",
+    "name": "silentransomgroup",
+    "n": 36,
+    "last": "2026-11-25",
     "sectors": [
      {
       "name": "Professional Services",
+      "n": 18
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
       "n": 13
      },
      {
+      "cc": "DE",
+      "n": 1
+     },
+     {
+      "cc": "GB",
+      "n": 1
+     }
+    ],
+    "about": "Silentransomgroup is described in the notes as a former Conti team, also tracked as Chatty Spider and UNC3753. The notes give no further details on its operations or targets.",
+    "origin": ""
+   },
+   {
+    "name": "rhysida",
+    "n": 34,
+    "last": "2026-11-29",
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 14
+     },
+     {
       "name": "Manufacturing",
-      "n": 6
+      "n": 5
      },
      {
       "name": "Technology",
@@ -6223,11 +6087,15 @@
     "countries": [
      {
       "cc": "US",
-      "n": 9
+      "n": 10
+     },
+     {
+      "cc": "GB",
+      "n": 2
      },
      {
       "cc": "MX",
-      "n": 2
+      "n": 1
      },
      {
       "cc": "ZA",
@@ -6235,10 +6103,6 @@
      },
      {
       "cc": "IN",
-      "n": 1
-     },
-     {
-      "cc": "GP",
       "n": 1
      }
     ],
@@ -6874,18 +6738,18 @@
    {
     "name": "whitearmor",
     "n": 13,
-    "last": "2026-11-26",
+    "last": "2026-11-29",
     "sectors": [
      {
       "name": "Healthcare",
       "n": 5
      },
      {
-      "name": "Manufacturing",
+      "name": "Technology",
       "n": 2
      },
      {
-      "name": "Transportation",
+      "name": "Manufacturing",
       "n": 2
      }
     ],
@@ -6905,15 +6769,53 @@
      {
       "cc": "GB",
       "n": 1
-     },
-     {
-      "cc": "PH",
-      "n": 1
      }
     ]
    }
   ],
   "recent": [
+   {
+    "d": "2026-11-29",
+    "cc": "US",
+    "g": "rhysida",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-11-29",
+    "cc": "",
+    "g": "whitearmor",
+    "s": "Technology"
+   },
+   {
+    "d": "2026-11-29",
+    "cc": "GB",
+    "g": "rhysida",
+    "s": "Other"
+   },
+   {
+    "d": "2026-11-29",
+    "cc": "MX",
+    "g": "eclipse",
+    "s": "Energy & Utilities"
+   },
+   {
+    "d": "2026-11-29",
+    "cc": "GH",
+    "g": "eclipse",
+    "s": "Government & Defense"
+   },
+   {
+    "d": "2026-11-29",
+    "cc": "AU",
+    "g": "qilin",
+    "s": "Other"
+   },
+   {
+    "d": "2026-11-29",
+    "cc": "US",
+    "g": "qilin",
+    "s": "Financial Services"
+   },
    {
     "d": "2026-11-28",
     "cc": "US",
@@ -7111,54 +7013,12 @@
     "cc": "US",
     "g": "whitearmor",
     "s": "Energy & Utilities"
-   },
-   {
-    "d": "2026-11-26",
-    "cc": "US",
-    "g": "anubis",
-    "s": "Retail & E-Commerce"
-   },
-   {
-    "d": "2026-11-26",
-    "cc": "US",
-    "g": "inception",
-    "s": "Technology"
-   },
-   {
-    "d": "2026-11-26",
-    "cc": "US",
-    "g": "inception",
-    "s": "Other"
-   },
-   {
-    "d": "2026-11-26",
-    "cc": "US",
-    "g": "inception",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-11-26",
-    "cc": "US",
-    "g": "inception",
-    "s": "Retail & E-Commerce"
-   },
-   {
-    "d": "2026-11-26",
-    "cc": "US",
-    "g": "inception",
-    "s": "Manufacturing"
-   },
-   {
-    "d": "2026-11-26",
-    "cc": "US",
-    "g": "metaencryptor",
-    "s": "Healthcare"
    }
   ],
   "days": [
    {
     "date": "2026-10-30",
-    "n": 13
+    "n": 7
    },
    {
     "date": "2026-10-31",
@@ -7202,7 +7062,7 @@
    },
    {
     "date": "2026-11-10",
-    "n": 40
+    "n": 41
    },
    {
     "date": "2026-11-11",
@@ -7250,11 +7110,11 @@
    },
    {
     "date": "2026-11-22",
-    "n": 19
+    "n": 20
    },
    {
     "date": "2026-11-23",
-    "n": 69
+    "n": 72
    },
    {
     "date": "2026-11-24",
@@ -7278,7 +7138,7 @@
    },
    {
     "date": "2026-11-29",
-    "n": 0
+    "n": 7
    }
   ]
  },
@@ -7428,47 +7288,47 @@
   "profiles_at": "2026-11-25T14:11:00.532536+00:00",
   "since": {
    "209811713": "2126956016810229805",
-   "50026664": "2126784081820299556",
+   "50026664": "2127059572170924402",
    "1290332482374598658": "2126328629499953513",
-   "41258937": "2126957370224095585",
+   "41258937": "2127093230323781812",
    "4487645412": "2126443457895965162",
    "54316357": "2124929241330364647",
-   "935278274845974528": "2125658276868341846",
+   "935278274845974528": "2127130478914207993",
    "217462908": "2125655976581681574",
-   "1158139840866791424": "2126853625372705280",
+   "1158139840866791424": "2127101066806194335",
    "702994808181170176": "2125899205852188766",
    "1324374317484793856": "2126054623618166967",
    "6821102": "2126970836599066676",
    "964227358218649600": "2126692165082390902",
    "24683268": "2125614985388933453",
-   "1540951016": "2126892571700109772",
+   "1540951016": "2127101703518622170",
    "86973588": "2124975291571613803"
   },
   "fetched_at": {
-   "thehackersnews": "2026-11-29T10:12:03.554834+00:00",
-   "bleepincomputer": "2026-11-29T10:12:03.554834+00:00",
-   "therecord_media": "2026-11-29T10:12:03.554834+00:00",
-   "securityweek": "2026-11-29T10:12:03.554834+00:00",
-   "unit42_intel": "2026-11-29T10:12:03.554834+00:00",
-   "esetresearch": "2026-11-29T10:12:03.554834+00:00",
-   "ciscotalos": "2026-11-29T10:12:03.554834+00:00",
-   "googlecloudsec": "2026-11-29T10:12:03.554834+00:00",
-   "msftsecintel": "2026-11-29T10:12:03.554834+00:00",
-   "vxunderground": "2026-11-29T10:12:03.554834+00:00",
-   "projectzerobugs": "2026-11-29T10:12:03.554834+00:00",
-   "thezdi": "2026-11-29T10:12:03.554834+00:00",
-   "watchtowrcyber": "2026-11-29T10:12:03.554834+00:00",
-   "sans_isc": "2026-11-29T10:12:03.554834+00:00",
-   "cisagov": "2026-11-29T10:12:03.554834+00:00",
-   "enisa_eu": "2026-11-29T10:12:03.554834+00:00",
-   "cert_eu": "2026-11-29T10:12:03.554834+00:00",
-   "shadowserver": "2026-11-29T10:12:03.554834+00:00",
-   "gossithedog": "2026-11-29T10:12:03.554834+00:00",
-   "malwaretechblog": "2026-11-29T10:12:03.554834+00:00"
+   "thehackersnews": "2026-11-29T20:25:04.114233+00:00",
+   "bleepincomputer": "2026-11-29T20:25:04.114233+00:00",
+   "therecord_media": "2026-11-29T20:25:04.114233+00:00",
+   "securityweek": "2026-11-29T20:25:04.114233+00:00",
+   "unit42_intel": "2026-11-29T20:25:04.114233+00:00",
+   "esetresearch": "2026-11-29T20:25:04.114233+00:00",
+   "ciscotalos": "2026-11-29T20:25:04.114233+00:00",
+   "googlecloudsec": "2026-11-29T20:25:04.114233+00:00",
+   "msftsecintel": "2026-11-29T20:25:04.114233+00:00",
+   "vxunderground": "2026-11-29T20:25:04.114233+00:00",
+   "projectzerobugs": "2026-11-29T20:25:04.114233+00:00",
+   "thezdi": "2026-11-29T20:25:04.114233+00:00",
+   "watchtowrcyber": "2026-11-29T20:25:04.114233+00:00",
+   "sans_isc": "2026-11-29T20:25:04.114233+00:00",
+   "cisagov": "2026-11-29T20:25:04.114233+00:00",
+   "enisa_eu": "2026-11-29T20:25:04.114233+00:00",
+   "cert_eu": "2026-11-29T20:25:04.114233+00:00",
+   "shadowserver": "2026-11-29T20:25:04.114233+00:00",
+   "gossithedog": "2026-11-29T20:25:04.114233+00:00",
+   "malwaretechblog": "2026-11-29T20:25:04.114233+00:00"
   },
   "budget": {
    "day": "2026-11-29",
-   "used": 9
+   "used": 17
   },
   "accounts": [
    {
@@ -7554,6 +7414,180 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2127130478914207993",
+    "uid": "935278274845974528",
+    "cat": "CTI",
+    "at": "2026-11-29T20:00:01.000Z",
+    "text": "Take the manual grind out of security engineering.\n\nThat mindset is shaping how @VodafoneGroup approaches security ops to get better, faster, and more consistent on defense. 👇\n\nExplore Google AI Threat Defense: https://t.co/eIVUk6LNaO https://t.co/jZZ3rmN4WK",
+    "urls": [
+     {
+      "u": "https://t.co/eIVUk6LNaO",
+      "d": "goo.gle/4jf2OHa"
+     },
+     {
+      "u": "https://t.co/jZZ3rmN4WK",
+      "d": "pic.x.com/jZZ3rmN4WK"
+     }
+    ],
+    "mentions": [
+     "VodafoneGroup"
+    ],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2127101703518622170",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-11-29T18:05:40.000Z",
+    "text": "After the last earthquake I had an earthquake detector installed. It makes these really loud audible cracking sounds to alert you to aftershocks. The graph also gets larger with each subsequent earthquake, so I can tell if any happened overnight while I was asleep. https://t.co/PHriMwlPX5",
+    "urls": [
+     {
+      "u": "https://t.co/PHriMwlPX5",
+      "d": "pic.x.com/PHriMwlPX5"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2127101066806194335",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-11-29T18:03:08.000Z",
+    "text": "https://t.co/B7Yq4eegOS",
+    "urls": [
+     {
+      "u": "https://t.co/B7Yq4eegOS",
+      "d": "pic.x.com/B7Yq4eegOS"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2127093230323781812",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-11-29T17:32:00.000Z",
+    "text": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted https://t.co/yvnzZxT6LH",
+    "urls": [
+     {
+      "u": "https://t.co/yvnzZxT6LH",
+      "d": "securityweek.com/hackers-got-in…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2127084165724275177",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-11-29T16:55:59.000Z",
+    "text": "The problem I have with the term SI is I can't tell if you're dumb (changes their vocabulary at the whims of a demented pant shitter) or dumb (thinks a plagiarism machine is superintelligence). It can also possibly be both, which is extremely concerning.",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2127059572170924402",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-11-29T15:18:15.000Z",
+    "text": "New Balance Japan suffers breach exposing 3.7 million customer records\nhttps://t.co/9jEXXufZFt\n\nhttps://t.co/9jEXXufZFt",
+    "urls": [
+     {
+      "u": "https://t.co/9jEXXufZFt",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/9jEXXufZFt",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2127047432097722677",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-11-29T14:30:01.000Z",
+    "text": "🕵️ Are your company's credentials, session cookies, or API keys circulating on the dark web?\n\n🔍 https://t.co/LbRStqaj0Y's five new self-service APIs let you integrate dark web intelligence into your existing security tools.\n\n➡️ https://t.co/GJZWNi63yl\n#cybersecurity #sponsored https://t.co/QKmJOOVWeU",
+    "urls": [
+     {
+      "u": "https://t.co/LbRStqaj0Y",
+      "d": "Webz.io"
+     },
+     {
+      "u": "https://t.co/GJZWNi63yl",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/QKmJOOVWeU",
+      "d": "pic.x.com/QKmJOOVWeU"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "cybersecurity",
+     "sponsored"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2127028611928506774",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-11-29T13:15:14.000Z",
+    "text": "Cyber Monday VPN pricing: 3 years of Surfshark for $67.20\nhttps://t.co/yuqBkSKCdZ\n\nhttps://t.co/yuqBkSKCdZ",
+    "urls": [
+     {
+      "u": "https://t.co/yuqBkSKCdZ",
+      "d": "bleepingcomputer.com/offer/deals/cy…"
+     },
+     {
+      "u": "https://t.co/yuqBkSKCdZ",
+      "d": "bleepingcomputer.com/offer/deals/cy…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2126970836599066676",
     "uid": "6821102",
@@ -8961,339 +8995,15 @@
     "cves": [],
     "kev": [],
     "signals": []
-   },
-   {
-    "id": "2126044876466786529",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-11-26T20:06:13.000Z",
-    "text": "Im just posting dumb shit today bro, I don't feel like doing shit",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2126044741272043539",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-11-26T20:05:40.000Z",
-    "text": "https://t.co/SZ2LYaKypi",
-    "urls": [
-     {
-      "u": "https://t.co/SZ2LYaKypi",
-      "d": "pic.x.com/SZ2LYaKypi"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2126039537621377497",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-11-26T19:45:00.000Z",
-    "text": "Plagiarism Checker Turnitin Investigating Cyberattack https://t.co/iYQVLIARhu",
-    "urls": [
-     {
-      "u": "https://t.co/iYQVLIARhu",
-      "d": "securityweek.com/plagiarism-che…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2126038690619334831",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-11-26T19:41:38.000Z",
-    "text": "🚨 This week in cybersecurity:\n\n▪ 250+ rogue browser extensions\n▪ 10M NGINX services at risk\n▪ Ransomware attacks up 23%\n▪ 12,200 online stores hijacked\n▪ AI server hijacking without exploits\n▪ Todoist data breach\n▪ $43.9B cybersecurity megadeal\n\n20 stories. Catch up here ↓ https://t.co/qc5v181DUH",
-    "urls": [
-     {
-      "u": "https://t.co/qc5v181DUH",
-      "d": "thehackernews.com/2026/11/threat…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Ransomware",
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2126030530814656781",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-11-26T19:09:12.000Z",
-    "text": "10 CompTIA prep courses on sale before Black Friday $19.97\nhttps://t.co/MOYTkTOysM\n\nhttps://t.co/MOYTkTOysM",
-    "urls": [
-     {
-      "u": "https://t.co/MOYTkTOysM",
-      "d": "bleepingcomputer.com/offer/deals/10…"
-     },
-     {
-      "u": "https://t.co/MOYTkTOysM",
-      "d": "bleepingcomputer.com/offer/deals/10…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2126028018028257748",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-11-26T18:59:13.000Z",
-    "text": "my brother in Christ, we had a decade of ransomware actors shredding companies entire networks and every file on it. If Artex slop is what makes people care about cybersecurity I will eat lead filings. https://t.co/tqh9EYoASn",
-    "urls": [
-     {
-      "u": "https://t.co/tqh9EYoASn",
-      "d": "x.com/HominesNonGrat…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": true,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Ransomware"
-    ]
-   },
-   {
-    "id": "2126012844713922691",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-11-26T17:58:56.000Z",
-    "text": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026\nhttps://t.co/wxbxEzLeo4\n\nhttps://t.co/wxbxEzLeo4",
-    "urls": [
-     {
-      "u": "https://t.co/wxbxEzLeo4",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/wxbxEzLeo4",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2126009389643358354",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-11-26T17:45:12.000Z",
-    "text": "https://t.co/1DwTeothQX",
-    "urls": [
-     {
-      "u": "https://t.co/1DwTeothQX",
-      "d": "pic.x.com/1DwTeothQX"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2126002600436793825",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-11-26T17:18:13.000Z",
-    "text": "Fake paid expert interviews impersonate brands to steal Google logins\nhttps://t.co/hHlOQDAbvC\n\nhttps://t.co/hHlOQDAbvC",
-    "urls": [
-     {
-      "u": "https://t.co/hHlOQDAbvC",
-      "d": "bleepingcomputer.com/news/apple/fak…"
-     },
-     {
-      "u": "https://t.co/hHlOQDAbvC",
-      "d": "bleepingcomputer.com/news/apple/fak…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125999987477893310",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-11-26T17:07:50.000Z",
-    "text": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ https://t.co/UW4T0C43Bd",
-    "urls": [
-     {
-      "u": "https://t.co/UW4T0C43Bd",
-      "d": "securityweek.com/fifa-says-it-h…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125979723549610469",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-11-26T15:47:19.000Z",
-    "text": "🚨 A phishing kit called DOMDIFFER is getting past security defenses 2–4x more often than its closest rival.\n\nIt mirrors Google’s real login page, evades security scanners, and targets corporate Google and Microsoft accounts.\n\nSee why traditional defenses are missing it: https://t.co/jF0Iqznx9K",
-    "urls": [
-     {
-      "u": "https://t.co/jF0Iqznx9K",
-      "d": "thehackernews.com/2026/11/most-w…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125973917193863413",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-11-26T15:24:15.000Z",
-    "text": "Remus malware steals Gmail messages via fake Google Sheets extension\nhttps://t.co/k0wYnmQgBA\n\nhttps://t.co/k0wYnmQgBA",
-    "urls": [
-     {
-      "u": "https://t.co/k0wYnmQgBA",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/k0wYnmQgBA",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125971810642743361",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-11-26T15:15:52.000Z",
-    "text": "🛑 North Korea-linked hackers have poisoned 7,600+ GitHub repositories to spread malware.\n\nThe PolinRider campaign hijacks legitimate commits, uses Ethereum to conceal C2 infrastructure, and can trigger malware simply by opening a project in VS Code.\n\nHow it works: https://t.co/0pbNFpXsY4",
-    "urls": [
-     {
-      "u": "https://t.co/0pbNFpXsY4",
-      "d": "thehackernews.com/2026/11/north-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2125939268556410891",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-11-26T13:06:34.000Z",
-    "text": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks https://t.co/as0hZDA5ar",
-    "urls": [
-     {
-      "u": "https://t.co/as0hZDA5ar",
-      "d": "securityweek.com/critical-junip…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Exploited in the wild"
-    ]
-   },
-   {
-    "id": "2125916671118549273",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-11-26T11:36:46.000Z",
-    "text": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks https://t.co/c89JNa9jbH",
-    "urls": [
-     {
-      "u": "https://t.co/c89JNa9jbH",
-      "d": "securityweek.com/mitel-micollab…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Zero-day"
-    ]
-   },
-   {
-    "id": "2125899205852188766",
-    "uid": "702994808181170176",
-    "cat": "Vulnerabilities",
-    "at": "2026-11-26T10:27:22.000Z",
-    "text": "off-by-one heap buffer overflow in CalIdentityBindTextQueryArgument https://t.co/SapiSzUFP1",
-    "urls": [
-     {
-      "u": "https://t.co/SapiSzUFP1",
-      "d": "project-zero.issues.chromium.org/issues/5566615…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
    }
   ],
   "digest": {
-   "key": "v1|2126639743358369841,2126654844995874888,2126666227162472794,2126692165082390902,2126700948793724963,2126730908359336400,2126734751381823585,2126734753139179631,2126735781075321045,2126749618121654580,2126750305601945843,2126754908443656641,2126767221922029738,2126784081820299556,2126811780748132670,2126853625372705280,2126892571700109772,2126956016810229805,2126957370224095585,2126970832736137303,2126970836599066676",
-   "overview": "Today's picture is dominated by an unauthenticated RCE zero-day in Cacti with patches available, a supply-chain RAT in two Windows utilities, and several data breaches at education, enterprise and government organizations.",
+   "key": "v1|2126784081820299556,2126811780748132670,2126853625372705280,2126892571700109772,2126956016810229805,2126957370224095585,2126970832736137303,2126970836599066676,2127028611928506774,2127047432097722677,2127059572170924402,2127084165724275177,2127093230323781812,2127101066806194335,2127101703518622170,2127130478914207993",
+   "overview": "Top items are an actively patched Cacti zero-day with unauthenticated RCE, a reported intrusion into an Air Force cloud system, and a New Balance Japan customer data breach; the rest is noise.",
    "themes": [
     {
-     "title": "Cacti unauthenticated RCE zero-day patched",
-     "summary": "Two sources report that Cacti has patched a zero-day, dubbed #4HTTP2ROOT, which is an unauthenticated remote code execution chain affecting Cacti 1.2.31. The Hacker News says fixes are merged across all active branches, with version 1.2.32 pending, and urges users to apply patches now. BleepingComputer confirms a patch has been released.",
+     "title": "Cacti zero-day RCE chain patched, 1.2.32 pending",
+     "summary": "TheHackersNews and BleepinComputer both report fixes for the #4HTTP2ROOT zero-day, an unauthenticated remote code execution chain affecting Cacti 1.2.31. Fixes are merged across active branches, and version 1.2.32 is still pending. TheHackersNews urges applying the patches now. The posts do not give a CVE ID.",
      "posts": [
       "2126956016810229805",
       "2126784081820299556"
@@ -9303,41 +9013,40 @@
      "sources": 2
     },
     {
-     "title": "College Board breach via AI-found signup flaw",
-     "summary": "BleepingComputer reports that College Board, which runs AP and SAT exams, confirmed a breach after threat actors used AI tools to find a vulnerability in its professional account signup page. Attackers accessed personal information and reset student passwords. A vendor storing financial aid data was also reportedly breached in a suspected linked attack.",
+     "title": "New Balance Japan breach exposes 3.7 million records",
+     "summary": "BleepinComputer reports a breach at New Balance Japan that exposed 3.7 million customer records. The post is a single source and gives no further detail on the cause or data types.",
      "posts": [
-      "2126734751381823585",
-      "2126734753139179631"
+      "2127059572170924402"
      ],
      "cves": [],
      "level": "orange",
      "sources": 1
     },
     {
-     "title": "Breaches at SAP, Air Force cloud, Colorado",
-     "summary": "SecurityWeek reports three separate incidents: SAP confirmed a cyberattack, with source code reportedly compromised; hackers got into an Air Force cloud computing system, though critical parts were reportedly not affected; and a Colorado data breach potentially impacts 100,000 people. The posts give few technical details.",
+     "title": "Hackers accessed Air Force cloud computing system",
+     "summary": "SecurityWeek reports, in two posts, that hackers got into the Air Force cloud computing system. The posts say critical parts were not impacted. They do not describe the access method, timeline, or attribution.",
      "posts": [
-      "2126639743358369841",
-      "2126957370224095585",
-      "2126654844995874888"
+      "2127093230323781812",
+      "2126957370224095585"
      ],
      "cves": [],
-     "level": "orange",
+     "level": "green",
      "sources": 1
     },
     {
-     "title": "Q-Dir and DesktopOK utilities push Python RAT",
-     "summary": "BleepingComputer reports that the Q-Dir and DesktopOK Windows utilities were compromised to distribute a Python remote access trojan. The post gives no further technical detail, so defenders should verify these tools' versions and integrity.",
+     "title": "Security tool releases: YARA-X and Wireshark",
+     "summary": "SANS ISC announces new releases of YARA-X 1.24.0 and Wireshark 4.6.10. The posts are release notices only and do not state that the updates include security fixes.",
      "posts": [
-      "2126700948793724963"
+      "2126970836599066676",
+      "2126970832736137303"
      ],
      "cves": [],
      "level": "green",
      "sources": 1
     }
    ],
-   "based_on": 21,
-   "at": "2026-11-29T10:12:03Z",
+   "based_on": 16,
+   "at": "2026-11-29T20:25:04Z",
    "model": "claude-haiku-5-5"
   }
  },
