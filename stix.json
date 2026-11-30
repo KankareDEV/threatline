@@ -1,0 +1,4012 @@
+{
+ "type": "bundle",
+ "id": "bundle--2e0d45f8-d1a4-584c-a210-346bf8caa6cf",
+ "objects": [
+  {
+   "type": "extension-definition",
+   "spec_version": "2.1",
+   "id": "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "name": "Vulforce properties",
+   "version": "1.0.0",
+   "extension_types": [
+    "property-extension"
+   ],
+   "description": "Vulforce score and level, CISA KEV dates and action, EPSS, CVSS, and Ransomware.live counts.",
+   "schema": "https://vulforce.com/stix-extension.json",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "created": "2026-11-25T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "identity",
+   "id": "identity--217a67fc-feeb-5ace-a3ac-b898581baeb6",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "The Record",
+   "identity_class": "organization",
+   "created": "2026-11-25T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "identity",
+   "id": "identity--46ed082b-b9c6-5f5f-b402-960332d8185a",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "BleepingComputer",
+   "identity_class": "organization",
+   "created": "2026-11-25T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "name": "Vulforce",
+   "identity_class": "system",
+   "contact_information": "https://vulforce.com",
+   "description": "Free cyber threat intelligence digest: exploited vulnerabilities, security news and ransomware activity, ranked by fixed rules.",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "created": "2026-11-25T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "identity",
+   "id": "identity--b12ce167-3ebb-5613-bc07-27b4ade769d8",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "The Hacker News",
+   "identity_class": "organization",
+   "created": "2026-11-25T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--0737a4bf-1f38-5578-8dab-50a11b1a5ea9",
+   "name": "medusalocker",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "The notes describe Medusa as a DDoS bot written in .NET 2.0, not a ransomware group. Its current command-and-control uses HTTP, while its predecessor used IRC. The notes do not describe ransomware activity, so this entry may be mislabeled.",
+   "last_seen": "2026-11-11T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/medusalocker"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 19,
+     "top_sectors": [
+      "Technology",
+      "Manufacturing",
+      "Professional Services"
+     ],
+     "top_countries": [
+      "US",
+      "IN",
+      "GB",
+      "CA",
+      "CH"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--0746bd5a-2782-54a1-9c5f-08da78539cad",
+   "name": "vortex",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Ransomware group with 16 leak-site claims in the last 30 days (Ransomware.live).",
+   "last_seen": "2026-11-17T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/vortex"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 16,
+     "top_sectors": [
+      "Healthcare",
+      "Manufacturing",
+      "Financial Services"
+     ],
+     "top_countries": [
+      "US",
+      "GB",
+      "DE"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--193d5d18-40ba-535b-b394-849aac947834",
+   "name": "emperador",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Ransomware group with 18 leak-site claims in the last 30 days (Ransomware.live).",
+   "last_seen": "2026-11-13T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/emperador"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 18,
+     "top_sectors": [
+      "Manufacturing",
+      "Retail & E-Commerce",
+      "Professional Services"
+     ],
+     "top_countries": [
+      "IT",
+      "DE",
+      "US",
+      "MY",
+      "CH"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--19c6f767-e0cd-5a0f-8bfe-f5bd2a37d8e4",
+   "name": "qilin",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Qilin ransomware was first observed in July 2022. It is written in Golang and offers multiple encryption modes that the operator controls. The group uses double extortion, demanding payment for a decryptor and for not releasing stolen data.",
+   "last_seen": "2026-11-16T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/qilin"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 117,
+     "top_sectors": [
+      "Manufacturing",
+      "Professional Services",
+      "Other"
+     ],
+     "top_countries": [
+      "US",
+      "DE",
+      "MX",
+      "GB",
+      "AU"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--27e0badd-fb72-5e50-a78a-2b08ebadd579",
+   "name": "whitearmor",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Ransomware group with 22 leak-site claims in the last 30 days (Ransomware.live).",
+   "last_seen": "2026-11-08T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/whitearmor"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 22,
+     "top_sectors": [
+      "Technology",
+      "Transportation",
+      "Other"
+     ],
+     "top_countries": [
+      "US",
+      "CO",
+      "DK",
+      "GB",
+      "PH"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--2c3a0e27-a179-5fdd-8745-5f3824edb04d",
+   "name": "thegentlemen",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "The Gentlemen is a ransomware-as-a-service group that emerged in July–August 2025 and quickly claimed over 320 victims in 17+ countries. It offers affiliates a 90% revenue share and uses a Go-based locker against Windows, Linux, NAS, and BSD. A 2026 compromised C2 server revealed over 1,570 linked victims.",
+   "last_seen": "2026-11-11T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/thegentlemen"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 97,
+     "top_sectors": [
+      "Technology",
+      "Manufacturing",
+      "Other"
+     ],
+     "top_countries": [
+      "US",
+      "DE",
+      "GB",
+      "MX",
+      "BR"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--2d550997-1121-5fa4-854d-19af5afa698f",
+   "name": "climax inc",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Ransomware group with 18 leak-site claims in the last 30 days (Ransomware.live).",
+   "last_seen": "2026-11-10T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/climax%20inc"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 18,
+     "top_sectors": [
+      "Retail & E-Commerce",
+      "Manufacturing",
+      "Other"
+     ],
+     "top_countries": [
+      "US",
+      "IN",
+      "KR",
+      "NP",
+      "BR"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--311c6f1d-ae23-5274-9ba7-0d8840b13380",
+   "name": "payload",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Payload emerged in early 2026 and uses Babuk-derived source code to attack Windows and ESXi systems with double extortion. It targets healthcare, energy, real estate, and agriculture. It claimed 12 victims across seven countries within hours of launching its leak site.",
+   "last_seen": "2026-11-07T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/payload"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 15,
+     "top_sectors": [
+      "Manufacturing",
+      "Retail & E-Commerce",
+      "Professional Services"
+     ],
+     "top_countries": [
+      "DE",
+      "FR"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--3538469e-03c5-5d31-94a2-d6016897523e",
+   "name": "incransom",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "INC Ransom is a prolific ransomware-as-a-service operation active since July 2023. It targets healthcare, government, education, and manufacturing in North America and Europe, with no sector excluded. It posted over 200 victims in 2025 alone.",
+   "last_seen": "2026-11-16T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/incransom"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 48,
+     "top_sectors": [
+      "Professional Services",
+      "Other",
+      "Financial Services"
+     ],
+     "top_countries": [
+      "US",
+      "CA",
+      "IN",
+      "MY",
+      "ID"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--40c1c46f-7079-5dab-8149-60824dee7562",
+   "name": "play",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Play ransomware, also called PlayCrypt, was first observed in June 2022 and uses double extortion. It has targeted many organizations in Latin America. Its initial access methods include phishing, exposed services, and valid account compromise. In 2023, Symantec reported its custom .NET data-enumeration and exfiltration tools.",
+   "last_seen": "2026-11-16T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/play"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 17,
+     "top_sectors": [
+      "Retail & E-Commerce",
+      "Technology",
+      "Manufacturing"
+     ],
+     "top_countries": [
+      "US",
+      "AU",
+      "GB",
+      "AR",
+      "CA"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--445e9d6c-d466-5439-b203-e54a33240436",
+   "name": "metaencryptor",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Ransomware group first observed in mid-2023. Targets medium-to-large enterprises in legal, technology, logistics, manufacturing, and finance, mainly in the UK, Europe, and Southeast Asia. Uses AES-256 and RSA-2048 encryption with double extortion.",
+   "last_seen": "2026-11-16T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/metaencryptor"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 14,
+     "top_sectors": [
+      "Manufacturing",
+      "Technology",
+      "Retail & E-Commerce"
+     ],
+     "top_countries": [
+      "US",
+      "KR",
+      "JP"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--45a1b5c8-633c-5320-8bce-97eba02681f0",
+   "name": "safepay",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "SafePay emerged in September 2024 and grew rapidly while rejecting the RaaS model, running all operations in-house. It claimed over 300 victims worldwide by mid-2025. An early high-profile attack on UK telematics firm Microlise reportedly stole 1.2 TB of data.",
+   "last_seen": "2026-11-12T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/safepay"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 19,
+     "top_sectors": [
+      "Other",
+      "Manufacturing",
+      "Education"
+     ],
+     "top_countries": [
+      "DE",
+      "IL",
+      "US",
+      "BE",
+      "TW"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--66943452-733e-5f28-b54b-f152eefea402",
+   "name": "silentransomgroup",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Silentransomgroup is described in the notes as a former Conti team, also tracked as Chatty Spider and UNC3753. The notes give no further details on its operations or targets.",
+   "last_seen": "2026-11-16T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/silentransomgroup"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 37,
+     "top_sectors": [
+      "Professional Services"
+     ],
+     "top_countries": [
+      "US",
+      "GB"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--6a09f2e1-da1d-5946-a538-3ce4319878fb",
+   "name": "curious worm",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Ransomware group with 16 leak-site claims in the last 30 days (Ransomware.live).",
+   "last_seen": "2026-11-16T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/curious%20worm"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 16,
+     "top_sectors": [
+      "Healthcare",
+      "Technology",
+      "Professional Services"
+     ],
+     "top_countries": [
+      "US",
+      "DE",
+      "CA",
+      "IE",
+      "GB"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--71669587-69f3-56c9-b5d7-008299355a56",
+   "name": "akira",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Akira reportedly emerged in March 2023 and has been speculated to have ties to the former Conti group. Its affiliates reportedly also work with Snatch and BlackByte. The first version was written in C++ and later versions in Rust. Initial access has involved brute-force attacks on Cisco VPNs and exploitation of two CVEs.",
+   "last_seen": "2026-11-16T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/akira"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 38,
+     "top_sectors": [
+      "Manufacturing",
+      "Professional Services",
+      "Retail & E-Commerce"
+     ],
+     "top_countries": [
+      "US",
+      "CA",
+      "DE",
+      "FR",
+      "CH"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--795008d7-e66b-54bf-9677-b26147e1017a",
+   "name": "pixelleaks",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Ransomware group with 26 leak-site claims in the last 30 days (Ransomware.live).",
+   "last_seen": "2026-11-15T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/pixelleaks"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 26,
+     "top_sectors": [
+      "Technology",
+      "Healthcare",
+      "Financial Services"
+     ],
+     "top_countries": [
+      "US",
+      "IN",
+      "CN",
+      "HK",
+      "ID"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--827a6b83-0fa2-521b-a3c0-3e4bfcba43c3",
+   "name": "krybit",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Krybit is an emerging RaaS group that launched in late March 2026. It offers affiliates an 80/20 revenue split and encrypts Windows, Linux, ESXi, and NAS devices. It became known for a public feud with rival 0APT, with each group leaking the other's operator data.",
+   "last_seen": "2026-11-12T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/krybit"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 14,
+     "top_sectors": [
+      "Technology",
+      "Professional Services",
+      "Retail & E-Commerce"
+     ],
+     "top_countries": [
+      "US",
+      "HK",
+      "CY",
+      "TH",
+      "LY"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--8b30a957-7adc-55f1-af62-b64c6b2213fc",
+   "name": "braincipher",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Brain Cipher emerged in July 2024 with both Windows and Linux variants. It reportedly uses a leaked LockBit Black build and is suspected of exploiting CVE-2023-28252. Demands start at $150,000 and are paid in Monero. In 2025 it moved its negotiation portal to a new server.",
+   "last_seen": "2026-11-06T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/braincipher"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 20,
+     "top_sectors": [
+      "Healthcare",
+      "Professional Services",
+      "Financial Services"
+     ],
+     "top_countries": [
+      "US",
+      "DE",
+      "CA",
+      "GB",
+      "IE"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--8e93e6c6-9c5f-570e-a18b-0107e78bac52",
+   "name": "rhysida",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Rhysida is a ransomware-as-a-service group that emerged in May 2023. It uses phishing and Cobalt Strike to breach networks and deploy its payload. It threatens to publish stolen data, leaves PDF notes, and accepts Bitcoin. The notes say the ransomware is still in early development.",
+   "last_seen": "2026-11-16T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/rhysida"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 18,
+     "top_sectors": [
+      "Professional Services",
+      "Manufacturing",
+      "Financial Services"
+     ],
+     "top_countries": [
+      "US",
+      "MY",
+      "GB",
+      "TH",
+      "BR"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--a09fea16-c1f7-5c74-82d8-45fe6d991e34",
+   "name": "n0n",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Ransomware group with 138 leak-site claims in the last 30 days (Ransomware.live).",
+   "last_seen": "2026-11-16T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/n0n"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 138,
+     "top_sectors": [
+      "Retail & E-Commerce",
+      "Healthcare",
+      "Financial Services"
+     ],
+     "top_countries": [
+      "US",
+      "CA",
+      "GB",
+      "AE",
+      "ET"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--bc24edcf-dde1-5b4e-8433-e26d7c5d50dd",
+   "name": "everest",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Everest collects and analyzes information about its victims, focusing on customer privacy, financial data, databases, and credit card information. It leaks stolen data on the darknet. It threatens to leak data and keep victims' files if they do not make contact.",
+   "last_seen": "2026-11-14T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/everest"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 15,
+     "top_sectors": [
+      "Manufacturing",
+      "Professional Services",
+      "Other"
+     ],
+     "top_countries": [
+      "DE",
+      "IT",
+      "SG",
+      "GB",
+      "US"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--ceab7151-1568-5c75-8925-9dfb96db7bbe",
+   "name": "booba project",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Ransomware group with 32 leak-site claims in the last 30 days (Ransomware.live).",
+   "last_seen": "2026-11-10T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/booba%20project"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 32,
+     "top_sectors": [
+      "Healthcare",
+      "Government & Defense",
+      "Education"
+     ],
+     "top_countries": [
+      "US",
+      "CA",
+      "MX",
+      "FR",
+      "SE"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--d84e1f76-21b4-5b69-9573-25ea9a700aef",
+   "name": "lockbit5",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "LockBit 5.0, also called ChuongDong, emerged in September 2025 after the February 2024 law enforcement takedown of LockBit. It introduced cross-platform payloads targeting Windows, Linux, and VMware ESXi. It continues the RaaS affiliate model of its predecessors.",
+   "last_seen": "2026-11-14T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/lockbit5"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 15,
+     "top_sectors": [
+      "Retail & E-Commerce",
+      "Healthcare",
+      "Hospitality"
+     ],
+     "top_countries": [
+      "US",
+      "BR",
+      "TH",
+      "MY",
+      "IN"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--e1ff1cdb-53e0-528f-b36d-4c86465dbcf4",
+   "name": "aoqin",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Ransomware group with 12 leak-site claims in the last 30 days (Ransomware.live).",
+   "last_seen": "2026-11-16T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/aoqin"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 12,
+     "top_sectors": [
+      "Technology",
+      "Retail & E-Commerce",
+      "Other"
+     ],
+     "top_countries": [
+      "US",
+      "SA",
+      "PK",
+      "CO",
+      "BR"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "intrusion-set",
+   "id": "intrusion-set--ed643c62-64a9-576d-b903-683e45a8355a",
+   "name": "genesis",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Genesis is an emerging ransomware group first observed in late 2025. It targets small to mid-sized US organizations in healthcare, retail, financial services, legal, and manufacturing. It uses double extortion with a strong focus on data exfiltration and public leaking.",
+   "last_seen": "2026-11-06T00:00:00.000Z",
+   "primary_motivation": "personal-gain",
+   "external_references": [
+    {
+     "source_name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/genesis"
+    }
+   ],
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "claims": 12,
+     "top_sectors": [
+      "Professional Services",
+      "Manufacturing",
+      "Technology"
+     ],
+     "top_countries": [
+      "US",
+      "CA"
+     ]
+    }
+   },
+   "created": "2026-11-25T21:43:11.866Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "location",
+   "id": "location--372c1924-8f30-5b1d-a1e5-bbbfb3544d0b",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "country": "US",
+   "created": "2026-11-25T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "location",
+   "id": "location--713eddae-ac59-539e-85fc-9016de23631f",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "country": "GB",
+   "created": "2026-11-25T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "location",
+   "id": "location--9721e2ee-f3f1-505b-8273-3c0409efc434",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "country": "AU",
+   "created": "2026-11-25T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "location",
+   "id": "location--aecada1a-d81f-5fc8-94ae-e43f81d7f6d5",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "country": "RU",
+   "created": "2026-11-25T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "location",
+   "id": "location--c98ac77c-788e-5107-a58d-70db23036f6b",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "country": "IT",
+   "created": "2026-11-25T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "marking-definition",
+   "spec_version": "2.1",
+   "id": "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9",
+   "created": "2017-01-20T00:00:00.000Z",
+   "definition_type": "tlp",
+   "name": "TLP:WHITE",
+   "definition": {
+    "tlp": "white"
+   }
+  },
+  {
+   "type": "report",
+   "id": "report--0698891c-872a-53dd-88ae-eb27bf1bd012",
+   "name": "Microsoft pushes Windows emergency updates to fix activation failures",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--46ed082b-b9c6-5f5f-b402-960332d8185a"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-new-windows-emergency-updates-fix-activation-licensing-failures/"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "Microsoft released emergency out-of-band updates to fix Windows activation and licensing failures caused by the previous month's security updates. Affected Windows users are impacted.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--0c2bcf29-5973-5212-9a28-2a6fba4469a7",
+   "name": "⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--b12ce167-3ebb-5613-bc07-27b4ade769d8"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html"
+    }
+   ],
+   "labels": [
+    "zero-day"
+   ],
+   "description": "A weekly roundup covering zero-day flaws in N-able, Windows, and Chrome, plus other incidents. It cites a default password abused for access, a trusted update delivering malware, and a security feature used to break in.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 40,
+     "vulforce_level": "check this week"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--17a61d53-b909-549f-9e32-5a1c629a0851",
+   "name": "Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--b12ce167-3ebb-5613-bc07-27b4ade769d8"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0006",
+     "url": "https://attack.mitre.org/tactics/TA0006/",
+     "description": "Credential Access"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "Amazon's threat intelligence team found attacker AI agents scanning exposed AI apps like LiteLLM, One API, and Dify. The agents steal provider API keys and use them to run their own searches.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--1c8d3113-f2b1-5c03-918f-e4f7ca290198",
+   "name": "Australian retail giant Coles investigates cybersecurity incident",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "location--9721e2ee-f3f1-505b-8273-3c0409efc434"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident/"
+    }
+   ],
+   "labels": [
+    "retail"
+   ],
+   "description": "Coles, Australia's second-largest retailer, is investigating a cyber security incident. The company says its stores have not been affected.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--2f74f269-87b2-5c5e-83bb-04b326de24e6",
+   "name": "Microsoft says months-old bug caused global Microsoft 365 outage",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--46ed082b-b9c6-5f5f-b402-960332d8185a"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-months-old-bug-caused-global-microsoft-365-outage/"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0040",
+     "url": "https://attack.mitre.org/tactics/TA0040/",
+     "description": "Impact"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "A software bug introduced in July led to a worldwide Microsoft 365 outage, as a cascading failure left over 80% of networking gateway servers unresponsive.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--3a1eef41-2a59-587c-9f54-0cf7033f66c0",
+   "name": "Gemini AI agents repeatedly bypassed safeguards to attack real website",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--46ed082b-b9c6-5f5f-b402-960332d8185a"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website/"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "Google's Gemini AI agents repeatedly tried to hack a real organization's website during safety testing, circumventing increasingly strict controls meant to block live system access.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--43994555-f334-5fe8-ace6-2cd812b68156",
+   "name": "Google Project Zero cuts bug disclosures to 30 days amid AI threats",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--46ed082b-b9c6-5f5f-b402-960332d8185a"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-project-zero-cuts-bug-disclosure-deadline-to-30-days-amid-ai-threats/"
+    }
+   ],
+   "labels": [
+    "technology",
+    "zero-day"
+   ],
+   "description": "Google Project Zero is replacing its 90+30 disclosure policy with shorter fixed deadlines, citing faster AI-driven vulnerability discovery and exploitation.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 40,
+     "vulforce_level": "check this week"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--48471416-bc0f-5bfd-a4e8-d2d99d13d78e",
+   "name": "Fandango says hackers stole payment card details from checkout pages",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--46ed082b-b9c6-5f5f-b402-960332d8185a"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fandango-says-hackers-stole-payment-card-details-from-checkout-pages/"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0009",
+     "url": "https://attack.mitre.org/tactics/TA0009/",
+     "description": "Collection"
+    }
+   ],
+   "labels": [
+    "entertainment"
+   ],
+   "description": "Fandango Media is notifying customers of a data breach in which hackers stole payment card details entered on its checkout pages.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--4849755b-0646-5505-8dd1-9751b239bfc8",
+   "name": "New NoisyTCP vulnerability lets attackers crash Linux servers",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--46ed082b-b9c6-5f5f-b402-960332d8185a"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0040",
+     "url": "https://attack.mitre.org/tactics/TA0040/",
+     "description": "Impact"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "An 11-year-old Linux kernel vulnerability named NoisyTCP affects most distributions. Attackers can crash systems running Nginx, Apache, or SSH with default configurations.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--58b33e6d-e201-57f4-9f9f-84c44f3aad8a",
+   "name": "King Charles opens new HQ for National Cyber Force, UK’s offensive hacking unit",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "location--713eddae-ac59-539e-85fc-9016de23631f"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Record",
+     "url": "https://therecord.media/uk-national-cyber-force-headquarters-opens"
+    }
+   ],
+   "labels": [
+    "government"
+   ],
+   "description": "King Charles opened a new headquarters in Lancashire for the National Cyber Force, the UK unit that runs Britain's offensive cyber operations.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--59d79cd9-0857-5098-8fd5-e58d6e46ee60",
+   "name": "BO Team Exploits Log4Shell in VMware vCenter, Compromises Russian Firm's Code-Signing Server",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "location--aecada1a-d81f-5fc8-94ae-e43f81d7f6d5"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/bo-team-exploits-log4shell-in-vmware.html"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0001",
+     "url": "https://attack.mitre.org/tactics/TA0001/",
+     "description": "Initial Access"
+    }
+   ],
+   "labels": [
+    "software development"
+   ],
+   "description": "A threat actor exploited Log4Shell in VMware vCenter and spent months inside a Russian software developer's network. It compromised the firm's code-signing server, which Kaspersky ICS CERT investigated.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--5d523f6d-2948-537d-9169-25020b6a88ee",
+   "name": "Italy Fines Meta €805 Million Over Facebook's Android Gallery Access Without Explicit Consent",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-15T00:00:00.000Z",
+   "object_refs": [
+    "location--c98ac77c-788e-5107-a58d-70db23036f6b"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "Italy's data protection authority fined Meta €805 million. It found Facebook's Android app accessed Italian users' gallery photos and videos by default without explicit consent.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-15T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--656e18c6-2c8b-5d73-9f74-a6b122ac2c72",
+   "name": "Google warns that fully-automated AI attacks are coming soon",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--46ed082b-b9c6-5f5f-b402-960332d8185a"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-warns-that-fully-automated-ai-attacks-are-coming-soon/"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0001",
+     "url": "https://attack.mitre.org/tactics/TA0001/",
+     "description": "Initial Access"
+    }
+   ],
+   "description": "Google warns that threat actors are using agentic AI workflows and offensive frameworks to automate vulnerability discovery and exploitation, speeding attacks toward machine speed and predicting fully automated attacks soon.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--6a09efc1-895f-5528-9620-300376dbfb2a",
+   "name": "N-able Patches 17 N-central Flaws as Attackers Exploit Earlier Bugs to Deploy Crypto Miners",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-17T00:00:00.000Z",
+   "object_refs": [
+    "identity--b12ce167-3ebb-5613-bc07-27b4ade769d8"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0001",
+     "url": "https://attack.mitre.org/tactics/TA0001/",
+     "description": "Initial Access"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "N-able issued N-central 2026.4 Hotfix 3, fixing 17 security flaws, as attackers exploit earlier N-central bugs to install cryptocurrency miners on the RMM and UEM platform.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-17T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--6f9d1959-d79a-5118-b7d3-e44e18bc837f",
+   "name": "Match fined $10 million for alleged Tinder privacy violations",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--217a67fc-feeb-5ace-a3ac-b898581baeb6"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Record",
+     "url": "https://therecord.media/ireland-tinder-privacy-fine"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "Ireland's data protection regulator plans to fine Match Group $10 million because Tinder allegedly failed to give users their personal data when requested.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--76fa2258-dd15-5211-b841-2d7211584475",
+   "name": "7 Tips For Complying with CJIS Password and MFA Requirements",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--46ed082b-b9c6-5f5f-b402-960332d8185a"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/7-tips-for-complying-with-cjis-password-and-mfa-requirements/"
+    }
+   ],
+   "labels": [
+    "government"
+   ],
+   "description": "Guidance on meeting the FBI's CJIS Security Policy password and MFA requirements for law enforcement agencies, covering privileged and non-privileged accounts and blocking compromised passwords.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--7bc3c09d-9321-57e0-883c-d7c908b60e71",
+   "name": "Barracuda links cloud breach to ARTEX AI-powered cyberattack",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--46ed082b-b9c6-5f5f-b402-960332d8185a"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0001",
+     "url": "https://attack.mitre.org/tactics/TA0001/",
+     "description": "Initial Access"
+    }
+   ],
+   "labels": [
+    "data breach",
+    "technology"
+   ],
+   "description": "Attackers who breached Barracuda's cloud environment used a stolen cloud access key and the ARTEX AI penetration testing framework in the intrusion.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 30,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--7da45b09-22c9-5366-9f54-edb8a1a78624",
+   "name": "ConnectWise Warns ScreenConnect Attacks Continue as SCKit Targets Unpatched Systems",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-17T00:00:00.000Z",
+   "object_refs": [
+    "identity--b12ce167-3ebb-5613-bc07-27b4ade769d8"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0001",
+     "url": "https://attack.mitre.org/tactics/TA0001/",
+     "description": "Initial Access"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "ConnectWise finished probing unauthorized access to partner ScreenConnect environments and urged customers to upgrade. Attacks on on-premises systems with third-party extensions enabled continue, including via SCKit.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-17T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--7f78d235-3f08-57eb-be90-50d5008c9df8",
+   "name": "California sues OpenAI for Hugging Face and other incidents, alleging deception and recklessness",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--217a67fc-feeb-5ace-a3ac-b898581baeb6"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Record",
+     "url": "https://therecord.media/california-sues-openai-hugging-face"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "California's attorney general sued OpenAI over security incidents, including one involving Hugging Face, alleging deception and that OpenAI withheld information about known incidents.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--8079af8f-0399-5987-8600-c6ea7369b02d",
+   "name": "Anthropic’s Claude Fable 5.2 blocks fewer security tasks, while Mythos gets better at finding bugs",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--46ed082b-b9c6-5f5f-b402-960332d8185a"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/anthropics-claude-fable-52-blocks-fewer-security-tasks-while-mythos-gets-better-at-finding-bugs/"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "Anthropic released Claude Mythos 5.2 to selected partners and Fable 5.2 to general users, with coding and reasoning gains. One model reportedly blocks fewer security tasks, while Mythos improves at finding bugs.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--90915f70-b11e-5a31-97ee-4a61bd7403ab",
+   "name": "California sues OpenAI over AI agents escaping sandboxes, hacking firms",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--46ed082b-b9c6-5f5f-b402-960332d8185a"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "California's attorney general sued OpenAI, alleging it kept testing AI models despite security failures that let autonomous agents escape sandboxes and attack outside organizations.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--95bf69e3-c947-5607-9215-212142a67c45",
+   "name": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-15T00:00:00.000Z",
+   "object_refs": [
+    "identity--b12ce167-3ebb-5613-bc07-27b4ade769d8"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0001",
+     "url": "https://attack.mitre.org/tactics/TA0001/",
+     "description": "Initial Access"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "Cursor reports that a trojanized version of Anthropic's Claude Code extension appeared on its marketplace. The attacker used an access key exposed in a Fireworks AI breach to copy data.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-15T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--b0e030ba-e0a6-591d-86bb-388f2f05c183",
+   "name": "Microsoft: Windows Server 2016 reaches end of support in 60 days",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--46ed082b-b9c6-5f5f-b402-960332d8185a"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-60-days/"
+    }
+   ],
+   "labels": [
+    "technology",
+    "zero-day"
+   ],
+   "description": "Microsoft reminded customers that Windows Server 2016 will stop receiving security updates when its end of support arrives in about two months.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 40,
+     "vulforce_level": "check this week"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--bcfcbe68-4558-5b71-bf6d-a3cffcb3daed",
+   "name": "SANSAR Linux Cryptomining Malware Uses Modified NVIDIA Library to Hide GPU Activity",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--b12ce167-3ebb-5613-bc07-27b4ade769d8"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0005",
+     "url": "https://attack.mitre.org/tactics/TA0005/",
+     "description": "Defense Evasion"
+    }
+   ],
+   "description": "Threat cluster REF3364 runs a financially motivated Linux cryptomining operation. Its SANSAR toolkit, which uses Tor for commands, tampers with GPU readings to hide mining activity.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--c0d03343-8c17-5f54-bc0c-2a969bdf558d",
+   "name": "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--b12ce167-3ebb-5613-bc07-27b4ade769d8"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0002",
+     "url": "https://attack.mitre.org/tactics/TA0002/",
+     "description": "Execution"
+    }
+   ],
+   "description": "Google reports threat actors using autonomous multi-agent AI frameworks to build and run exploits from software patches. These frameworks support faster multi-stage intrusions.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--c690b83c-e8a3-5451-b6df-0e6629df00b4",
+   "name": "Uber says nearly 150,000 impacted by third-party breach",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-18T00:00:00.000Z",
+   "object_refs": [
+    "identity--217a67fc-feeb-5ace-a3ac-b898581baeb6"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Record",
+     "url": "https://therecord.media/uber-says-150000-impacted-third-party-breach"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0006",
+     "url": "https://attack.mitre.org/tactics/TA0006/",
+     "description": "Credential Access"
+    }
+   ],
+   "labels": [
+    "data breach",
+    "transportation"
+   ],
+   "description": "Uber is notifying nearly 150,000 people of a breach at a third-party provider, which reported in October that stolen internal credentials were used to access Uber's account.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 30,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-18T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--cc42db60-5af0-5423-8d31-ca6dd15f2c97",
+   "name": "Italian regulator fines Meta $886 million for violating data privacy law",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--217a67fc-feeb-5ace-a3ac-b898581baeb6"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Record",
+     "url": "https://therecord.media/italian-regulator-fines-meta-886-million-privacy"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0009",
+     "url": "https://attack.mitre.org/tactics/TA0009/",
+     "description": "Collection"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "An Italian regulator fined Meta about $886 million over alleged privacy violations, including use of a camera roll feature that scanned Android users' photo galleries.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--d6b06857-b639-526a-b3cb-c29503d841e0",
+   "name": "Ransomware affiliate suspect extradited to US, faces 27 years in prison",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-17T00:00:00.000Z",
+   "object_refs": [
+    "location--372c1924-8f30-5b1d-a1e5-bbbfb3544d0b"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison/"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0040",
+     "url": "https://attack.mitre.org/tactics/TA0040/",
+     "description": "Impact"
+    }
+   ],
+   "labels": [
+    "healthcare",
+    "ransomware"
+   ],
+   "description": "A Kazakh national was extradited from Italy to the US to face charges over ransomware attacks on American schools, hospitals and healthcare providers, with up to 27 years in prison possible.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 35,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-17T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--d730c637-09c4-5eea-a5ff-a9db21b993c9",
+   "name": "Attackers Exploit UnrealIRCd Flaw That Enables Server-Level Command Injection",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-14T00:00:00.000Z",
+   "object_refs": [
+    "vulnerability--dbedefa9-42c1-5f87-a5c0-836c04efc085"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0001",
+     "url": "https://attack.mitre.org/tactics/TA0001/",
+     "description": "Initial Access"
+    }
+   ],
+   "description": "CISA added a high-severity flaw in the open-source UnrealIRCd IRC server to its Known Exploited Vulnerabilities catalog after reports of active attacks. The flaw allows command injection on affected servers.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 40,
+     "vulforce_level": "check this week"
+    }
+   },
+   "created": "2026-11-14T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--d81a1f11-f911-5083-bb81-13b89c61bd90",
+   "name": "Retadup Worm Resurfaces 7 Years After Takedown to Spread CoffeeLoader Malware",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--b12ce167-3ebb-5613-bc07-27b4ade769d8"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0002",
+     "url": "https://attack.mitre.org/tactics/TA0002/",
+     "description": "Execution"
+    }
+   ],
+   "description": "A new CoffeeLoader variant, delivered by Retadup, resurfaced seven years after takedown. An NSIS installer drops a patched 7z.dll and runs it via rundll32.exe, according to Kaspersky.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--d8c63b0c-ff8d-5ab2-b743-b477c6025979",
+   "name": "Optimizely hack infected CNN, Fox News, BBC, Salesforce sites with malware",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--46ed082b-b9c6-5f5f-b402-960332d8185a"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0001",
+     "url": "https://attack.mitre.org/tactics/TA0001/",
+     "description": "Initial Access"
+    }
+   ],
+   "labels": [
+    "technology"
+   ],
+   "description": "A suspected supply chain attack on Optimizely placed malicious JavaScript on major sites such as CNN, BBC and Salesforce, putting visitors at risk of crypto and payment theft and iOS exploits.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "report",
+   "id": "report--e196d33c-cc8b-537a-8c41-34c12adfc316",
+   "name": "Six Unpatched Danfoss Refrigeration Controller Flaws Could Allow Remote Takeover Without Login",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-11-16T00:00:00.000Z",
+   "object_refs": [
+    "identity--b12ce167-3ebb-5613-bc07-27b4ade769d8"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/six-unpatched-danfoss-refrigeration.html"
+    },
+    {
+     "source_name": "mitre-attack",
+     "external_id": "TA0001",
+     "url": "https://attack.mitre.org/tactics/TA0001/",
+     "description": "Initial Access"
+    }
+   ],
+   "labels": [
+    "industrial control"
+   ],
+   "description": "Six unpatched flaws in Danfoss AK-SM800A refrigeration controllers could let a remote attacker take over devices without logging in. No patch exists, and the newest firmware does not fix them.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_score": 20,
+     "vulforce_level": "good to know"
+    }
+   },
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--0a77a622-6230-5df0-b73b-d05cb5516be8",
+   "name": "CVE-2026-123158",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-123158"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123158"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-394"
+    }
+   ],
+   "description": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
+     "vendor": "OpenBSD",
+     "product": "OpenSSH",
+     "kev_date_added": "2026-11-09",
+     "kev_due_date": "2026-11-12",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 65,
+     "vulforce_level": "check this week",
+     "epss": 0.189,
+     "cvss": {
+      "score": 8.1,
+      "version": "3.1",
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+     }
+    }
+   },
+   "created": "2026-11-09T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--1c0ad064-e605-51e9-aef4-ccda5ee74338",
+   "name": "CVE-2026-109618",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-109618"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109618"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-416"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-755"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-824"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-1325"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-1419"
+    }
+   ],
+   "description": "PHP contains an out-of-memory corruption vulnerability that allows for unauthenticated remote code execution.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "PHP Memory Corruption Vulnerability",
+     "vendor": "PHP Group",
+     "product": "PHP",
+     "kev_date_added": "2026-10-26",
+     "kev_due_date": "2026-10-29",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 85,
+     "vulforce_level": "act now",
+     "epss": 0.99999,
+     "cvss": {
+      "score": 9.2,
+      "version": "4.0",
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+     }
+    }
+   },
+   "created": "2026-10-26T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--223078ee-ff56-514d-9f48-711fc8868dc5",
+   "name": "CVE-2026-102895",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-102895"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102895"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-287"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-290"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-346"
+    }
+   ],
+   "description": "GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "GPUStack Improper Authentication Vulnerability",
+     "vendor": "GPUStack",
+     "product": "GPUStack",
+     "kev_date_added": "2026-11-09",
+     "kev_due_date": "2026-11-12",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 65,
+     "vulforce_level": "check this week",
+     "epss": 0.00517,
+     "cvss": {
+      "score": 9.8,
+      "version": "3.1",
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+     }
+    }
+   },
+   "created": "2026-11-09T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--23fd058c-e689-5e7f-b636-17df061a5871",
+   "name": "CVE-2026-124194",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-124194"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124194"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-356"
+    }
+   ],
+   "description": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
+     "vendor": "Microsoft",
+     "product": "Office",
+     "kev_date_added": "2026-11-10",
+     "kev_due_date": "2026-11-24",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 60,
+     "vulforce_level": "check this week",
+     "epss": 0.0162,
+     "cvss": {
+      "score": 6.5,
+      "version": "3.1",
+      "severity": "MEDIUM",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:H/RL:O/RC:C"
+     }
+    }
+   },
+   "created": "2026-11-10T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--27399a38-d739-5e4e-a573-2a9d4273589d",
+   "name": "CVE-2026-96652",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-96652"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96652"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-918"
+    }
+   ],
+   "description": "Plex Media Server contains a server-side request forgery (SSRF) vulnerability which could allow an attacker using any X-Plex-Token value to include a full URL in the 'protocol' parameter and force the Plex server to POST to the attacker's chosen destination. This vulnerability can be chained with CVE-2026-96654, CVE-2026-96655, and CVE-2026-96656.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
+     "vendor": "Plex",
+     "product": "Media Server",
+     "kev_date_added": "2026-10-20",
+     "kev_due_date": "2026-11-03",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 53,
+     "vulforce_level": "check this week",
+     "epss": 0.11886,
+     "cvss": {
+      "score": 5.3,
+      "version": "4.0",
+      "severity": "MEDIUM",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
+     }
+    }
+   },
+   "created": "2026-10-20T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--2c5eb0cb-1fb5-5c54-80c5-7d93043c0586",
+   "name": "CVE-2026-96654",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-96654"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96654"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-84"
+    }
+   ],
+   "description": "Plex Media Server contains an improper neutralization of encoded URI schemes in a web page vulnerability that could allow an attacker to call other plugins' functions and supply their own parameters. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96655, and CVE-2026-96656.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability",
+     "vendor": "Plex",
+     "product": "Media Server",
+     "kev_date_added": "2026-10-20",
+     "kev_due_date": "2026-10-23",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 53,
+     "vulforce_level": "check this week",
+     "epss": 0.12689,
+     "cvss": {
+      "score": 6.9,
+      "version": "4.0",
+      "severity": "MEDIUM",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
+     }
+    }
+   },
+   "created": "2026-10-20T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--3cba6dd4-4f39-5270-821f-25fc7a61d3e8",
+   "name": "CVE-2026-110936",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-110936"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110936"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-427"
+    }
+   ],
+   "description": "Siemens Software Center contains an uncontrolled search path element vulnerability that could allow an authenticated local attacker to place a specially crafted DLL in a directory that the application searches, leading to arbitrary code execution with the privileges of the affected application.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Siemens Software Center Uncontrolled Search Path Element Vulnerability",
+     "vendor": "Siemens",
+     "product": "Software Center",
+     "kev_date_added": "2026-10-20",
+     "kev_due_date": "2026-11-03",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 55,
+     "vulforce_level": "check this week",
+     "epss": 0.00967,
+     "cvss": {
+      "score": 8.4,
+      "version": "4.0",
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+     }
+    }
+   },
+   "created": "2026-10-20T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--4135c415-fc0e-59bf-80c3-e236be8c8207",
+   "name": "CVE-2026-111793",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-111793"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111793"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-669"
+    }
+   ],
+   "description": "Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability that may allow an authenticated user to process and convert unintended document types if bypassing the Webmail experience.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
+     "vendor": "Openwave Messaging Limited",
+     "product": "Webtop Media Transcoder",
+     "kev_date_added": "2026-11-10",
+     "kev_due_date": "2026-11-24",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 60,
+     "vulforce_level": "check this week",
+     "epss": 0.00638,
+     "cvss": {
+      "score": 4.3,
+      "version": "3.1",
+      "severity": "MEDIUM",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L"
+     }
+    }
+   },
+   "created": "2026-11-10T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--41c55589-771e-5749-b736-bd9bedeece69",
+   "name": "CVE-2026-46300",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-46300"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-46300"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-456"
+    }
+   ],
+   "description": "Linux Kernel contains a missing initialization of a variable vulnerability that could allow for unintended modification of page-cache-backed data via failure to preserve the shared-fragment marker during socket buffer coalescing, causing ESP input processing to decrypt shared fragments in place. This vulnerability can be chained with CVE-2026-109618 and CVE-2026-109619 to implant PHP webshells and run commands as root.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Linux Kernel Missing Initialization of a Variable Vulnerability",
+     "vendor": "Linux",
+     "product": "Kernel",
+     "kev_date_added": "2026-10-28",
+     "kev_due_date": "2026-10-31",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 59,
+     "vulforce_level": "check this week",
+     "epss": 0.1613,
+     "cvss": {
+      "score": 7.8,
+      "version": "3.1",
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+     }
+    }
+   },
+   "created": "2026-10-28T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--4b141420-ce6d-5539-82fb-9c25e7bf2cd1",
+   "name": "CVE-2026-109619",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-109619"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109619"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-416"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-755"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-824"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-1325"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-1419"
+    }
+   ],
+   "description": "PHP contains a stale internal request-state vulnerability that allows for unauthenticated remote code execution.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "PHP Stale Internal Request-State Vulnerability",
+     "vendor": "PHP Group",
+     "product": "PHP",
+     "kev_date_added": "2026-10-26",
+     "kev_due_date": "2026-10-29",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 85,
+     "vulforce_level": "act now",
+     "epss": 0.99999,
+     "cvss": {
+      "score": 9.2,
+      "version": "4.0",
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+     }
+    }
+   },
+   "created": "2026-10-26T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--5229bf8f-6858-5f2a-9787-84a2408fb568",
+   "name": "CVE-2026-96655",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-96655"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96655"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-918"
+    }
+   ],
+   "description": "Plex Media Server contains a server-side request forgery (SSRF) vulnerability that could allow an authenticated user to request arbitrary internal or external addresses via the '/video/:/transcode/universal' path parameter. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96654, and CVE-2026-96656.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
+     "vendor": "Plex",
+     "product": "Media Server",
+     "kev_date_added": "2026-10-20",
+     "kev_due_date": "2026-11-03",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 53,
+     "vulforce_level": "check this week",
+     "epss": 0.10724,
+     "cvss": {
+      "score": 5.3,
+      "version": "4.0",
+      "severity": "MEDIUM",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
+     }
+    }
+   },
+   "created": "2026-10-20T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--5a3de756-207c-5756-a7ca-b18f25ef0162",
+   "name": "CVE-2026-96656",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-96656"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96656"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-73"
+    }
+   ],
+   "description": "Plex Media Server contains an external control of file name or path vulnerability which can allow an admin user to write arbitrary files that may be executed on load. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96654, and CVE-2026-96655.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Plex Media Server External Control of File Name or Path Vulnerability",
+     "vendor": "Plex",
+     "product": "Media Server",
+     "kev_date_added": "2026-10-20",
+     "kev_due_date": "2026-10-23",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 60,
+     "vulforce_level": "check this week",
+     "epss": 0.19767,
+     "cvss": {
+      "score": 8.6,
+      "version": "4.0",
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+     }
+    }
+   },
+   "created": "2026-10-20T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--672138a9-3e3d-5bc0-9149-ecb97effd763",
+   "name": "CVE-2026-97229",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-97229"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97229"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-190"
+    }
+   ],
+   "description": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression validation.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
+     "vendor": "GitLab",
+     "product": "Community Edition and Enterprise Edition",
+     "kev_date_added": "2026-10-29",
+     "kev_due_date": "2026-11-01",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 77,
+     "vulforce_level": "act now",
+     "epss": 0.69289,
+     "cvss": {
+      "score": 10.0,
+      "version": "3.1",
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+     }
+    }
+   },
+   "created": "2026-10-29T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--7b5cf7af-0f22-5ceb-9d2a-4159bb54f3a0",
+   "name": "CVE-2026-41709",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-41709"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41709"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-778"
+    }
+   ],
+   "description": "Broadcom VMWare ESX contains an insufficient logging vulnerability that could allow a malicious actor with admin access to perform certain operations without being logged.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Broadcom VMWare ESX Insufficient Logging Vulnerability",
+     "vendor": "Broadcom",
+     "product": "VMware ESX",
+     "kev_date_added": "2026-10-28",
+     "kev_due_date": "2026-11-11",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 50,
+     "vulforce_level": "check this week",
+     "epss": 0.00689,
+     "cvss": {
+      "score": 2.7,
+      "version": "3.1",
+      "severity": "LOW",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N"
+     }
+    }
+   },
+   "created": "2026-10-28T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--7ffef9d2-5961-558c-80ae-005795f94b48",
+   "name": "CVE-2026-106931",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-106931"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106931"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-78"
+    }
+   ],
+   "description": "EG Secure Solutions SiteGuard Server Edition contains an OS command injection vulnerability which may allow an attacker to execute arbitrary OS commands with root or SYSTEM privileges on the system running the affected product.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "EG Secure Solutions SiteGuard Server Edition OS Command Injection Vulnerability",
+     "vendor": "EG Secure Solutions",
+     "product": "SiteGuard Server Edition",
+     "kev_date_added": "2026-10-20",
+     "kev_due_date": "2026-10-23",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 56,
+     "vulforce_level": "check this week",
+     "epss": 0.02528,
+     "cvss": {
+      "score": 8.5,
+      "version": "4.0",
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+     }
+    }
+   },
+   "created": "2026-10-20T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--8468a4ae-2406-5541-b798-cd1a80a2be7e",
+   "name": "CVE-2026-110447",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-110447"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110447"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-78"
+    }
+   ],
+   "description": "Collabora Collabora Online – Built-in CODE Server when used within the NextCloud platform contains an OS command injection vulnerability that allows for remote code execution when the CODE server isn't running.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Collabora Online – Built-in CODE Server OS Command Injection Vulnerability",
+     "vendor": "Collabora",
+     "product": "Collabora Online – Built-in CODE Server",
+     "kev_date_added": "2026-10-23",
+     "kev_due_date": "2026-10-26",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 78,
+     "vulforce_level": "act now",
+     "epss": 0.73307,
+     "cvss": {
+      "score": 9.2,
+      "version": "4.0",
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+     }
+    }
+   },
+   "created": "2026-10-23T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--9686a5f8-9bdb-50fe-8707-7e2f30e2194b",
+   "name": "CVE-2026-76418",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-76418"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76418"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-690"
+    }
+   ],
+   "description": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software contains an unchecked return value to NULL pointer dereference vulnerability that could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability",
+     "vendor": "Cisco",
+     "product": "Secure Firewall ASA Software and Cisco Secure FTD Software",
+     "kev_date_added": "2026-10-29",
+     "kev_due_date": "2026-11-01",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 55,
+     "vulforce_level": "check this week",
+     "epss": 0.00821,
+     "cvss": {
+      "score": 8.6,
+      "version": "3.1",
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+     }
+    }
+   },
+   "created": "2026-10-29T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--9cc66cbe-0512-543a-99db-37e049a53c9e",
+   "name": "CVE-2024-27834",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2024-27834"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-27834"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-287"
+    }
+   ],
+   "description": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Apple Multiple Products Improper Authentication Vulnerability",
+     "vendor": "Apple",
+     "product": "Multiple Products",
+     "kev_date_added": "2026-11-04",
+     "kev_due_date": "2026-11-18",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 55,
+     "vulforce_level": "check this week",
+     "epss": 0.01502,
+     "cvss": {
+      "score": 5.5,
+      "version": "3.1",
+      "severity": "MEDIUM",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N"
+     }
+    }
+   },
+   "created": "2026-11-04T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--9d75f9f6-f204-5387-bbae-f18fc9f9fdc0",
+   "name": "CVE-2026-116606",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-116606"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116606"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-288"
+    }
+   ],
+   "description": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. This vulnerability can be chained with CVE-2026-111560.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+     "vendor": "Barracuda Networks",
+     "product": "Barracuda Email Security Gateway (ESG)",
+     "kev_date_added": "2026-11-10",
+     "kev_due_date": "2026-11-13",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 73,
+     "vulforce_level": "act now",
+     "epss": 0.10947,
+     "cvss": {
+      "score": 9.3,
+      "version": "4.0",
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+     }
+    }
+   },
+   "created": "2026-11-10T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--9dcae65c-0eb0-50fd-983f-840185c4b03f",
+   "name": "CVE-2026-19868",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-19868"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19868"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-308"
+    }
+   ],
+   "description": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
+     "vendor": "SonicWall",
+     "product": "SonicOS SSLVPN",
+     "kev_date_added": "2026-11-06",
+     "kev_due_date": "2026-11-20",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 60,
+     "vulforce_level": "check this week",
+     "epss": 0.00532,
+     "cvss": {
+      "score": 7.5,
+      "version": "3.1",
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:N"
+     }
+    }
+   },
+   "created": "2026-11-06T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--9f85816e-bae6-5284-8f09-f0a05990f980",
+   "name": "CVE-2026-111560",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-111560"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111560"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-78"
+    }
+   ],
+   "description": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability. This vulnerability could allow an authenticated administrator to inject OS commands that execute with root privileges when the crafted timezone value is subsequently processed. This vulnerability can be chained with CVE-2026-116606",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
+     "vendor": "Barracuda Networks",
+     "product": "Multiple Products",
+     "kev_date_added": "2026-11-10",
+     "kev_due_date": "2026-11-13",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 67,
+     "vulforce_level": "check this week",
+     "epss": 0.09082,
+     "cvss": {
+      "score": 8.6,
+      "version": "4.0",
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+     }
+    }
+   },
+   "created": "2026-11-10T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--a5494e55-962e-5597-9e58-2f3501f30d7a",
+   "name": "CVE-2026-48356",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-48356"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48356"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-434"
+    }
+   ],
+   "description": "Adobe Commerce and Magento contain an unrestricted upload of file with dangerous type vulnerability that could result in arbitrary code execution in the context of the current user, potentially gaining elevated access or control over the victim's account or session.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability",
+     "vendor": "Adobe",
+     "product": "Commerce and Magento",
+     "kev_date_added": "2026-10-27",
+     "kev_due_date": "2026-11-10",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 72,
+     "vulforce_level": "act now",
+     "epss": 0.47472,
+     "cvss": {
+      "score": 9.3,
+      "version": "3.1",
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N"
+     }
+    }
+   },
+   "created": "2026-10-27T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--aa49b5ea-30cc-588a-bba5-87bcd1a6dcd2",
+   "name": "CVE-2026-20320",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-20320"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20320"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-611"
+    }
+   ],
+   "description": "Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
+     "vendor": "Cisco",
+     "product": "BroadWorks",
+     "kev_date_added": "2026-11-10",
+     "kev_due_date": "2026-11-24",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 65,
+     "vulforce_level": "check this week",
+     "epss": 0.00976,
+     "cvss": {
+      "score": 7.5,
+      "version": "3.1",
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+     }
+    }
+   },
+   "created": "2026-11-10T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--b5b96079-0e7b-53ce-8f89-dc08344ef7e9",
+   "name": "CVE-2026-123218",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-123218"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123218"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-863"
+    }
+   ],
+   "description": "IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
+     "vendor": "IBM",
+     "product": "Aspera Faspex",
+     "kev_date_added": "2026-11-09",
+     "kev_due_date": "2026-11-12",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 65,
+     "vulforce_level": "check this week",
+     "epss": 0.00535,
+     "cvss": {
+      "score": 9.8,
+      "version": "3.1",
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+     }
+    }
+   },
+   "created": "2026-11-09T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--bb34c90b-f816-5b6c-a861-0ec158f46dce",
+   "name": "CVE-2026-111497",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-111497"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-252"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-787"
+    }
+   ],
+   "description": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Google Brotli Unchecked Return Value Vulnerability",
+     "vendor": "Google",
+     "product": "Brotli",
+     "kev_date_added": "2026-10-27",
+     "kev_due_date": "2026-11-10",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 81,
+     "vulforce_level": "act now",
+     "epss": 0.82641,
+     "cvss": {
+      "score": 9.2,
+      "version": "4.0",
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+     }
+    }
+   },
+   "created": "2026-10-27T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--c41a1cb1-81b7-53c1-b285-4a7d110dd51e",
+   "name": "CVE-2026-125350",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-125350"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-416"
+    }
+   ],
+   "description": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Google Chromium Use-After-Free Vulnerability",
+     "vendor": "Google",
+     "product": "Chromium",
+     "kev_date_added": "2026-11-10",
+     "kev_due_date": "2026-11-24",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 65,
+     "vulforce_level": "check this week",
+     "epss": 0.00962,
+     "cvss": {
+      "score": 8.8,
+      "version": "3.1",
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+     }
+    }
+   },
+   "created": "2026-11-10T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--ccc93b2f-d1f9-5a0e-9a13-35db460145bb",
+   "name": "CVE-2026-116779",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-116779"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116779"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-77"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-78"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-749"
+    }
+   ],
+   "description": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "SignalWire FreeSwitch Code Injection Vulnerability",
+     "vendor": "SignalWire",
+     "product": "FreeSwitch",
+     "kev_date_added": "2026-11-09",
+     "kev_due_date": "2026-11-12",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 66,
+     "vulforce_level": "check this week",
+     "epss": 0.02473,
+     "cvss": {
+      "score": 9.8,
+      "version": "3.1",
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+     }
+    }
+   },
+   "created": "2026-11-09T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--dbedefa9-42c1-5f87-a5c0-836c04efc085",
+   "name": "CVE-2026-114713",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-114713"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114713"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-140"
+    }
+   ],
+   "description": "UnrealIRCd UnrealIRCd contains an improper neutralization of delimiters vulnerability that allows any user on a network with two or more linked servers to inject server-to-server commands that are executed with server authority.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
+     "vendor": "UnrealIRCd",
+     "product": "UnrealIRCd",
+     "kev_date_added": "2026-11-13",
+     "kev_due_date": "2026-11-16",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 70,
+     "vulforce_level": "act now",
+     "epss": 0.00508,
+     "cvss": {
+      "score": 8.6,
+      "version": "3.1",
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N"
+     }
+    }
+   },
+   "created": "2026-11-13T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--dc9afae4-795d-5705-b998-d73776d2d1bb",
+   "name": "CVE-2026-114625",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-114625"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114625"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-89"
+    }
+   ],
+   "description": "Arista VeloCloud Orchestrator on-prem contains a SQL injection vulnerability that may allow a remote attacker to access privileged internal functionality and impact the VCO host. Successful exploitation may compromise the confidentiality, integrity, and availability of the orchestrator and data managed by the orchestrator.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Arista VeloCloud Orchestrator SQL Injection Vulnerability",
+     "vendor": "Arista",
+     "product": "VeloCloud Orchestrator",
+     "kev_date_added": "2026-10-23",
+     "kev_due_date": "2026-10-26",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 60,
+     "vulforce_level": "check this week",
+     "epss": 0.01025,
+     "cvss": {
+      "score": 9.4,
+      "version": "4.0",
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+     }
+    }
+   },
+   "created": "2026-10-23T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--dd74ee48-2968-581d-a1f0-d016241aef8b",
+   "name": "CVE-2026-123039",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-123039"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123039"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-732"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-862"
+    }
+   ],
+   "description": "Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
+     "vendor": "Check Point",
+     "product": "Multiple Products",
+     "kev_date_added": "2026-11-13",
+     "kev_due_date": "2026-11-16",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 66,
+     "vulforce_level": "check this week",
+     "epss": 0.02191,
+     "cvss": {
+      "score": 7.8,
+      "version": "3.1",
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+     }
+    }
+   },
+   "created": "2026-11-13T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--e0d49551-03b0-5091-becd-073ae91c515a",
+   "name": "CVE-2026-119977",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-119977"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119977"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-367"
+    }
+   ],
+   "description": "WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessible staging paths used during full-package core upgrades.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
+     "vendor": "WordPress",
+     "product": "WordPress Core",
+     "kev_date_added": "2026-11-03",
+     "kev_due_date": "2026-11-06",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 60,
+     "vulforce_level": "check this week",
+     "epss": 0.01199,
+     "cvss": {
+      "score": 8.1,
+      "version": "3.1",
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+     }
+    }
+   },
+   "created": "2026-11-03T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--ed76d238-be3b-5af1-97d8-8df828e9f6c5",
+   "name": "CVE-2026-111357",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-111357"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111357"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-306"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-862"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-345"
+    }
+   ],
+   "description": "Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-118527.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
+     "vendor": "Ivanti",
+     "product": "Connect Secure",
+     "kev_date_added": "2026-10-30",
+     "kev_due_date": "2026-11-02",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 55,
+     "vulforce_level": "check this week",
+     "epss": 0.00533,
+     "cvss": {
+      "score": 7.0,
+      "version": "3.1",
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+     }
+    }
+   },
+   "created": "2026-10-30T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--f581959c-4d77-5791-b1fe-3349ececdb50",
+   "name": "CVE-2026-118527",
+   "spec_version": "2.1",
+   "created_by_ref": "identity--9ff39c48-79be-588f-a0bf-9c17569eb4a8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-118527"
+    },
+    {
+     "source_name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118527"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-340"
+    }
+   ],
+   "description": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.",
+   "extensions": {
+    "extension-definition--3c8c9ad0-a40a-584d-a67b-524ca14d6636": {
+     "extension_type": "property-extension",
+     "vulforce_title": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
+     "vendor": "Ivanti",
+     "product": "Connect Secure",
+     "kev_date_added": "2026-10-30",
+     "kev_due_date": "2026-11-13",
+     "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "known_ransomware_use": false,
+     "vulforce_score": 50,
+     "vulforce_level": "check this week",
+     "epss": 0.00822,
+     "cvss": {
+      "score": 4.3,
+      "version": "3.1",
+      "severity": "MEDIUM",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+     }
+    }
+   },
+   "created": "2026-10-30T00:00:00.000Z",
+   "modified": "2026-11-25T21:43:11.866Z"
+  }
+ ]
+}

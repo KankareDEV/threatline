@@ -29,17 +29,18 @@
 5. [Data sources](#data-sources)
 6. [Scoring model](#scoring-model)
 7. [Use of AI](#use-of-ai)
-8. [Project structure](#project-structure)
-9. [Getting started](#getting-started)
-10. [Configuration](#configuration)
-11. [Running costs](#running-costs)
-12. [Design decisions](#design-decisions)
-13. [Security considerations](#security-considerations)
-14. [Testing](#testing)
-15. [Limitations](#limitations)
-16. [Roadmap](#roadmap)
-17. [Credits and licences](#credits-and-licences)
-18. [Author](#author)
+8. [STIX 2.1 and TAXII 2.1](#stix-21-and-taxii-21)
+9. [Project structure](#project-structure)
+10. [Getting started](#getting-started)
+11. [Configuration](#configuration)
+12. [Running costs](#running-costs)
+13. [Design decisions](#design-decisions)
+14. [Security considerations](#security-considerations)
+15. [Testing](#testing)
+16. [Limitations](#limitations)
+17. [Roadmap](#roadmap)
+18. [Credits and licences](#credits-and-licences)
+19. [Author](#author)
 
 ---
 
@@ -72,6 +73,7 @@ Other details:
 - Updates every 2 hours. An open page checks for new data every 10 minutes, so it can stay open on a second screen.
 - Works on phones, respects the "reduce motion" accessibility setting, and has no tracking or cookies.
 - Search engine and social-sharing metadata (structured data, Open Graph, sitemap).
+- All data is also published as a **STIX 2.1 bundle** and through a read-only **TAXII 2.1 server**, so CTI platforms such as MISP and OpenCTI can subscribe to it (see [STIX 2.1 and TAXII 2.1](#stix-21-and-taxii-21)).
 
 ## Architecture
 
@@ -96,8 +98,12 @@ flowchart LR
     Sources --> F
     F <--> AI
     F -->|commit| D[(data.json)]
+    F -->|commit| S[(stix.json<br/>STIX 2.1)]
     D --> CF[Cloudflare Pages]
+    S --> CF
     CF --> B[Browser<br/>index.html]
+    CF --> T[TAXII 2.1 API<br/>Pages Function]
+    T --> P[MISP · OpenCTI · SIEM]
 ```
 
 **One run of the collector, step by step**
@@ -106,7 +112,8 @@ flowchart LR
 2. **Process.** Parse RSS and Atom feeds, group stories about the same event (shared CVE or similar headline), and extract CVE IDs, threat actor names and signals such as "zero-day" or "ransomware".
 3. **Score.** Apply the fixed rules in the [scoring model](#scoring-model) and assign a colour.
 4. **Enrich (optional).** Ask Claude for short summaries, tags and the daily notes. Results are cached in `data.json` so the same item is never sent twice.
-5. **Publish.** Write `data.json` only if something changed. The commit triggers a Cloudflare Pages deployment.
+5. **Export.** Convert the same items to STIX 2.1 objects and write `stix.json`, again only if something changed.
+6. **Publish.** Write `data.json` only if something changed. The commit triggers a Cloudflare Pages deployment.
 
 ## Tech stack
 
@@ -185,6 +192,58 @@ Safeguards:
 - The colour of a Feed theme comes from the posts it cites, not from the model.
 - Without an API key, the site still works; the AI parts are simply hidden.
 
+## STIX 2.1 and TAXII 2.1
+
+Vulforce shares its data in the two OASIS standards that CTI tools exchange intelligence with: **STIX 2.1** (the data format) and **TAXII 2.1** (the API for fetching it).
+
+**What is in `stix.json`**
+
+| Vulforce data | STIX 2.1 object | Notes |
+| --- | --- | --- |
+| Exploited vulnerability (CISA KEV) | `vulnerability` | CVE and CWE as external references; CVSS, EPSS, KEV dates, required action and ransomware use in a property extension |
+| News story | `report` (`threat-report`) | Links (`object_refs`) to the CVEs, ransomware groups and victim countries it mentions; ATT&CK tactic ID (e.g. `TA0001`) as an external reference |
+| Active ransomware group | `intrusion-set` | Profile text, last claim date, claim count, top sectors and countries |
+| Victim country named in a story | `location` | ISO country code only |
+| Vulforce itself | `identity` | `created_by_ref` of every object |
+
+Every object carries the `TLP:WHITE` marking. Vulforce's own fields are not loose `x_` properties: they live in a STIX **property extension**, declared by an `extension-definition` object and described by a JSON Schema at [`stix-extension.json`](stix-extension.json).
+
+**Design choices**
+
+- **Stable IDs.** IDs are UUIDv5 values derived from the CVE, group name or story URL, so the same thing keeps the same ID on every run and consumers update objects instead of duplicating them. (The STIX validator notes that UUIDv4 is recommended; deterministic IDs are a deliberate trade-off, the same one OpenCTI makes.)
+- **Honest timestamps.** `modified` only moves forward when an object's content really changes. This is what makes TAXII `added_after` polling return just the changes.
+- **No invented relationships.** CISA says whether a CVE is used by ransomware, not by which group, so no `vulnerability`–`intrusion-set` link is created.
+
+**The TAXII 2.1 server**
+
+`functions/taxii2/[[path]].js` is a Cloudflare Pages Function: Cloudflare runs it for every request under `/taxii2/`, and it serves `stix.json` through the TAXII 2.1 API. It is read-only and needs no login.
+
+| Endpoint | Returns |
+| --- | --- |
+| `GET /taxii2/` | Discovery |
+| `GET /taxii2/api/` | API root information |
+| `GET /taxii2/api/collections/` | The collection list (one collection) |
+| `GET /taxii2/api/collections/{id}/objects/` | Objects; supports `added_after`, `limit`, `next`, `match[id]`, `match[type]`, `match[version]`, `match[spec_version]` |
+| `GET /taxii2/api/collections/{id}/objects/{object-id}/` | One object, and `/versions/` |
+| `GET /taxii2/api/collections/{id}/manifest/` | IDs, versions and dates without the content |
+
+Collection ID: `3f1c8b9e-6c2a-4d7b-9a53-1e0b7c4d2f61`
+
+Example with the `taxii2-client` Python library:
+
+```python
+from taxii2client.v21 import Server, as_pages
+
+collection = Server("https://vulforce.com/taxii2/").api_roots[0].collections[0]
+for page in as_pages(collection.get_objects, per_request=100, added_after="2026-11-01T00:00:00Z"):
+    for obj in page.get("objects", []):
+        print(obj["type"], obj.get("name"))
+```
+
+In OpenCTI, add it as a TAXII 2.1 feed with the server URL above and the collection ID; MISP can import the STIX 2.1 bundle directly.
+
+**How it was checked:** the bundle passes the OASIS `stix2-validator` (only the UUIDv4 recommendation and "URL without hash" best-practice notices remain) and parses with the `stix2` library; every extension block validates against the JSON Schema; and the TAXII function was exercised end-to-end with `taxii2-client` (discovery, collections, paging, manifest, single object, versions, `added_after` and type filters, and error replies).
+
 ## Project structure
 
 ```
@@ -192,6 +251,9 @@ Safeguards:
 ├── index.html                  # The whole site: markup, styles and scripts
 ├── fetch.py                    # Data collector, scorer and AI enrichment
 ├── data.json                   # Output of fetch.py (written by GitHub Actions)
+├── stix.json                   # The same data as a STIX 2.1 bundle (also written by fetch.py)
+├── stix-extension.json         # JSON Schema of Vulforce's STIX property extension
+├── functions/taxii2/[[path]].js  # Read-only TAXII 2.1 server (Cloudflare Pages Function)
 ├── countries.json              # Country outlines for the globe (Natural Earth)
 ├── globe.gl.min.js             # 3D globe library
 ├── .github/workflows/
@@ -296,9 +358,10 @@ Cloudflare Pages' free plan allows 500 builds a month. Every changed `data.json`
 There is no automated test suite yet. Changes are verified by:
 
 1. `python -m py_compile fetch.py` and a full local run of `python fetch.py`.
-2. Unit-style checks of the parsers and scoring functions with recorded or synthetic API responses (feed parsing, duplicate merging, X `since_id` handling, AI output validation).
-3. Rendering the site locally with Playwright at desktop and phone widths, checking for script errors and horizontal overflow.
-4. Checking the source status list in the site footer after each deployment.
+2. Validating `stix.json` with the OASIS `stix2-validator` and testing the TAXII server with `taxii2-client` against a local copy of the function.
+3. Unit-style checks of the parsers and scoring functions with recorded or synthetic API responses (feed parsing, duplicate merging, X `since_id` handling, AI output validation).
+4. Rendering the site locally with Playwright at desktop and phone widths, checking for script errors and horizontal overflow.
+5. Checking the source status list in the site footer after each deployment.
 
 Adding a `pytest` suite for `fetch.py` is the first item on the roadmap.
 

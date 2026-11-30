@@ -265,6 +265,10 @@ body:not([data-view="feed"]) #feedView{display:none}
 .axis{display:flex;justify-content:space-between;color:var(--muted);font-size:12.5px}
 .scroll{overflow-x:auto}
 .dl{width:100%;border-collapse:collapse;font-size:14.5px}
+.taxii code{font-family:var(--mono);font-size:13px;overflow-wrap:anywhere}
+.taxii td:first-child{color:var(--muted);white-space:nowrap;width:1%;padding-right:16px}
+.stds{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 8px}
+.std{font:600 11px/1.6 var(--mono);letter-spacing:.03em;border:1px solid var(--line);border-radius:4px;padding:0 6px;color:var(--muted);white-space:nowrap}
 .dl th{text-align:left;color:var(--muted);font-weight:500;font-size:13px;padding:0 10px 6px 0;white-space:nowrap}
 .dl td{padding:7px 10px 7px 0;border-top:1px dashed var(--line);vertical-align:top}
 .dl .cve{font-family:var(--mono);font-size:13.5px;white-space:nowrap}
@@ -836,6 +840,22 @@ button.bar[aria-expanded="true"] .car{transform:rotate(90deg)}
     </div>
     <p class="sub" id="copyMsg" aria-live="polite"></p>
   </section>
+  <section class="panel plain" id="taxii">
+    <h2>Connect your CTI tools</h2>
+    <div class="stds"><span class="std">STIX 2.1</span><span class="std">TAXII 2.1</span><span class="std">TLP:WHITE</span></div>
+    <p class="sub">The same data in the standard format for threat intelligence: exploited CVEs as vulnerabilities, news as reports, ransomware groups as intrusion sets, with ATT&amp;CK tactic IDs. Add the TAXII server to MISP, OpenCTI or your SIEM and it pulls new data by itself. Free, read-only, no login, TLP:WHITE.</p>
+    <div class="scroll"><table class="dl taxii">
+      <tr><td>TAXII server</td><td><code id="taxiiUrl">https://vulforce.com/taxii2/</code></td></tr>
+      <tr><td>API root</td><td><code>https://vulforce.com/taxii2/api/</code></td></tr>
+      <tr><td>Collection ID</td><td><code id="taxiiCol">3f1c8b9e-6c2a-4d7b-9a53-1e0b7c4d2f61</code></td></tr>
+    </table></div>
+    <div class="btns">
+      <button class="btn" type="button" id="copyTaxii">Copy TAXII server URL</button>
+      <button class="btn" type="button" id="copyCol">Copy collection ID</button>
+      <a class="btn" href="stix.json" download="vulforce-stix21.json">Download STIX 2.1 bundle</a>
+    </div>
+    <p class="sub" id="taxiiMsg" aria-live="polite"></p>
+  </section>
 </section>
 <section class="wrap mapv" id="mapView" aria-label="Map">
   <header>
@@ -959,6 +979,7 @@ button.bar[aria-expanded="true"] .car{transform:rotate(90deg)}
       <tr><td>News feeds</td><td><a href="https://www.bleepingcomputer.com" target="_blank" rel="noopener">BleepingComputer</a>, <a href="https://therecord.media" target="_blank" rel="noopener">The Record</a>, <a href="https://thehackernews.com" target="_blank" rel="noopener">The Hacker News</a> and <a href="https://www.cisa.gov/news-events/cybersecurity-advisories" target="_blank" rel="noopener">CISA advisories</a>. Only the headline, date and link are kept.</td></tr>
     </table></div>
     <p>Vulforce is not affiliated with or endorsed by any of these organisations. Headlines belong to their publishers.</p>
+    <p>All of it is also published as a STIX 2.1 bundle and through a read-only TAXII 2.1 server, for tools like MISP and OpenCTI. The addresses are on the <a href="#cti">CTI page</a>, under "Connect your CTI tools".</p>
   </section>
 
   <section>
@@ -1462,6 +1483,16 @@ function copyText(text, what){
   const fail = () => { msg.textContent = "Your browser blocked copying. Use the raw data link instead."; };
   try { navigator.clipboard.writeText(text).then(ok, fail); } catch (e) { fail(); }
 }
+// The TAXII URLs use the address the page is opened from, so they also work on a preview domain.
+(() => {
+  const base = /^https?:/.test(location.origin) && !/^https?:\/\/(localhost|127\.)/.test(location.origin) ? location.origin : "https://vulforce.com";
+  byId("taxiiUrl").textContent = base + "/taxii2/";
+  byId("taxii").querySelector("tr:nth-child(2) code").textContent = base + "/taxii2/api/";
+  const note = t => { byId("taxiiMsg").textContent = t; };
+  const copy = (text, what) => { try { navigator.clipboard.writeText(text).then(() => note(what + " copied."), () => note("Copy did not work here. Select the text above instead.")); } catch (e) { note("Copy did not work here. Select the text above instead."); } };
+  byId("copyTaxii").addEventListener("click", () => copy(byId("taxiiUrl").textContent, "TAXII server URL"));
+  byId("copyCol").addEventListener("click", () => copy(byId("taxiiCol").textContent, "Collection ID"));
+})();
 byId("copyCves").addEventListener("click", () => {
   const v = DATA.items.filter(i => i.type === "vuln").map(i => i.cve);
   copyText(v.join("\n"), v.length + " CVE IDs");

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vulforce.com/stix-extension.json",
+  "title": "Vulforce properties (STIX 2.1 property extension)",
+  "description": "Extra fields Vulforce adds to vulnerability, report and intrusion-set objects in stix.json.",
+  "type": "object",
+  "properties": {
+    "extension_type": {"const": "property-extension"},
+    "vulforce_score": {"type": "integer", "minimum": 0, "maximum": 100, "description": "Vulforce priority score, fixed rules."},
+    "vulforce_level": {"enum": ["act now", "check this week", "good to know"]},
+    "vulforce_title": {"type": "string", "description": "CISA KEV vulnerability name."},
+    "vendor": {"type": "string"},
+    "product": {"type": "string"},
+    "kev_date_added": {"type": "string", "format": "date"},
+    "kev_due_date": {"type": "string", "description": "CISA remediation deadline for US federal agencies, or empty."},
+    "kev_required_action": {"type": "string"},
+    "known_ransomware_use": {"type": "boolean", "description": "CISA: known to be used in ransomware campaigns."},
+    "epss": {"type": "number", "minimum": 0, "maximum": 1, "description": "FIRST EPSS probability of exploitation in the next 30 days."},
+    "cvss": {"type": "object", "properties": {"score": {"type": "number"}, "version": {"type": "string"}, "severity": {"type": "string"}, "vector": {"type": "string"}}},
+    "claims": {"type": "integer", "description": "Ransomware leak-site claims in the window (Ransomware.live)."},
+    "top_sectors": {"type": "array", "items": {"type": "string"}},
+    "top_countries": {"type": "array", "items": {"type": "string", "pattern": "^[A-Z]{2}$"}}
+  },
+  "required": ["extension_type"],
+  "additionalProperties": false
+}

@@ -29,6 +29,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import uuid
 import xml.etree.ElementTree as ET
 from collections import Counter
 from datetime import datetime, timedelta, timezone
@@ -37,6 +38,7 @@ from pathlib import Path
 
 # ----------------------------------------------------------------- config --
 OUT = Path(__file__).with_name("data.json")
+STIX_OUT = Path(__file__).with_name("stix.json")
 USER_AGENT = "Vulforce/1.0 (daily digest)"
 
 KEV_URLS = [
@@ -978,6 +980,165 @@ def build_analytics(items, kev_all):
     }
 
 
+# ---------------------------------------------------------------------------
+# STIX 2.1 export
+# The same data, written as a STIX 2.1 bundle (stix.json) so CTI tools such as
+# MISP or OpenCTI can import it, and served over TAXII 2.1 by
+# functions/taxii2/[[path]].js. Only links the sources state are written: CISA
+# says a CVE is "used by ransomware" but not by which group, so no such
+# relationship is invented.
+# ---------------------------------------------------------------------------
+STIX_NS = uuid.UUID("6d0f3c7e-8a52-4c11-9a43-5e1b7f2d9a10")   # fixed, so ids stay the same across runs
+TLP_WHITE = "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"   # predefined in the STIX 2.1 spec
+TACTIC_IDS = {"Reconnaissance": "TA0043", "Resource Development": "TA0042", "Initial Access": "TA0001",
+              "Execution": "TA0002", "Persistence": "TA0003", "Privilege Escalation": "TA0004",
+              "Defense Evasion": "TA0005", "Credential Access": "TA0006", "Discovery": "TA0007",
+              "Lateral Movement": "TA0008", "Collection": "TA0009", "Command and Control": "TA0011",
+              "Exfiltration": "TA0010", "Impact": "TA0040"}
+LEVEL_NAMES = {"red": "act now", "orange": "check this week", "green": "good to know"}
+
+
+def stix_id(kind, key):
+    return f"{kind}--{uuid.uuid5(STIX_NS, kind + ':' + key.lower())}"
+
+
+def stix_time(value):
+    """'2026-11-25' or a datetime -> '2026-11-25T00:00:00.000Z' (the format STIX wants)."""
+    if isinstance(value, datetime):
+        return value.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.") + f"{value.microsecond // 1000:03d}Z"
+    return f"{value}T00:00:00.000Z"
+
+
+def build_stix(items, geo):
+    """Returns the list of STIX objects. 'created' and 'modified' are filled in by write_stix."""
+    me = stix_id("identity", "vulforce")
+    base = {"spec_version": "2.1", "created_by_ref": me, "object_marking_refs": [TLP_WHITE]}
+    objs = {me: {"type": "identity", "spec_version": "2.1", "id": me, "name": "Vulforce",
+                 "identity_class": "system", "contact_information": "https://vulforce.com",
+                 "description": "Free cyber threat intelligence digest: exploited vulnerabilities, "
+                                "security news and ransomware activity, ranked by fixed rules.",
+                 "object_marking_refs": [TLP_WHITE], "_created": "2026-11-25"}}
+
+    def vuln_obj(cve, it=None):
+        oid = stix_id("vulnerability", cve)
+        refs = [{"source_name": "cve", "external_id": cve},
+                {"source_name": "nvd", "url": "https://nvd.nist.gov/vuln/detail/" + cve}]
+        o = {"type": "vulnerability", "id": oid, "name": cve, **base, "external_references": refs}
+        if it:
+            o["description"] = (it.get("ai") or {}).get("summary") or it.get("summary") or it["title"]
+            refs += [{"source_name": "cwe", "external_id": c} for c in it.get("cwes", [])]
+            o["x_vulforce_title"] = it["title"]
+            o["x_vendor"], o["x_product"] = it["vendor"], it["product"]
+            o["x_kev_date_added"], o["x_kev_due_date"] = it["date"], it.get("due") or ""
+            o["x_kev_required_action"] = it.get("action") or ""
+            o["x_known_ransomware_use"] = bool(it.get("ransomware"))
+            o["x_vulforce_score"], o["x_vulforce_level"] = it["score"], LEVEL_NAMES[it["level"]]
+            if it.get("epss") is not None:
+                o["x_epss"] = round(it["epss"], 5)
+            if it.get("cvss"):
+                o["x_cvss"] = {k: it["cvss"][k] for k in ("score", "version", "severity", "vector")}
+            o["_created"] = it["date"]
+        objs[oid] = o
+        return oid
+
+    for it in items:
+        if it["type"] == "vuln":
+            vuln_obj(it["cve"], it)
+
+    groups = {}
+    for g in (geo or {}).get("groups", []):
+        oid = stix_id("intrusion-set", g["name"])
+        groups[g["name"].lower()] = oid
+        objs[oid] = {"type": "intrusion-set", "id": oid, "name": g["name"], **base,
+                     "description": g.get("about") or f"Ransomware group with {g['n']} leak-site claims in the "
+                                                       f"last {geo.get('window_days', 30)} days (Ransomware.live).",
+                     "last_seen": stix_time(g["last"]), "primary_motivation": "personal-gain",
+                     "external_references": [{"source_name": "ransomware.live",
+                                              "url": "https://www.ransomware.live/group/" + urllib.parse.quote(g["name"])}],
+                     "x_claims": g["n"],
+                     "x_top_sectors": [x["name"] for x in g.get("sectors", [])],
+                     "x_top_countries": [x["cc"] for x in g.get("countries", [])]}
+
+    for it in items:
+        if it["type"] != "news":
+            continue
+        refs = [stix_id("vulnerability", c) if stix_id("vulnerability", c) in objs else vuln_obj(c)
+                for c in it.get("cves", [])]
+        refs += [groups[a.lower()] for a in it.get("actors", []) if a.lower() in groups]
+        ai = it.get("ai") or {}
+        for cc in ai.get("countries", []):
+            lid = stix_id("location", cc)
+            objs.setdefault(lid, {"type": "location", "id": lid, **base, "country": cc, "_created": "2026-11-25"})
+            refs.append(lid)
+        if not refs:   # a report must point at something: then the publisher, as a source identity
+            pid = stix_id("identity", "source:" + it["sources"][0])
+            objs.setdefault(pid, {"type": "identity", "id": pid, **base, "name": it["sources"][0],
+                                  "identity_class": "organization", "_created": "2026-11-25"})
+            refs.append(pid)
+        ext = [{"source_name": l["label"], "url": l["url"]} for l in it["links"]]
+        if ai.get("tactic") in TACTIC_IDS:
+            t = TACTIC_IDS[ai["tactic"]]
+            ext.append({"source_name": "mitre-attack", "external_id": t,
+                        "url": f"https://attack.mitre.org/tactics/{t}/", "description": ai["tactic"]})
+        labels = sorted({s.lower() for s in it.get("signals", [])} | ({ai["sector"].lower()} if ai.get("sector") else set()))
+        oid = stix_id("report", it["id"])
+        o = {"type": "report", "id": oid, "name": it["title"], **base, "report_types": ["threat-report"],
+             "published": stix_time(it["date"]), "object_refs": sorted(set(refs)), "external_references": ext,
+             "x_vulforce_score": it["score"], "x_vulforce_level": LEVEL_NAMES[it["level"]], "_created": it["date"]}
+        if labels:
+            o["labels"] = labels
+        if ai.get("summary"):
+            o["description"] = ai["summary"]
+        objs[oid] = o
+    # Vulforce's own fields (score, level, EPSS, CVSS, KEV dates...) go in a STIX 2.1
+    # property extension, described by the extension-definition object and the
+    # JSON schema in stix-extension.json, instead of loose x_ properties.
+    ext_id = stix_id("extension-definition", "vulforce-properties")
+    for o in objs.values():
+        extra = {k[2:]: o.pop(k) for k in [k for k in o if k.startswith("x_")]}
+        if extra:
+            o["extensions"] = {ext_id: {"extension_type": "property-extension", **extra}}
+    objs[ext_id] = {"type": "extension-definition", "spec_version": "2.1", "id": ext_id, "created_by_ref": me,
+                    "name": "Vulforce properties", "version": "1.0.0", "extension_types": ["property-extension"],
+                    "description": "Vulforce score and level, CISA KEV dates and action, EPSS, CVSS, and "
+                                   "Ransomware.live counts.",
+                    "schema": "https://vulforce.com/stix-extension.json",
+                    "object_marking_refs": [TLP_WHITE], "_created": "2026-11-25"}
+    return list(objs.values())
+
+
+def write_stix(objects):
+    """Writes stix.json. Objects that did not change keep their 'created' and 'modified'
+    times, so TAXII clients asking "what is new since X" only get real changes.
+    Returns False (and leaves the file alone) when nothing changed."""
+    try:
+        old = {o["id"]: o for o in json.loads(STIX_OUT.read_text(encoding="utf-8"))["objects"]}
+    except (OSError, ValueError, KeyError):
+        old = {}
+    now = stix_time(NOW)
+    out = []
+    for o in objects:
+        first = o.pop("_created", None)
+        prev = old.get(o["id"])
+        if prev and {k: v for k, v in prev.items() if k not in ("created", "modified")} == o:
+            o["created"], o["modified"] = prev["created"], prev["modified"]
+        else:
+            o["created"] = prev["created"] if prev else (stix_time(first) if first else now)
+            o["modified"] = max(now, o["created"])
+        out.append(o)
+    out.append({"type": "marking-definition", "spec_version": "2.1", "id": TLP_WHITE,
+                "created": "2017-01-20T00:00:00.000Z", "definition_type": "tlp", "name": "TLP:WHITE",
+                "definition": {"tlp": "white"}})
+    out.sort(key=lambda o: (o["type"], o["id"]))
+    if old and {o["id"]: o for o in out} == old:
+        return False
+    out = json.loads(json.dumps(out))   # plain JSON types, so the next comparison is exact
+    bundle = {"type": "bundle", "id": "bundle--" + str(uuid.uuid5(STIX_NS, json.dumps(out, sort_keys=True))),
+              "objects": out}
+    STIX_OUT.write_text(json.dumps(bundle, indent=1, ensure_ascii=False), encoding="utf-8")
+    return True
+
+
 # ------------------------------------------------------------------- main --
 # The whole run, top to bottom: download, score, add AI text, save.
 def main():
@@ -1047,6 +1208,11 @@ def main():
         brief = ai_brief(items, previous, ai_ok)
         if brief:
             data["brief"] = brief
+    try:
+        if write_stix(build_stix(items, data.get("geo"))):
+            print("Wrote stix.json")
+    except Exception as e:  # noqa: BLE001  the export must never stop the main update
+        print(f"STIX export failed: {str(e)[:200]}", file=sys.stderr)
     # Leave the file alone when nothing changed, so the site is not redeployed for nothing.
     try:
         old = json.loads(OUT.read_text(encoding="utf-8"))
