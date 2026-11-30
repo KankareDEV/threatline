@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T20:25:04Z",
+ "generated": "2026-11-30T03:20:31Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1808,
  "counts": {
   "red": 14,
-  "orange": 34,
-  "green": 23
+  "orange": 32,
+  "green": 21
  },
  "sources": [
   {
@@ -52,17 +52,13 @@
  ],
  "analytics": {
   "totals": {
-   "kev_window": 44,
+   "kev_window": 42,
    "ransomware": 1,
    "epss_high": 2,
-   "epss_known": 42,
-   "news": 27
+   "epss_known": 40,
+   "news": 25
   },
   "timeline": [
-   {
-    "date": "2026-10-30",
-    "n": 2
-   },
    {
     "date": "2026-10-31",
     "n": 0
@@ -182,6 +178,10 @@
    {
     "date": "2026-11-29",
     "n": 0
+   },
+   {
+    "date": "2026-11-30",
+    "n": 0
    }
   ],
   "severity": [
@@ -191,11 +191,11 @@
    },
    {
     "name": "High (7 to 8.9)",
-    "n": 14
+    "n": 13
    },
    {
     "name": "Medium (4 to 6.9)",
-    "n": 8
+    "n": 7
    },
    {
     "name": "Low (under 4)",
@@ -221,7 +221,7 @@
    },
    {
     "name": "Under 10%",
-    "n": 29
+    "n": 27
    },
    {
     "name": "No score yet",
@@ -258,8 +258,8 @@
     "n": 2
    },
    {
-    "name": "Ivanti",
-    "n": 2
+    "name": "Project MONAI",
+    "n": 1
    }
   ],
   "cwes": [
@@ -430,7 +430,7 @@
    },
    {
     "name": "The Record",
-    "n": 4
+    "n": 2
    },
    {
     "name": "CISA advisories",
@@ -2492,58 +2492,6 @@
    }
   },
   {
-   "id": "CVE-2026-111357",
-   "type": "vuln",
-   "title": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-   "cve": "CVE-2026-111357",
-   "vendor": "Ivanti",
-   "product": "Connect Secure",
-   "date": "2026-10-30",
-   "summary": "Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-118527.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-11-02",
-   "epss": 0.00559,
-   "cvss": {
-    "score": 7.0,
-    "version": "3.1",
-    "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111357"
-    }
-   ],
-   "cwes": [
-    "CWE-306",
-    "CWE-862",
-    "CWE-345"
-   ],
-   "score": 55,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 1% chance of exploitation in 30 days",
-     "points": 0
-    },
-    {
-     "label": "CVSS 7.0 high severity",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Remote access VPN gateway for staff",
-    "summary": "A logged-in user with a basic account can gain higher privileges than they should and take control of the device. It can be combined with two other flaws. Organisations offering remote access should patch quickly."
-   }
-  },
-  {
    "id": "CVE-2026-124194",
    "type": "vuln",
    "title": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
@@ -2679,52 +2627,6 @@
    "ai": {
     "what": "Phones, tablets, computers and watches",
     "summary": "An attacker who can already read and write device memory can get past a protection that checks memory addresses, making deeper attacks easier. Users and IT teams should update promptly."
-   }
-  },
-  {
-   "id": "CVE-2026-118527",
-   "type": "vuln",
-   "title": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-   "cve": "CVE-2026-118527",
-   "vendor": "Ivanti",
-   "product": "Connect Secure",
-   "date": "2026-10-30",
-   "summary": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-11-13",
-   "epss": 0.00835,
-   "cvss": {
-    "score": 4.3,
-    "version": "3.1",
-    "severity": "MEDIUM",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118527"
-    }
-   ],
-   "cwes": [
-    "CWE-340"
-   ],
-   "score": 50,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 1% chance of exploitation in 30 days",
-     "points": 0
-    }
-   ],
-   "ai": {
-    "what": "Secure remote access VPN appliance",
-    "summary": "A logged-in remote user can upload files with chosen content to a known location on the server. Organisations using it for remote access should patch, as attackers may combine this with other flaws."
    }
   },
   {
@@ -3304,80 +3206,6 @@
    }
   },
   {
-   "id": "https://therecord.media/france-afp-hit-by-cyberattack",
-   "type": "news",
-   "title": "Cyberattack disrupts global news distribution platform at France’s AFP",
-   "date": "2026-11-27",
-   "sources": [
-    "The Record"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Record",
-     "url": "https://therecord.media/france-afp-hit-by-cyberattack"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A cyberattack forced French news agency AFP to take offline one of its main platforms for distributing news content to media outlets worldwide.",
-    "sector": "Media",
-    "actors": [],
-    "malware": [],
-    "tactic": "Impact",
-    "countries": [
-     "FR"
-    ]
-   }
-  },
-  {
-   "id": "https://therecord.media/uk-department-work-pensions-cyber-incident",
-   "type": "news",
-   "title": "British government takes services offline following ‘cyber incident’",
-   "date": "2026-11-27",
-   "sources": [
-    "The Record"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Record",
-     "url": "https://therecord.media/uk-department-work-pensions-cyber-incident"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "The UK Department for Work and Pensions reported a cyber incident and took several services offline as a precaution.",
-    "sector": "Government",
-    "actors": [],
-    "malware": [],
-    "tactic": "Impact",
-    "countries": [
-     "GB"
-    ]
-   }
-  },
-  {
    "id": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
    "type": "news",
    "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
@@ -3777,12 +3605,12 @@
  ],
  "geo": {
   "window_days": 30,
-  "total": 1119,
-  "located": 951,
+  "total": 1105,
+  "located": 943,
   "countries": [
    {
     "cc": "US",
-    "n": 431,
+    "n": 430,
     "groups": [
      {
       "name": "n0n",
@@ -3790,11 +3618,11 @@
      },
      {
       "name": "incransom",
-      "n": 27
+      "n": 26
      },
      {
       "name": "qilin",
-      "n": 23
+      "n": 25
      }
     ],
     "sectors": [
@@ -3804,7 +3632,7 @@
      },
      {
       "name": "Professional Services",
-      "n": 68
+      "n": 65
      },
      {
       "name": "Manufacturing",
@@ -3942,7 +3770,7 @@
    },
    {
     "cc": "IT",
-    "n": 21,
+    "n": 20,
     "groups": [
      {
       "name": "n0n",
@@ -3967,7 +3795,7 @@
       "n": 4
      },
      {
-      "name": "Professional Services",
+      "name": "Healthcare",
       "n": 2
      }
     ]
@@ -4070,7 +3898,7 @@
    },
    {
     "cc": "ES",
-    "n": 15,
+    "n": 16,
     "groups": [
      {
       "name": "safepay",
@@ -4087,48 +3915,16 @@
     ],
     "sectors": [
      {
+      "name": "Technology",
+      "n": 3
+     },
+     {
       "name": "Hospitality",
       "n": 3
      },
      {
       "name": "Manufacturing",
       "n": 3
-     },
-     {
-      "name": "Technology",
-      "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "AR",
-    "n": 11,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 3
-     },
-     {
-      "name": "safepay",
-      "n": 2
-     },
-     {
-      "name": "puppeteer",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 2
-     },
-     {
-      "name": "Financial Services",
-      "n": 2
-     },
-     {
-      "name": "Manufacturing",
-      "n": 2
      }
     ]
    },
@@ -4229,6 +4025,38 @@
     ]
    },
    {
+    "cc": "AR",
+    "n": 10,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 3
+     },
+     {
+      "name": "safepay",
+      "n": 2
+     },
+     {
+      "name": "puppeteer",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 2
+     },
+     {
+      "name": "Financial Services",
+      "n": 2
+     },
+     {
+      "name": "Manufacturing",
+      "n": 2
+     }
+    ]
+   },
+   {
     "cc": "ID",
     "n": 10,
     "groups": [
@@ -4325,70 +4153,6 @@
     ]
    },
    {
-    "cc": "SG",
-    "n": 10,
-    "groups": [
-     {
-      "name": "orova",
-      "n": 3
-     },
-     {
-      "name": "safepay",
-      "n": 2
-     },
-     {
-      "name": "auditteam",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 2
-     },
-     {
-      "name": "Other",
-      "n": 2
-     },
-     {
-      "name": "Energy & Utilities",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "PH",
-    "n": 9,
-    "groups": [
-     {
-      "name": "safepay",
-      "n": 2
-     },
-     {
-      "name": "qilin",
-      "n": 2
-     },
-     {
-      "name": "endzone",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 2
-     },
-     {
-      "name": "Other",
-      "n": 2
-     },
-     {
-      "name": "Financial Services",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "TW",
     "n": 9,
     "groups": [
@@ -4421,19 +4185,19 @@
     ]
    },
    {
-    "cc": "HK",
+    "cc": "PH",
     "n": 8,
     "groups": [
      {
-      "name": "pixelleaks",
+      "name": "safepay",
       "n": 2
      },
      {
-      "name": "krybit",
+      "name": "qilin",
       "n": 2
      },
      {
-      "name": "orova",
+      "name": "endzone",
       "n": 1
      }
     ],
@@ -4443,11 +4207,43 @@
       "n": 2
      },
      {
-      "name": "Technology",
-      "n": 1
+      "name": "Other",
+      "n": 2
      },
      {
-      "name": "Healthcare",
+      "name": "Financial Services",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "SG",
+    "n": 8,
+    "groups": [
+     {
+      "name": "orova",
+      "n": 3
+     },
+     {
+      "name": "safepay",
+      "n": 2
+     },
+     {
+      "name": "krybit",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 2
+     },
+     {
+      "name": "Other",
+      "n": 2
+     },
+     {
+      "name": "Energy & Utilities",
       "n": 1
      }
     ]
@@ -4480,6 +4276,38 @@
      },
      {
       "name": "Retail & E-Commerce",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "HK",
+    "n": 7,
+    "groups": [
+     {
+      "name": "pixelleaks",
+      "n": 2
+     },
+     {
+      "name": "krybit",
+      "n": 2
+     },
+     {
+      "name": "orova",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 2
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     },
+     {
+      "name": "Healthcare",
       "n": 1
      }
     ]
@@ -4569,38 +4397,6 @@
      {
       "name": "Technology",
       "n": 3
-     },
-     {
-      "name": "Manufacturing",
-      "n": 1
-     },
-     {
-      "name": "Healthcare",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "NL",
-    "n": 6,
-    "groups": [
-     {
-      "name": "auditteam",
-      "n": 2
-     },
-     {
-      "name": "direwolf",
-      "n": 1
-     },
-     {
-      "name": "rhysida",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 1
      },
      {
       "name": "Manufacturing",
@@ -4865,6 +4661,62 @@
     ]
    },
    {
+    "cc": "KW",
+    "n": 4,
+    "groups": [
+     {
+      "name": "eclipse",
+      "n": 2
+     },
+     {
+      "name": "netrunner",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 2
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "NL",
+    "n": 4,
+    "groups": [
+     {
+      "name": "direwolf",
+      "n": 1
+     },
+     {
+      "name": "rhysida",
+      "n": 1
+     },
+     {
+      "name": "n0n",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 1
+     },
+     {
+      "name": "Manufacturing",
+      "n": 1
+     },
+     {
+      "name": "Healthcare",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "PE",
     "n": 4,
     "groups": [
@@ -4980,30 +4832,6 @@
      },
      {
       "name": "Professional Services",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "KW",
-    "n": 3,
-    "groups": [
-     {
-      "name": "netrunner",
-      "n": 2
-     },
-     {
-      "name": "eclipse",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 1
-     },
-     {
-      "name": "Retail & E-Commerce",
       "n": 1
      }
     ]
@@ -5766,22 +5594,6 @@
       "n": 1
      }
     ]
-   },
-   {
-    "cc": "UY",
-    "n": 1,
-    "groups": [
-     {
-      "name": "emperador",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 1
-     }
-    ]
    }
   ],
   "groups": [
@@ -5871,7 +5683,7 @@
    },
    {
     "name": "qilin",
-    "n": 70,
+    "n": 73,
     "last": "2026-11-29",
     "sectors": [
      {
@@ -5890,7 +5702,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 23
+      "n": 25
      },
      {
       "cc": "DE",
@@ -5955,12 +5767,12 @@
    },
    {
     "name": "incransom",
-    "n": 46,
+    "n": 45,
     "last": "2026-11-27",
     "sectors": [
      {
       "name": "Professional Services",
-      "n": 10
+      "n": 9
      },
      {
       "name": "Technology",
@@ -5974,7 +5786,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 27
+      "n": 26
      },
      {
       "cc": "IN",
@@ -6040,33 +5852,6 @@
     "origin": ""
    },
    {
-    "name": "silentransomgroup",
-    "n": 36,
-    "last": "2026-11-25",
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 18
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 13
-     },
-     {
-      "cc": "DE",
-      "n": 1
-     },
-     {
-      "cc": "GB",
-      "n": 1
-     }
-    ],
-    "about": "Silentransomgroup is described in the notes as a former Conti team, also tracked as Chatty Spider and UNC3753. The notes give no further details on its operations or targets.",
-    "origin": ""
-   },
-   {
     "name": "rhysida",
     "n": 34,
     "last": "2026-11-29",
@@ -6107,6 +5892,33 @@
      }
     ],
     "about": "Rhysida is a ransomware-as-a-service group that emerged in May 2023. It uses phishing and Cobalt Strike to breach networks and deploy its payload. It threatens to publish stolen data, leaves PDF notes, and accepts Bitcoin. The notes say the ransomware is still in early development.",
+    "origin": ""
+   },
+   {
+    "name": "silentransomgroup",
+    "n": 32,
+    "last": "2026-11-25",
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 16
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 11
+     },
+     {
+      "cc": "DE",
+      "n": 1
+     },
+     {
+      "cc": "GB",
+      "n": 1
+     }
+    ],
+    "about": "Silentransomgroup is described in the notes as a former Conti team, also tracked as Chatty Spider and UNC3753. The notes give no further details on its operations or targets.",
     "origin": ""
    },
    {
@@ -6794,6 +6606,30 @@
    },
    {
     "d": "2026-11-29",
+    "cc": "KW",
+    "g": "eclipse",
+    "s": "Retail & E-Commerce"
+   },
+   {
+    "d": "2026-11-29",
+    "cc": "US",
+    "g": "qilin",
+    "s": "Financial Services"
+   },
+   {
+    "d": "2026-11-29",
+    "cc": "ES",
+    "g": "qilin",
+    "s": "Technology"
+   },
+   {
+    "d": "2026-11-29",
+    "cc": "US",
+    "g": "qilin",
+    "s": "Energy & Utilities"
+   },
+   {
+    "d": "2026-11-29",
     "cc": "MX",
     "g": "eclipse",
     "s": "Energy & Utilities"
@@ -6989,40 +6825,12 @@
     "cc": "CA",
     "g": "pixelleaks",
     "s": "Professional Services"
-   },
-   {
-    "d": "2026-11-26",
-    "cc": "US",
-    "g": "pixelleaks",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-11-26",
-    "cc": "",
-    "g": "pixelleaks",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-11-26",
-    "cc": "",
-    "g": "medusalocker",
-    "s": "Technology"
-   },
-   {
-    "d": "2026-11-26",
-    "cc": "US",
-    "g": "whitearmor",
-    "s": "Energy & Utilities"
    }
   ],
   "days": [
    {
-    "date": "2026-10-30",
-    "n": 7
-   },
-   {
     "date": "2026-10-31",
-    "n": 29
+    "n": 18
    },
    {
     "date": "2026-11-01",
@@ -7138,7 +6946,11 @@
    },
    {
     "date": "2026-11-29",
-    "n": 7
+    "n": 11
+   },
+   {
+    "date": "2026-11-30",
+    "n": 0
    }
   ]
  },
@@ -7295,40 +7107,40 @@
    "54316357": "2124929241330364647",
    "935278274845974528": "2127130478914207993",
    "217462908": "2125655976581681574",
-   "1158139840866791424": "2127101066806194335",
+   "1158139840866791424": "2127237467380338713",
    "702994808181170176": "2125899205852188766",
    "1324374317484793856": "2126054623618166967",
    "6821102": "2126970836599066676",
    "964227358218649600": "2126692165082390902",
    "24683268": "2125614985388933453",
-   "1540951016": "2127101703518622170",
+   "1540951016": "2127202656741634269",
    "86973588": "2124975291571613803"
   },
   "fetched_at": {
-   "thehackersnews": "2026-11-29T20:25:04.114233+00:00",
-   "bleepincomputer": "2026-11-29T20:25:04.114233+00:00",
-   "therecord_media": "2026-11-29T20:25:04.114233+00:00",
-   "securityweek": "2026-11-29T20:25:04.114233+00:00",
-   "unit42_intel": "2026-11-29T20:25:04.114233+00:00",
-   "esetresearch": "2026-11-29T20:25:04.114233+00:00",
-   "ciscotalos": "2026-11-29T20:25:04.114233+00:00",
-   "googlecloudsec": "2026-11-29T20:25:04.114233+00:00",
-   "msftsecintel": "2026-11-29T20:25:04.114233+00:00",
-   "vxunderground": "2026-11-29T20:25:04.114233+00:00",
-   "projectzerobugs": "2026-11-29T20:25:04.114233+00:00",
-   "thezdi": "2026-11-29T20:25:04.114233+00:00",
-   "watchtowrcyber": "2026-11-29T20:25:04.114233+00:00",
-   "sans_isc": "2026-11-29T20:25:04.114233+00:00",
-   "cisagov": "2026-11-29T20:25:04.114233+00:00",
-   "enisa_eu": "2026-11-29T20:25:04.114233+00:00",
-   "cert_eu": "2026-11-29T20:25:04.114233+00:00",
-   "shadowserver": "2026-11-29T20:25:04.114233+00:00",
-   "gossithedog": "2026-11-29T20:25:04.114233+00:00",
-   "malwaretechblog": "2026-11-29T20:25:04.114233+00:00"
+   "thehackersnews": "2026-11-30T03:20:31.214481+00:00",
+   "bleepincomputer": "2026-11-30T03:20:31.214481+00:00",
+   "therecord_media": "2026-11-30T03:20:31.214481+00:00",
+   "securityweek": "2026-11-30T03:20:31.214481+00:00",
+   "unit42_intel": "2026-11-30T03:20:31.214481+00:00",
+   "esetresearch": "2026-11-30T03:20:31.214481+00:00",
+   "ciscotalos": "2026-11-30T03:20:31.214481+00:00",
+   "googlecloudsec": "2026-11-30T03:20:31.214481+00:00",
+   "msftsecintel": "2026-11-30T03:20:31.214481+00:00",
+   "vxunderground": "2026-11-30T03:20:31.214481+00:00",
+   "projectzerobugs": "2026-11-30T03:20:31.214481+00:00",
+   "thezdi": "2026-11-30T03:20:31.214481+00:00",
+   "watchtowrcyber": "2026-11-30T03:20:31.214481+00:00",
+   "sans_isc": "2026-11-30T03:20:31.214481+00:00",
+   "cisagov": "2026-11-30T03:20:31.214481+00:00",
+   "enisa_eu": "2026-11-30T03:20:31.214481+00:00",
+   "cert_eu": "2026-11-30T03:20:31.214481+00:00",
+   "shadowserver": "2026-11-30T03:20:31.214481+00:00",
+   "gossithedog": "2026-11-30T03:20:31.214481+00:00",
+   "malwaretechblog": "2026-11-30T03:20:31.214481+00:00"
   },
   "budget": {
-   "day": "2026-11-29",
-   "used": 17
+   "day": "2026-11-30",
+   "used": 6
   },
   "accounts": [
    {
@@ -7414,6 +7226,112 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2127237467380338713",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-11-30T03:05:09.000Z",
+    "text": "POC || GTFO https://t.co/YsrU0KpFHf",
+    "urls": [
+     {
+      "u": "https://t.co/YsrU0KpFHf",
+      "d": "x.com/franzbruckhoff…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2127212419546304706",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-11-30T01:25:37.000Z",
+    "text": "Can't even think of a sassy remark bro this AI doomer slop has me fatigued https://t.co/pd1FpuNDzM",
+    "urls": [
+     {
+      "u": "https://t.co/pd1FpuNDzM",
+      "d": "x.com/Polymarket/sta…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2127202656741634269",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-11-30T00:46:49.000Z",
+    "text": "I really wanted to post \"I just broke RSA with abliterated GLM 5.3\". But probably like 10 people would get the joke, and way more would think I'm being serious & panic",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2127197813838934068",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-11-30T00:27:34.000Z",
+    "text": "Making claims like this is just plain irresponsible. If RSA had actually been cracked, it would be a major security crisis, unlike anything in recent history.\n\nYou can \"break\" RSA by guessing the key. The problem is, the keys are so long that it would take an amount of time that's not even possible to comprehend. \n\nSo people came up with algorithms to essentially take shortcuts and avoid having to guess every number. These are called factoring algorithms.\n\nWith the current fastest algorithm for factoring RSA-2048, it would still take all the GPUs on earth combined probably thousands of years to crack a single key.\n\nThere's a lot of distance between breaking RSA (any key can be recovered in a reasonable amount of time) and where we are now.\n\nIf anything has even happened at all, and that's a big if, my guess would be that someone found a faster way to figure out RSA keys.\n\nThis could slightly reduce the time needed, or less likely, drastically reduce it (let's say to 200 years with all the GPUs on earth).\n\n200 years wouldn't be a huge problem right now, but it would be a massive problem in future, especially as technology improves. Which would mean we'd likely want to transition to a more secure encryption algorithm now.\n\nAnother possibility is, they found a cryptographic weakness in a specific piece of software for generating RSA keys, which makes keys generated by that software easier to break.\n\nBut the chance that someone has actually completely broken RSA-2048, is extremely unlikely.",
+    "urls": [
+     {
+      "u": "https://t.co/WYd8vBBpw0",
+      "d": "x.com/unusual_whales…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": true,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2127195295050244503",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-11-30T00:17:34.000Z",
+    "text": "I actually heard from a friend whose aunt's housecleaner knows a guy whose dog's uncle's brother-in-law works at Anthropics and he said they've invented a time machine.",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": true,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2127148596877488320",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-11-29T21:12:00.000Z",
+    "text": ".@AhnLab_SecuInfo, now I have to weaponize my incredibly large cybersecurity follower base to emphasize the fact your company, or researchers employed there, are stealing research and/or not giving appropriate credit when due.\n\nWe have to goop cancel you, bro. https://t.co/eN3F9QADHU",
+    "urls": [
+     {
+      "u": "https://t.co/eN3F9QADHU",
+      "d": "x.com/Kostastsale/st…"
+     }
+    ],
+    "mentions": [
+     "AhnLab_SecuInfo"
+    ],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2127130478914207993",
     "uid": "935278274845974528",
@@ -8833,188 +8751,25 @@
     "signals": [
      "Exploited in the wild"
     ]
-   },
-   {
-    "id": "2126147205601939958",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-11-27T02:52:50.000Z",
-    "text": "\"smelly youre a malware and cybersecurity account you cant just spam weird cat memes because its a american holiday\"\n\noh yeah? well explain this https://t.co/MOshWEYO1P",
-    "urls": [
-     {
-      "u": "https://t.co/MOshWEYO1P",
-      "d": "pic.x.com/MOshWEYO1P"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2126146409498108102",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-11-27T02:49:40.000Z",
-    "text": "schizo cat posting on main for ameriburger thanksgiving, fuck it we ball out",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2126146288768942497",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-11-27T02:49:11.000Z",
-    "text": "https://t.co/2pefcXWIbk",
-    "urls": [
-     {
-      "u": "https://t.co/2pefcXWIbk",
-      "d": "pic.x.com/2pefcXWIbk"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2126067693766001019",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-11-26T21:36:53.000Z",
-    "text": "Imagine for a second, if I had personally stopped what would have been the largest cyberattack in history. One that would have erased millions upon millions of computer systems, and the damage that it did do made ARTEX look like a children's toy. \n\nIn that hypothetical reality, I might have some informed opinions on how likely is it that *insert boogeyman of the year* is going to drastically change the cybersecurity landscape, or whether people will just go back to not caring about security in a couple of months time when it's old news.",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2126061499701694766",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-11-26T21:12:16.000Z",
-    "text": "You can tell who doesn't work in cybersecurity, because they're convinced it's a great time to be in the industry because \"more cyberattacks means more cybersecurity spending\".\n\nIt's a great time to be a shareholder, and that's about it. \n\nI am not aware of a single company that operates on the basis of \"cyberattacks are up 10%, we need to hire 10% more defenders\".\n\nWhat actually happens, is 10% more cyberattacks means 10% more work for the same pay. And the workload just keeps increasing until people end up burning out and quitting, or worse.\n\nAt some point if things get bad enough, a company may, and that is a very heavy lifting \"may\", find budget for additional headcount.\n\nBut, like, go find me someone who works in cyber defense and isn't burnt out, and I'll find you someone who doesn't do any work.\n\nCybersecurity is one of those industries where IMO the salaries only look good on paper. \n\nIf you're coming from a minimum wage customer service job, it's definitely a huge improvement. But if you're going into white collar work anyway, there's so many jobs that pay well and won't burn you out.",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2126060073168294332",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-11-26T21:06:36.000Z",
-    "text": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug\nhttps://t.co/rvk4N0aUdE\n\nhttps://t.co/rvk4N0aUdE",
-    "urls": [
-     {
-      "u": "https://t.co/rvk4N0aUdE",
-      "d": "bleepingcomputer.com/news/artificia…"
-     },
-     {
-      "u": "https://t.co/rvk4N0aUdE",
-      "d": "bleepingcomputer.com/news/artificia…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2126054623618166967",
-    "uid": "1324374317484793856",
-    "cat": "Vulnerabilities",
-    "at": "2026-11-26T20:44:57.000Z",
-    "text": "Our research team breaks vulnerabilities like this apart daily: https://t.co/6rUOfWaqnp",
-    "urls": [
-     {
-      "u": "https://t.co/6rUOfWaqnp",
-      "d": "watchtowr.com"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2126054622443737594",
-    "uid": "1324374317484793856",
-    "cat": "Vulnerabilities",
-    "at": "2026-11-26T20:44:56.000Z",
-    "text": "The watchTowr team are rapidly reacting to \"4HTTP2ROOT\", a chain of zero-day bugs in Cacti that result in Remote Code Execution.\n\nGuest access is required, but is a common config. Active watchTowr Platform clients have been made aware of their exposure. Reach out for support. https://t.co/J1y5zSEY3w",
-    "urls": [
-     {
-      "u": "https://t.co/J1y5zSEY3w",
-      "d": "pic.x.com/J1y5zSEY3w"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Zero-day"
-    ]
-   },
-   {
-    "id": "2126054246499897848",
-    "uid": "1324374317484793856",
-    "cat": "Vulnerabilities",
-    "at": "2026-11-26T20:43:27.000Z",
-    "text": "🦃 On behalf of the watchTowr team we want to wish all of our US friends, industry colleagues, clients and partners a happy Thanksgiving! 🚀 https://t.co/TAZzprYXke",
-    "urls": [
-     {
-      "u": "https://t.co/TAZzprYXke",
-      "d": "pic.x.com/TAZzprYXke"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
    }
   ],
   "digest": {
-   "key": "v1|2126784081820299556,2126811780748132670,2126853625372705280,2126892571700109772,2126956016810229805,2126957370224095585,2126970832736137303,2126970836599066676,2127028611928506774,2127047432097722677,2127059572170924402,2127084165724275177,2127093230323781812,2127101066806194335,2127101703518622170,2127130478914207993",
-   "overview": "Top items are an actively patched Cacti zero-day with unauthenticated RCE, a reported intrusion into an Air Force cloud system, and a New Balance Japan customer data breach; the rest is noise.",
+   "key": "v1|2126892571700109772,2126956016810229805,2126957370224095585,2126970832736137303,2126970836599066676,2127028611928506774,2127047432097722677,2127059572170924402,2127084165724275177,2127093230323781812,2127101066806194335,2127101703518622170,2127130478914207993,2127148596877488320,2127195295050244503,2127197813838934068,2127202656741634269,2127212419546304706,2127237467380338713",
+   "overview": "Cacti has an unauthenticated RCE zero-day with patches merged, making it most urgent. Two breaches were reported, and two tool releases were announced.",
    "themes": [
     {
-     "title": "Cacti zero-day RCE chain patched, 1.2.32 pending",
-     "summary": "TheHackersNews and BleepinComputer both report fixes for the #4HTTP2ROOT zero-day, an unauthenticated remote code execution chain affecting Cacti 1.2.31. Fixes are merged across active branches, and version 1.2.32 is still pending. TheHackersNews urges applying the patches now. The posts do not give a CVE ID.",
+     "title": "Cacti unauthenticated RCE zero-day #4HTTP2ROOT",
+     "summary": "The Cacti 1.2.31 unauthenticated RCE vulnerability chain, tracked as the #4HTTP2ROOT zero-day, has patches merged across all active branches. Version 1.2.32 is pending, and the poster urges applying the patches now. The post gives no CVE ID.",
      "posts": [
-      "2126956016810229805",
-      "2126784081820299556"
+      "2126956016810229805"
      ],
      "cves": [],
      "level": "red",
-     "sources": 2
+     "sources": 1
     },
     {
-     "title": "New Balance Japan breach exposes 3.7 million records",
-     "summary": "BleepinComputer reports a breach at New Balance Japan that exposed 3.7 million customer records. The post is a single source and gives no further detail on the cause or data types.",
+     "title": "New Balance Japan breach exposes 3.7M records",
+     "summary": "BleepingComputer reports a breach at New Balance Japan that exposed 3.7 million customer records. Only one post covers it, and it gives no attack vector or timeline.",
      "posts": [
       "2127059572170924402"
      ],
@@ -9023,8 +8778,8 @@
      "sources": 1
     },
     {
-     "title": "Hackers accessed Air Force cloud computing system",
-     "summary": "SecurityWeek reports, in two posts, that hackers got into the Air Force cloud computing system. The posts say critical parts were not impacted. They do not describe the access method, timeline, or attribution.",
+     "title": "Hackers breach Air Force cloud computing system",
+     "summary": "SecurityWeek reports that hackers got into the Air Force cloud computing system, but critical parts were not impacted. Two SecurityWeek posts cover the same story. The posts give no further detail on the intrusion.",
      "posts": [
       "2127093230323781812",
       "2126957370224095585"
@@ -9034,8 +8789,8 @@
      "sources": 1
     },
     {
-     "title": "Security tool releases: YARA-X and Wireshark",
-     "summary": "SANS ISC announces new releases of YARA-X 1.24.0 and Wireshark 4.6.10. The posts are release notices only and do not state that the updates include security fixes.",
+     "title": "YARA-X and Wireshark releases announced",
+     "summary": "SANS ISC announced the YARA-X 1.24.0 and Wireshark 4.6.10 releases. The posts are release notices only and do not say whether they include security fixes.",
      "posts": [
       "2126970836599066676",
       "2126970832736137303"
@@ -9045,31 +8800,31 @@
      "sources": 1
     }
    ],
-   "based_on": 16,
-   "at": "2026-11-29T20:25:04Z",
+   "based_on": 19,
+   "at": "2026-11-30T03:20:31Z",
    "model": "claude-haiku-5-5"
   }
  },
  "brief": {
-  "key": "v3|2026-11-29|CVE-2026-133968,CVE-2024-10441,CVE-2026-133469,CVE-2026-123158,CVE-2026-136716,CVE-2026-90817",
+  "key": "v3|2026-11-30|CVE-2026-133968,CVE-2024-10441,CVE-2026-133469,CVE-2026-123158,CVE-2026-136716,CVE-2026-90817",
   "points": [
    {
     "title": "Synology DSM output encoding flaw",
-    "why": "Confirmed exploited and already used in ransomware campaigns; critical severity; added within two weeks.",
+    "why": "Confirmed exploited in KEV and used in ransomware campaigns; added within the last two weeks.",
     "ref": "CVE-2024-10441",
     "find": "CVE-2024-10441",
     "level": "red"
    },
    {
     "title": "OpenSSH unexpected return value flaw",
-    "why": "Confirmed exploited and assessed as very likely to be exploited within 30 days.",
+    "why": "Confirmed exploited and rated highly likely to be exploited within 30 days.",
     "ref": "CVE-2026-123158",
     "find": "CVE-2026-123158",
     "level": "red"
    },
    {
     "title": "MONAI Label path traversal vulnerability",
-    "why": "Confirmed exploited, added to KEV within the past week, with a high chance of exploitation soon.",
+    "why": "Confirmed exploited, added within the last week, and rated likely to be exploited soon.",
     "ref": "CVE-2026-133968",
     "find": "CVE-2026-133968",
     "level": "red"
