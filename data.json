@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05T00:52:14Z",
+ "generated": "2026-12-05T10:33:15Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1814,
  "counts": {
-  "red": 17,
+  "red": 18,
   "orange": 32,
-  "green": 45
+  "green": 44
  },
  "sources": [
   {
@@ -348,7 +348,7 @@
    },
    {
     "name": "Exploited in the wild",
-    "n": 1
+    "n": 2
    },
    {
     "name": "Ransomware",
@@ -387,16 +387,6 @@
      {
       "label": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
       "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
-     }
-    ]
-   },
-   {
-    "name": "CyberStrikeAI",
-    "n": 1,
-    "links": [
-     {
-      "label": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
      }
     ]
    },
@@ -441,6 +431,16 @@
     ]
    },
    {
+    "name": "Robco SpA",
+    "n": 1,
+    "links": [
+     {
+      "label": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+     }
+    ]
+   },
+   {
     "name": "TGR-STA-1128",
     "n": 1,
     "links": [
@@ -451,17 +451,22 @@
     ]
    },
    {
-    "name": "TZRat",
+    "name": "UltraMob",
     "n": 1,
     "links": [
      {
-      "label": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
+      "label": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
      }
     ]
    }
   ],
   "news_cves": [
+   {
+    "cve": "CVE-2026-80325",
+    "n": 2,
+    "kev": true
+   },
    {
     "cve": "CVE-2026-87887",
     "n": 2,
@@ -469,11 +474,6 @@
    },
    {
     "cve": "CVE-2026-139934",
-    "n": 1,
-    "kev": true
-   },
-   {
-    "cve": "CVE-2026-80325",
     "n": 1,
     "kev": true
    },
@@ -1034,6 +1034,10 @@
     {
      "label": "CISA advisories",
      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
     }
    ],
    "cwes": [
@@ -2254,6 +2258,53 @@
    }
   },
   {
+   "id": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "type": "news",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "date": "2026-12-05",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [
+    "CVE-2026-80325"
+   ],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    }
+   ],
+   "signals": [
+    "Exploited in the wild"
+   ],
+   "actors": [],
+   "score": 60,
+   "level": "red",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    },
+    {
+     "label": "Exploited in the wild in the headline",
+     "points": 20
+    },
+    {
+     "label": "Mentions exploited CVE-2026-80325",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "CISA added three critical flaws in Ping Identity's PingIDM and Microsoft Azure API Management to its exploited-vulnerabilities catalog, requiring federal agencies to patch by a December 2026 deadline.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Initial Access",
+    "countries": []
+   }
+  },
+  {
    "id": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
    "type": "news",
    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
@@ -3290,6 +3341,50 @@
     "malware": [],
     "tactic": "Exfiltration",
     "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "type": "news",
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "date": "2026-12-05",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+    }
+   ],
+   "signals": [],
+   "actors": [
+    "Robco SpA",
+    "UltraMob"
+   ],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "An Italian vendor, Robco SpA, hid UltraMob iPhone spyware in Apple's App Store under a fake support app name for six months until a rights group exposed it. Users in Italy were targeted.",
+    "sector": "Technology",
+    "actors": [
+     "Robco SpA"
+    ],
+    "malware": [
+     "UltraMob"
+    ],
+    "tactic": "Collection",
+    "countries": [
+     "IT"
+    ]
    }
   },
   {
@@ -4488,87 +4583,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "type": "news",
-   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-   "date": "2026-12-02",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
-    }
-   ],
-   "signals": [],
-   "actors": [
-    "CyberStrikeAI"
-   ],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Microsoft reported a fast, AI-assisted intrusion at an unnamed ISP, using the CyberStrikeAI testing platform to plant PHP shells on three peer servers within 13 minutes while changing credentials and tools.",
-    "sector": "Telecommunications",
-    "actors": [],
-    "malware": [
-     "CyberStrikeAI"
-    ],
-    "tactic": "Lateral Movement",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-   "type": "news",
-   "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-   "date": "2026-12-02",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
-    }
-   ],
-   "signals": [],
-   "actors": [
-    "TZRat"
-   ],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Researchers disclosed TZRat, a new Android malware that takes control of infected phones and streams the victim's screen to a remote server. Campaigns targeted users in Romania and the U.A.E. in late September and early October 2026.",
-    "sector": "Consumer",
-    "actors": [],
-    "malware": [
-     "TZRat"
-    ],
-    "tactic": "Collection",
-    "countries": [
-     "AE",
-     "RO"
-    ]
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
    "type": "news",
    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
@@ -4752,12 +4766,12 @@
  ],
  "geo": {
   "window_days": 30,
-  "total": 1302,
-  "located": 1136,
+  "total": 1305,
+  "located": 1139,
   "countries": [
    {
     "cc": "US",
-    "n": 511,
+    "n": 512,
     "groups": [
      {
       "name": "n0n",
@@ -4775,25 +4789,25 @@
     "sectors": [
      {
       "name": "Healthcare",
-      "n": 111
+      "n": 112
      },
      {
       "name": "Professional Services",
-      "n": 73
+      "n": 72
      },
      {
       "name": "Manufacturing",
-      "n": 60
+      "n": 61
      }
     ]
    },
    {
     "cc": "GB",
-    "n": 79,
+    "n": 80,
     "groups": [
      {
       "name": "n0n",
-      "n": 49
+      "n": 50
      },
      {
       "name": "qilin",
@@ -4807,7 +4821,7 @@
     "sectors": [
      {
       "name": "Retail & E-Commerce",
-      "n": 11
+      "n": 12
      },
      {
       "name": "Professional Services",
@@ -5648,6 +5662,38 @@
     ]
    },
    {
+    "cc": "TR",
+    "n": 6,
+    "groups": [
+     {
+      "name": "soulgroup",
+      "n": 1
+     },
+     {
+      "name": "thegentlemen",
+      "n": 1
+     },
+     {
+      "name": "m3rx",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 2
+     },
+     {
+      "name": "Transportation",
+      "n": 1
+     },
+     {
+      "name": "Other",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "VN",
     "n": 6,
     "groups": [
@@ -5739,38 +5785,6 @@
      },
      {
       "name": "Healthcare",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "TR",
-    "n": 5,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 1
-     },
-     {
-      "name": "m3rx",
-      "n": 1
-     },
-     {
-      "name": "nightspire",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 2
-     },
-     {
-      "name": "Other",
-      "n": 1
-     },
-     {
-      "name": "Professional Services",
       "n": 1
      }
     ]
@@ -6831,12 +6845,12 @@
   "groups": [
    {
     "name": "n0n",
-    "n": 236,
+    "n": 237,
     "last": "2026-12-04",
     "sectors": [
      {
       "name": "Retail & E-Commerce",
-      "n": 34
+      "n": 35
      },
      {
       "name": "Financial Services",
@@ -6854,7 +6868,7 @@
      },
      {
       "cc": "GB",
-      "n": 49
+      "n": 50
      },
      {
       "cc": "CA",
@@ -6958,12 +6972,12 @@
    },
    {
     "name": "incransom",
-    "n": 51,
+    "n": 50,
     "last": "2026-12-03",
     "sectors": [
      {
       "name": "Professional Services",
-      "n": 11
+      "n": 10
      },
      {
       "name": "Technology",
@@ -6977,7 +6991,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 28
+      "n": 27
      },
      {
       "cc": "IN",
@@ -7001,7 +7015,7 @@
    },
    {
     "name": "pixelleaks",
-    "n": 50,
+    "n": 49,
     "last": "2026-11-26",
     "sectors": [
      {
@@ -7041,6 +7055,37 @@
     ]
    },
    {
+    "name": "silentransomgroup",
+    "n": 38,
+    "last": "2026-12-04",
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 20
+     },
+     {
+      "name": "Energy & Utilities",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 13
+     },
+     {
+      "cc": "GB",
+      "n": 2
+     },
+     {
+      "cc": "DE",
+      "n": 2
+     }
+    ],
+    "about": "Silentransomgroup is described in the notes as a former Conti team, also tracked as Chatty Spider and UNC3753. The notes give no further details on its operations or targets.",
+    "origin": ""
+   },
+   {
     "name": "vortex",
     "n": 38,
     "last": "2026-12-02",
@@ -7076,37 +7121,6 @@
       "n": 1
      }
     ]
-   },
-   {
-    "name": "silentransomgroup",
-    "n": 37,
-    "last": "2026-12-04",
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 20
-     },
-     {
-      "name": "Energy & Utilities",
-      "n": 1
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 13
-     },
-     {
-      "cc": "GB",
-      "n": 2
-     },
-     {
-      "cc": "DE",
-      "n": 2
-     }
-    ],
-    "about": "Silentransomgroup is described in the notes as a former Conti team, also tracked as Chatty Spider and UNC3753. The notes give no further details on its operations or targets.",
-    "origin": ""
    },
    {
     "name": "m3rx",
@@ -7152,6 +7166,47 @@
     "origin": ""
    },
    {
+    "name": "soulgroup",
+    "n": 32,
+    "last": "2026-12-05",
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 9
+     },
+     {
+      "name": "Manufacturing",
+      "n": 6
+     },
+     {
+      "name": "Professional Services",
+      "n": 5
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 23
+     },
+     {
+      "cc": "ES",
+      "n": 2
+     },
+     {
+      "cc": "TR",
+      "n": 1
+     },
+     {
+      "cc": "CO",
+      "n": 1
+     },
+     {
+      "cc": "PA",
+      "n": 1
+     }
+    ]
+   },
+   {
     "name": "rhysida",
     "n": 31,
     "last": "2026-11-30",
@@ -7193,47 +7248,6 @@
     ],
     "about": "Rhysida is a ransomware-as-a-service group that emerged in May 2023. It uses phishing and Cobalt Strike to breach networks and deploy its payload. It threatens to publish stolen data, leaves PDF notes, and accepts Bitcoin. The notes say the ransomware is still in early development.",
     "origin": ""
-   },
-   {
-    "name": "soulgroup",
-    "n": 31,
-    "last": "2026-12-03",
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 9
-     },
-     {
-      "name": "Manufacturing",
-      "n": 6
-     },
-     {
-      "name": "Professional Services",
-      "n": 5
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 23
-     },
-     {
-      "cc": "ES",
-      "n": 2
-     },
-     {
-      "cc": "CO",
-      "n": 1
-     },
-     {
-      "cc": "PA",
-      "n": 1
-     },
-     {
-      "cc": "AR",
-      "n": 1
-     }
-    ]
    },
    {
     "name": "akira",
@@ -7827,6 +7841,36 @@
   ],
   "recent": [
    {
+    "d": "2026-12-05",
+    "cc": "TR",
+    "g": "soulgroup",
+    "s": "Transportation"
+   },
+   {
+    "d": "2026-12-05",
+    "cc": "US",
+    "g": "redwire",
+    "s": "Healthcare"
+   },
+   {
+    "d": "2026-12-05",
+    "cc": "US",
+    "g": "takahashi",
+    "s": "Manufacturing"
+   },
+   {
+    "d": "2026-12-05",
+    "cc": "US",
+    "g": "spirals",
+    "s": "Technology"
+   },
+   {
+    "d": "2026-12-04",
+    "cc": "",
+    "g": "silentransomgroup",
+    "s": ""
+   },
+   {
     "d": "2026-12-04",
     "cc": "US",
     "g": "takahashi",
@@ -8035,42 +8079,12 @@
     "cc": "GB",
     "g": "n0n",
     "s": ""
-   },
-   {
-    "d": "2026-12-04",
-    "cc": "GB",
-    "g": "n0n",
-    "s": ""
-   },
-   {
-    "d": "2026-12-04",
-    "cc": "GB",
-    "g": "n0n",
-    "s": ""
-   },
-   {
-    "d": "2026-12-04",
-    "cc": "GB",
-    "g": "n0n",
-    "s": ""
-   },
-   {
-    "d": "2026-12-04",
-    "cc": "GB",
-    "g": "n0n",
-    "s": ""
-   },
-   {
-    "d": "2026-12-04",
-    "cc": "GB",
-    "g": "n0n",
-    "s": ""
    }
   ],
   "days": [
    {
     "date": "2026-11-05",
-    "n": 14
+    "n": 10
    },
    {
     "date": "2026-11-06",
@@ -8122,7 +8136,7 @@
    },
    {
     "date": "2026-11-18",
-    "n": 71
+    "n": 72
    },
    {
     "date": "2026-11-19",
@@ -8134,7 +8148,7 @@
    },
    {
     "date": "2026-11-21",
-    "n": 18
+    "n": 19
    },
    {
     "date": "2026-11-22",
@@ -8146,7 +8160,7 @@
    },
    {
     "date": "2026-11-24",
-    "n": 35
+    "n": 34
    },
    {
     "date": "2026-11-25",
@@ -8186,11 +8200,11 @@
    },
    {
     "date": "2026-12-04",
-    "n": 107
+    "n": 109
    },
    {
     "date": "2026-12-05",
-    "n": 0
+    "n": 4
    }
   ]
  },
@@ -8339,48 +8353,48 @@
   },
   "profiles_at": "2026-12-03T06:59:30.826231+00:00",
   "since": {
-   "209811713": "2128886763209007398",
+   "209811713": "2129092400455024982",
    "50026664": "2128972478626267395",
    "1290332482374598658": "2128908469910765685",
-   "41258937": "2128870972686008428",
+   "41258937": "2129082085474521561",
    "4487645412": "2129002853117157460",
    "54316357": "2127704568813289643",
    "935278274845974528": "2128972648377881025",
    "217462908": "2128319121188147678",
-   "1158139840866791424": "2128899418623553937",
+   "1158139840866791424": "2129055951525179706",
    "702994808181170176": "2128608912337482235",
    "1324374317484793856": "2128592130062848195",
    "6821102": "2128905181542994259",
    "964227358218649600": "2128945706459136316",
    "24683268": "2128811263899664764",
-   "1540951016": "2129001033724756044",
+   "1540951016": "2129078084590862739",
    "86973588": "2124975291571613803"
   },
   "fetched_at": {
-   "thehackersnews": "2026-12-05T00:52:14.732171+00:00",
-   "bleepincomputer": "2026-12-05T00:52:14.732171+00:00",
-   "therecord_media": "2026-12-05T00:52:14.732171+00:00",
-   "securityweek": "2026-12-05T00:52:14.732171+00:00",
-   "unit42_intel": "2026-12-05T00:52:14.732171+00:00",
-   "esetresearch": "2026-12-05T00:52:14.732171+00:00",
-   "ciscotalos": "2026-12-05T00:52:14.732171+00:00",
-   "googlecloudsec": "2026-12-05T00:52:14.732171+00:00",
-   "msftsecintel": "2026-12-05T00:52:14.732171+00:00",
-   "vxunderground": "2026-12-05T00:52:14.732171+00:00",
-   "projectzerobugs": "2026-12-05T00:52:14.732171+00:00",
-   "thezdi": "2026-12-05T00:52:14.732171+00:00",
-   "watchtowrcyber": "2026-12-05T00:52:14.732171+00:00",
-   "sans_isc": "2026-12-05T00:52:14.732171+00:00",
-   "cisagov": "2026-12-05T00:52:14.732171+00:00",
-   "enisa_eu": "2026-12-05T00:52:14.732171+00:00",
-   "cert_eu": "2026-12-05T00:52:14.732171+00:00",
-   "shadowserver": "2026-12-05T00:52:14.732171+00:00",
-   "gossithedog": "2026-12-05T00:52:14.732171+00:00",
-   "malwaretechblog": "2026-12-05T00:52:14.732171+00:00"
+   "thehackersnews": "2026-12-05T10:33:15.668916+00:00",
+   "bleepincomputer": "2026-12-05T10:33:15.668916+00:00",
+   "therecord_media": "2026-12-05T10:33:15.668916+00:00",
+   "securityweek": "2026-12-05T10:33:15.668916+00:00",
+   "unit42_intel": "2026-12-05T10:33:15.668916+00:00",
+   "esetresearch": "2026-12-05T10:33:15.668916+00:00",
+   "ciscotalos": "2026-12-05T10:33:15.668916+00:00",
+   "googlecloudsec": "2026-12-05T10:33:15.668916+00:00",
+   "msftsecintel": "2026-12-05T10:33:15.668916+00:00",
+   "vxunderground": "2026-12-05T10:33:15.668916+00:00",
+   "projectzerobugs": "2026-12-05T10:33:15.668916+00:00",
+   "thezdi": "2026-12-05T10:33:15.668916+00:00",
+   "watchtowrcyber": "2026-12-05T10:33:15.668916+00:00",
+   "sans_isc": "2026-12-05T10:33:15.668916+00:00",
+   "cisagov": "2026-12-05T10:33:15.668916+00:00",
+   "enisa_eu": "2026-12-05T10:33:15.668916+00:00",
+   "cert_eu": "2026-12-05T10:33:15.668916+00:00",
+   "shadowserver": "2026-12-05T10:33:15.668916+00:00",
+   "gossithedog": "2026-12-05T10:33:15.668916+00:00",
+   "malwaretechblog": "2026-12-05T10:33:15.668916+00:00"
   },
   "budget": {
    "day": "2026-12-05",
-   "used": 14
+   "used": 25
   },
   "accounts": [
    {
@@ -8466,6 +8480,212 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2129092400455024982",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-05T05:55:59.000Z",
+    "text": "🚨 iPhone spyware went undetected on Apple’s App Store for SIX MONTHS.\n\nDubbed UltraMob, it posed as a network support app but could secretly record audio, track locations, steal photos, and access WhatsApp chats.\n\nApple has since removed it.\n\nRead ↓ https://t.co/nPhbiGPJoc",
+    "urls": [
+     {
+      "u": "https://t.co/nPhbiGPJoc",
+      "d": "thehackernews.com/2026/12/commer…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2129091401728315455",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-05T05:52:01.000Z",
+    "text": "🚨 CISA sounds the alarm: 3 critical flaws in PingIDM and Azure API Management are being actively exploited.\n\nHackers can execute arbitrary code, escalate privileges, and perform unauthorized admin operations.\n\nFederal patch deadline: Dec. 7.\n\nDetails: https://t.co/CoQyD0heju",
+    "urls": [
+     {
+      "u": "https://t.co/CoQyD0heju",
+      "d": "thehackernews.com/2026/12/cisa-w…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Exploited in the wild",
+     "Critical flaw"
+    ]
+   },
+   {
+    "id": "2129082085474521561",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-05T05:15:00.000Z",
+    "text": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure https://t.co/CPh6weIDyN",
+    "urls": [
+     {
+      "u": "https://t.co/CPh6weIDyN",
+      "d": "securityweek.com/jetbrains-team…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2129078084590862739",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-05T04:59:06.000Z",
+    "text": "Can I use OpenAI math on my mortgage application? Apparently I make $36 million per year. https://t.co/0N0r1BE9lD",
+    "urls": [
+     {
+      "u": "https://t.co/0N0r1BE9lD",
+      "d": "x.com/liquidtrading/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2129076895186890758",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-05T04:54:22.000Z",
+    "text": "Decided to work on building fully redundant power infrastructure, instead of just hoping my batteries can outlast any outage.\n\nThe solar panels didn’t specify dimensions, and I figured 200w is nothing, so they’d be small.\n\nFor reference, I’m 6’4. I ordered 8 of these. I live in an apartment. 💀",
+    "urls": [
+     {
+      "u": "https://t.co/fYpYDcIgYJ",
+      "d": "pic.x.com/fYpYDcIgYJ"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2129072744767889516",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-05T04:37:53.000Z",
+    "text": "I miss when IPOs were an opportunity to invest in up-and-coming companies, not a dumping ground for shares in megacorps that have limited to no runway left",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": true,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2129055951525179706",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-05T03:31:09.000Z",
+    "text": "Yeah, so pretty much I've been busy with non-vx-underground work and my family.\n\nI occasionally check social media to see what's new and, to my surprise, AI is increasingly causing mass psychosis to the non-nerds.\n\nIt's kind of badass seeing politicians and normies unironically schizo post the most deranged shit I've ever read.\n\nIt'll be fine (probably).\n\nBuckle up, chat. It's going to be a bumpy ride while the normies adjust to internet stuff.",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2129054477907071107",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-05T03:25:18.000Z",
+    "text": "A BIOWEAPON SEQUENCED TO YOUR DNA https://t.co/thGKbo9bDc https://t.co/2jGNcKvQcC",
+    "urls": [
+     {
+      "u": "https://t.co/thGKbo9bDc",
+      "d": "pic.x.com/thGKbo9bDc"
+     },
+     {
+      "u": "https://t.co/2jGNcKvQcC",
+      "d": "x.com/RepPatHarrigan…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2129053988251382231",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-05T03:23:21.000Z",
+    "text": "But like, jokes aside, completely transitioning to post-quantum cryptography is genuinely impossible right now. So many devices have no PQC support. Smart cards, firewalls, satellites, TPMs, Yubikeys, Wi-Fi routers.\n\n\"Use these encryption algorithms instead of these ones\" is a problem that sounds relatively simple on the surface, but is absurdly difficult in practice.\n\nIn oversimplified laymen's terms, PQC basically works by using math problems believed to be too complex for quantum computers to efficiently solve. But that comes with higher memory requirements, as well as being potentially more CPU intensive for some systems.\n\nMany hardware devices are only designed and optimized for traditional algorithms. So even if you could just update their firmware (often you can't), in many cases the hardware couldn't support the algorithm at all.\n\nEither the processor won't be able to handle the extra load, or the chip doesn't have enough memory to store all the parts of the encryption it needs.\n\nSo, we're not talking software updates (outside of regular computer/smartphones), it's closer to basically having to build entirely new hardware for a gigantic portion of tech.\n\nThis is why I will officially be transitioning to post-post-quantum cryptography (throwing all my devices away and going back to eating berries in a cave, just as evolution intended).",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2129049858761699645",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-05T03:06:56.000Z",
+    "text": "Yeah, it's goop. I don't have time to bonk, but based off reports from other goopers I can assert with a high degree of confidence this is HijackLoader, although I haven't seen anyone discuss the modules from this campaign strain.\n\nI'm a little disappointed, I had hopes that the goop would be more novel in nature, but overall pretty interesting supply chain attack and compromise.",
+    "urls": [
+     {
+      "u": "https://t.co/tPZD5skDw4",
+      "d": "x.com/BleepinCompute…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Supply chain"
+    ]
+   },
+   {
+    "id": "2129048125822181876",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-05T03:00:03.000Z",
+    "text": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks https://t.co/QrZBRx9ukV",
+    "urls": [
+     {
+      "u": "https://t.co/QrZBRx9ukV",
+      "d": "securityweek.com/another-acroni…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Zero-day",
+     "Exploited in the wild"
+    ]
+   },
    {
     "id": "2129002853117157460",
     "uid": "4487645412",
@@ -10696,151 +10916,74 @@
     "cves": [],
     "kev": [],
     "signals": []
-   },
-   {
-    "id": "2127975298645766148",
-    "uid": "1324374317484793856",
-    "cat": "Vulnerabilities",
-    "at": "2026-12-02T03:57:01.000Z",
-    "text": "🥸 we caught a stray @bishopfox - it's ok, we're still friends 🫶 https://t.co/JeudmkPugl",
-    "urls": [
-     {
-      "u": "https://t.co/JeudmkPugl",
-      "d": "pic.x.com/JeudmkPugl"
-     }
-    ],
-    "mentions": [
-     "bishopfox"
-    ],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2127968499930685949",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-02T03:30:00.000Z",
-    "text": "https://t.co/euWnRDMrmN",
-    "urls": [
-     {
-      "u": "https://t.co/euWnRDMrmN",
-      "d": "securityweek.com/react2keys-cam…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2127964723522212271",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-02T03:15:00.000Z",
-    "text": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC https://t.co/MBuUDNk36v",
-    "urls": [
-     {
-      "u": "https://t.co/MBuUDNk36v",
-      "d": "securityweek.com/amid-encryptio…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2127930295584432370",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-02T00:58:12.000Z",
-    "text": "Warren Buffet is dead\n\nFreak the fuck out and sell everything",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
    }
   ],
   "digest": {
-   "key": "v1|2128657815736570324,2128678363854434781,2128685732126437528,2128685747880534079,2128693276517773433,2128705912286347740,2128708148965884175,2128712148452815131,2128804303741567284,2128804673767211061,2128807908930666651,2128811263899664764,2128815671173583001,2128816765853741385,2128819379907559601,2128822884772823490,2128824689589981238,2128838141322645699,2128842314957066271,2128843006715527609,2128854439381622818,2128855770821226838,2128866920287899905,2128867101775380779,2128869434416832887,2128870972686008428,2128886763209007398,2128892591009579317,2128892929875882246,2128894268182036902,2128896064946368710,2128898724281589834,2128899418623553937,2128905181542994259,2128908469910765685,2128914745382117527,2128916504615723198,2128931994041979115,2128945706459136316,2128972478626267395,2128972648377881025,2128995303990988944,2129001033724756044,2129002853117157460",
-   "overview": "Actively exploited enterprise software flaws lead the picture, alongside malware campaigns, AI-assisted breaches, espionage, and a push toward post-quantum cryptography. Most other posts are commentary or promotion.",
+   "key": "v1|2128804303741567284,2128804673767211061,2128807908930666651,2128811263899664764,2128815671173583001,2128816765853741385,2128819379907559601,2128822884772823490,2128824689589981238,2128838141322645699,2128842314957066271,2128843006715527609,2128854439381622818,2128855770821226838,2128866920287899905,2128867101775380779,2128869434416832887,2128870972686008428,2128886763209007398,2128892591009579317,2128892929875882246,2128894268182036902,2128896064946368710,2128898724281589834,2128899418623553937,2128905181542994259,2128908469910765685,2128914745382117527,2128916504615723198,2128931994041979115,2128945706459136316,2128972478626267395,2128972648377881025,2128995303990988944,2129001033724756044,2129002853117157460,2129048125822181876,2129049858761699645,2129053988251382231,2129054477907071107,2129055951525179706,2129072744767889516,2129076895186890758,2129078084590862739,2129082085474521561,2129091401728315455,2129092400455024982",
+   "overview": "Actively exploited enterprise flaws lead the picture, alongside malware hidden in trusted download channels, espionage campaigns, breaches, and Chrome's move to distrust a certificate type.",
    "themes": [
     {
-     "title": "Exploited enterprise flaws: TeamCity, Veeam, Acronis",
-     "summary": "BleepingComputer and SecurityWeek both report that a critical JetBrains TeamCity flaw was exploited to hijack build agents, one day after disclosure. BleepingComputer and The Hacker News report hackers exploiting critical Veeam flaws patched in August. The Hacker News says CVE-2026-87887 in Acronis Backup for cPanel and WHM is being exploited, and CISA has flagged it as actively exploited.",
+     "title": "Enterprise flaws exploited soon after disclosure",
+     "summary": "CISA reports three critical flaws in PingIDM and Azure API Management are actively exploited, with a federal patch deadline of Dec. 7. SecurityWeek and BleepingComputer both report that a JetBrains TeamCity flaw was exploited within a day of disclosure to hijack build agents. BleepingComputer also reports hackers are exploiting Veeam flaws patched in August.",
      "posts": [
-      "2128804673767211061",
+      "2129091401728315455",
+      "2129082085474521561",
       "2128931994041979115",
-      "2128804303741567284",
-      "2128705912286347740"
+      "2128804303741567284"
      ],
-     "cves": [
-      "CVE-2026-87887"
-     ],
+     "cves": [],
      "level": "red",
      "sources": 3
     },
     {
-     "title": "Breaches linked to AI-assisted attacks and extortion",
-     "summary": "BleepingComputer reports DoorDash disclosed a data breach caused by an AI-powered cyberattack, and SecurityWeek independently reports user information compromised in an AI-assisted attack. SecurityWeek also reports Acquia customer credentials at risk from a data breach, and Foxconn confirming a server hack amid a $15 million extortion attempt.",
+     "title": "Breaches exposing customer data and credentials",
+     "summary": "SecurityWeek reports an Acquia data breach puts customer credentials at risk. It also reports DoorDash user information was compromised in an AI-assisted attack. Each breach is reported by a single source in these posts.",
      "posts": [
-      "2128657815736570324",
-      "2128819379907559601",
       "2128815671173583001",
-      "2128693276517773433"
+      "2128819379907559601"
      ],
      "cves": [],
      "level": "orange",
-     "sources": 2
+     "sources": 1
     },
     {
-     "title": "Malware spread through trusted downloads and lures",
-     "summary": "BleepingComputer reports G.SKILL's official website was hacked to distribute malware, with installers abusing a signed executable to launch a JavaScript backdoor, and advises avoiding its downloads until fixed. The Hacker News reports EAGERBEE malware, including a 52-command plugin called HiveMind, targeting dozens of organizations in Russia and Belarus. BleepingComputer also reports 820 YouTube videos used to spread",
+     "title": "Malware delivered through trusted downloads and platforms",
+     "summary": "G.SKILL's official website was hacked to distribute malware via a signed executable that launches a JavaScript backdoor, and BleepingComputer advises avoiding its downloads until fixed. Separately, hackers used 820 YouTube videos to spread Roblox-themed malware. BleepingComputer also reports UltraMob spyware went undetected on Apple's App Store for six months before removal.",
      "posts": [
       "2128972478626267395",
-      "2128886763209007398",
-      "2128855770821226838"
+      "2128855770821226838",
+      "2129092400455024982"
      ],
      "cves": [],
      "level": "green",
      "sources": 2
     },
     {
-     "title": "Espionage and credential theft via exposed code and software",
-     "summary": "The Hacker News reports a two-year Chinese-speaking espionage campaign that left 80,409 commands in public GitHub commit histories, targeting 23 countries and continuing after exposure. BleepingComputer reports OpenEMR healthcare software bugs exploited for credential theft.",
+     "title": "Espionage campaigns against regional and global targets",
+     "summary": "The Hacker News reports EAGERBEE malware is hitting dozens of organizations in Russia and Belarus, including a previously unknown 52-command spy plugin named HiveMind. The same outlet reports a two-year Chinese-speaking espionage campaign across 23 countries left 80,409 commands in public GitHub commit histories and continued after exposure.",
      "posts": [
-      "2128822884772823490",
-      "2128838141322645699"
+      "2128886763209007398",
+      "2128822884772823490"
      ],
      "cves": [],
      "level": "green",
-     "sources": 2
+     "sources": 1
     },
     {
      "title": "Chrome to distrust ECDSA P-256 CA certificates",
-     "summary": "The Record and BleepingComputer report Google will stop trusting certificates issued under ECDSA P-256 as cryptographic concerns grow, with no confirmed new vulnerabilities cited. SecurityWeek reports governments and tech firms urging faster post-quantum cryptography migration. This is a planning issue rather than active exploitation.",
+     "summary": "The Record and BleepingComputer report Google will stop Chrome trusting certificates issued under ECDSA P-256 amid concerns about unconfirmed cryptographic vulnerabilities. Google Cloud's post ties its post-quantum guidance to new NSA PQC guidance. These posts do not confirm exploitation.",
      "posts": [
       "2128854439381622818",
       "2128914745382117527",
-      "2128712148452815131"
+      "2128972648377881025"
      ],
      "cves": [],
      "level": "green",
      "sources": 3
     }
    ],
-   "based_on": 44,
-   "at": "2026-12-05T00:52:14Z",
+   "based_on": 47,
+   "at": "2026-12-05T10:33:15Z",
    "model": "claude-haiku-5-5"
   }
  },
