@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T04:57:03Z",
+ "generated": "2026-12-19T11:53:22Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1861,
  "counts": {
   "red": 43,
-  "orange": 44,
-  "green": 58
+  "orange": 42,
+  "green": 57
  },
  "sources": [
   {
@@ -56,7 +56,7 @@
    "ransomware": 1,
    "epss_high": 15,
    "epss_known": 67,
-   "news": 70
+   "news": 67
   },
   "timeline": [
    {
@@ -458,16 +458,6 @@
     ]
    },
    {
-    "name": "RandReaper",
-    "n": 1,
-    "links": [
-     {
-      "label": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
-     }
-    ]
-   },
-   {
     "name": "SUOMIRAT",
     "n": 1,
     "links": [
@@ -563,7 +553,7 @@
   "by_source": [
    {
     "name": "The Hacker News",
-    "n": 39
+    "n": 36
    },
    {
     "name": "BleepingComputer",
@@ -763,68 +753,6 @@
    }
   },
   {
-   "id": "CVE-2026-123903",
-   "type": "vuln",
-   "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "cve": "CVE-2026-123903",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter Server",
-   "date": "2026-12-15",
-   "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-18",
-   "epss": 0.85561,
-   "cvss": {
-    "score": 9.8,
-    "version": "3.1",
-    "severity": "CRITICAL",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
-    },
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
-    }
-   ],
-   "cwes": [
-    "CWE-287"
-   ],
-   "score": 96,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 86% chance of exploitation in 30 days",
-     "points": 21
-    },
-    {
-     "label": "CVSS 9.8 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    },
-    {
-     "label": "In the news this week",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Central console for virtual machine servers",
-    "summary": "Network attackers can bypass login without credentials and make administrator-level changes, such as creating admin accounts or reading sign-on data. Anyone running vCenter should patch urgently."
-   }
-  },
-  {
    "id": "CVE-2025-4123",
    "type": "vuln",
    "title": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
@@ -885,6 +813,60 @@
    "ai": {
     "what": "Dashboard tool for monitoring data",
     "summary": "Attackers can redirect users to a malicious site that runs harmful scripts in their browser. With the image renderer plugin, they may also read server resources. Teams using these dashboards should care."
+   }
+  },
+  {
+   "id": "CVE-2026-123903",
+   "type": "vuln",
+   "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "cve": "CVE-2026-123903",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter Server",
+   "date": "2026-12-15",
+   "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-18",
+   "epss": 0.85561,
+   "cvss": {
+    "score": 9.8,
+    "version": "3.1",
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+    }
+   ],
+   "cwes": [
+    "CWE-287"
+   ],
+   "score": 91,
+   "level": "red",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 86% chance of exploitation in 30 days",
+     "points": 21
+    },
+    {
+     "label": "CVSS 9.8 critical severity",
+     "points": 10
+    },
+    {
+     "label": "Added in the last 7 days",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Central console for virtual machine servers",
+    "summary": "Network attackers can bypass login without credentials and make administrator-level changes, such as creating admin accounts or reading sign-on data. Anyone running vCenter should patch urgently."
    }
   },
   {
@@ -1683,10 +1665,6 @@
     {
      "label": "NVD entry",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
-    },
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
     },
     {
      "label": "CISA advisories",
@@ -5192,88 +5170,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "type": "news",
-   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "date": "2026-12-16",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [
-    "CVE-2026-123903"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 40,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Mentions exploited CVE-2026-123903",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "CISA added two critical flaws in VMware vCenter and ONLYOFFICE Workspace to its KEV catalog after finding evidence they are being actively exploited. The vCenter flaw is an authentication weakness.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-   "type": "news",
-   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-   "date": "2026-12-16",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [
-    "CVE-2026-120017"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 40,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Mentions exploited CVE-2026-120017",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Threat actors are exploiting a patched, maximum-severity SAP NetWeaver ABAP flaw involving missing authentication, targeting privileged accounts, according to Onapsis.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
    "type": "news",
    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
@@ -5814,6 +5710,111 @@
     "actors": [],
     "malware": [],
     "tactic": "Credential Access",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "type": "news",
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "date": "2026-12-19",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "CISA added two high-severity flaws in the Acronis Backup plugin for cPanel and WHM to its KEV catalog after reports of active exploitation. Linux hosting servers running the plugin are exposed.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Initial Access",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "type": "news",
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "date": "2026-12-19",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Meta is adding an optional Interests feature to its Muse AI agent that would share users' interests and shopping preferences with Facebook and Instagram for more personalised ads and content. The text does not describe the fake app hijacking named in the headline.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "type": "news",
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "date": "2026-12-19",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Google Project Zero researcher Jann Horn showed in a lab test that a critical Linux kernel TCP flaw can be triggered over an ordinary single TCP connection, even with Multipath TCP disabled. A kernel fix has existed since October, and the test used a modified kernel.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Initial Access",
     "countries": []
    }
   },
@@ -7231,154 +7232,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "type": "news",
-   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "date": "2026-12-16",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Oracle Database's XML DB component has a 24-year-old flaw, dubbed Oracle24Shell, letting network-reachable attackers without database accounts run OS commands on the host. Oracle patched it in its monthly update.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Execution",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-   "type": "news",
-   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-   "date": "2026-12-16",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
-    }
-   ],
-   "signals": [],
-   "actors": [
-    "RandReaper"
-   ],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "An unnamed Iran-aligned group targeted an Israeli construction and device maker with defense links using a Rust-based UEFI wiper meant to make systems inoperable, per ESET.",
-    "sector": "Defense",
-    "actors": [],
-    "malware": [
-     "RandReaper"
-    ],
-    "tactic": "Impact",
-    "countries": [
-     "IL"
-    ]
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-   "type": "news",
-   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-   "date": "2026-12-16",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [
-    "CVE-2026-151084"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "GitLab released updates for CE and EE fixing a critical Image::ExifTool flaw, CVE-2026-151084, that could let attackers run arbitrary Perl code via crafted images.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Execution",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/rebuild-planet.html",
-   "type": "news",
-   "title": "Rebuild the planet",
-   "date": "2026-12-16",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/rebuild-planet.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "The author says AI progress is moving faster than expected. People with frontier-model access are overwhelmed by serious vulnerabilities they find but cannot report upstream fast enough.",
-    "sector": "",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
    "type": "news",
    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
@@ -7497,12 +7350,12 @@
  ],
  "geo": {
   "window_days": 30,
-  "total": 1529,
-  "located": 1359,
+  "total": 1527,
+  "located": 1357,
   "countries": [
    {
     "cc": "US",
-    "n": 585,
+    "n": 584,
     "groups": [
      {
       "name": "n0n",
@@ -7524,7 +7377,7 @@
      },
      {
       "name": "Professional Services",
-      "n": 103
+      "n": 102
      },
      {
       "name": "Retail & E-Commerce",
@@ -7726,7 +7579,7 @@
    },
    {
     "cc": "AU",
-    "n": 28,
+    "n": 29,
     "groups": [
      {
       "name": "2027 dataleaks",
@@ -7748,7 +7601,7 @@
      },
      {
       "name": "Professional Services",
-      "n": 4
+      "n": 5
      },
      {
       "name": "Retail & E-Commerce",
@@ -7758,7 +7611,7 @@
    },
    {
     "cc": "FR",
-    "n": 27,
+    "n": 26,
     "groups": [
      {
       "name": "alduin",
@@ -7981,6 +7834,38 @@
     ]
    },
    {
+    "cc": "PH",
+    "n": 13,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 3
+     },
+     {
+      "name": "safepay",
+      "n": 3
+     },
+     {
+      "name": "endzone",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 4
+     },
+     {
+      "name": "Financial Services",
+      "n": 3
+     },
+     {
+      "name": "Technology",
+      "n": 2
+     }
+    ]
+   },
+   {
     "cc": "RU",
     "n": 13,
     "groups": [
@@ -8033,38 +7918,6 @@
      {
       "name": "Transportation",
       "n": 3
-     }
-    ]
-   },
-   {
-    "cc": "PH",
-    "n": 12,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 3
-     },
-     {
-      "name": "safepay",
-      "n": 3
-     },
-     {
-      "name": "soulgroup",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 4
-     },
-     {
-      "name": "Financial Services",
-      "n": 2
-     },
-     {
-      "name": "Technology",
-      "n": 2
      }
     ]
    },
@@ -8509,38 +8362,6 @@
     ]
    },
    {
-    "cc": "VN",
-    "n": 5,
-    "groups": [
-     {
-      "name": "orova",
-      "n": 2
-     },
-     {
-      "name": "qilin",
-      "n": 1
-     },
-     {
-      "name": "aoqin",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 2
-     },
-     {
-      "name": "Manufacturing",
-      "n": 1
-     },
-     {
-      "name": "Technology",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "ZA",
     "n": 5,
     "groups": [
@@ -8816,6 +8637,38 @@
      },
      {
       "name": "Other",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "VN",
+    "n": 4,
+    "groups": [
+     {
+      "name": "orova",
+      "n": 2
+     },
+     {
+      "name": "qilin",
+      "n": 1
+     },
+     {
+      "name": "aoqin",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Other",
+      "n": 2
+     },
+     {
+      "name": "Manufacturing",
+      "n": 1
+     },
+     {
+      "name": "Technology",
       "n": 1
      }
     ]
@@ -9237,26 +9090,6 @@
     ]
    },
    {
-    "cc": "PK",
-    "n": 2,
-    "groups": [
-     {
-      "name": "m3rx",
-      "n": 1
-     },
-     {
-      "name": "crypto24",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 2
-     }
-    ]
-   },
-   {
     "cc": "AD",
     "n": 1,
     "groups": [
@@ -9540,6 +9373,22 @@
     ]
    },
    {
+    "cc": "PK",
+    "n": 1,
+    "groups": [
+     {
+      "name": "m3rx",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "RW",
     "n": 1,
     "groups": [
@@ -9770,12 +9619,12 @@
    },
    {
     "name": "rhysida",
-    "n": 43,
+    "n": 42,
     "last": "2026-12-18",
     "sectors": [
      {
       "name": "Professional Services",
-      "n": 15
+      "n": 14
      },
      {
       "name": "Technology",
@@ -9789,7 +9638,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 13
+      "n": 12
      },
      {
       "cc": "BR",
@@ -10546,9 +10395,27 @@
   "recent": [
    {
     "d": "2026-12-19",
+    "cc": "AU",
+    "g": "endzone",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-19",
+    "cc": "PH",
+    "g": "endzone",
+    "s": "Financial Services"
+   },
+   {
+    "d": "2026-12-19",
     "cc": "",
     "g": "handsome boy hacking club",
     "s": ""
+   },
+   {
+    "d": "2026-12-19",
+    "cc": "US",
+    "g": "thecabal",
+    "s": "Government & Defense"
    },
    {
     "d": "2026-12-18",
@@ -10765,30 +10632,12 @@
     "cc": "US",
     "g": "play",
     "s": "Technology"
-   },
-   {
-    "d": "2026-12-17",
-    "cc": "GB",
-    "g": "play",
-    "s": "Professional Services"
-   },
-   {
-    "d": "2026-12-17",
-    "cc": "IN",
-    "g": "netrunner",
-    "s": ""
-   },
-   {
-    "d": "2026-12-17",
-    "cc": "",
-    "g": "medusalocker",
-    "s": ""
    }
   ],
   "days": [
    {
     "date": "2026-11-19",
-    "n": 40
+    "n": 35
    },
    {
     "date": "2026-11-20",
@@ -10908,7 +10757,7 @@
    },
    {
     "date": "2026-12-19",
-    "n": 1
+    "n": 4
    }
   ]
  },
@@ -11057,48 +10906,48 @@
   },
   "profiles_at": "2026-12-17T12:51:08.645627+00:00",
   "since": {
-   "209811713": "2133989421699518760",
+   "209811713": "2134242350163714469",
    "50026664": "2134056546581524856",
    "1290332482374598658": "2133947946580500936",
-   "41258937": "2134129097626235058",
+   "41258937": "2134242352487080050",
    "4487645412": "2134057378513383670",
    "54316357": "2133502563500581066",
    "935278274845974528": "2133577965829038139",
    "217462908": "2133002832181621042",
-   "1158139840866791424": "2134110431333753241",
+   "1158139840866791424": "2134198671906312561",
    "702994808181170176": "2133986812083511465",
    "1324374317484793856": "2133575404749238580",
    "6821102": "2133760677546446987",
    "964227358218649600": "2133619239814656450",
    "24683268": "2130733859905867914",
-   "1540951016": "2134121668792733981",
+   "1540951016": "2134174088801464480",
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2026-12-19T04:57:03.274204+00:00",
-   "bleepincomputer": "2026-12-19T04:57:03.274204+00:00",
-   "therecord_media": "2026-12-19T04:57:03.274204+00:00",
-   "securityweek": "2026-12-19T04:57:03.274204+00:00",
-   "unit42_intel": "2026-12-19T04:57:03.274204+00:00",
-   "esetresearch": "2026-12-19T04:57:03.274204+00:00",
-   "ciscotalos": "2026-12-19T04:57:03.274204+00:00",
-   "googlecloudsec": "2026-12-19T04:57:03.274204+00:00",
-   "msftsecintel": "2026-12-19T04:57:03.274204+00:00",
-   "vxunderground": "2026-12-19T04:57:03.274204+00:00",
-   "projectzerobugs": "2026-12-19T04:57:03.274204+00:00",
-   "thezdi": "2026-12-19T04:57:03.274204+00:00",
-   "watchtowrcyber": "2026-12-19T04:57:03.274204+00:00",
-   "sans_isc": "2026-12-19T04:57:03.274204+00:00",
-   "cisagov": "2026-12-19T04:57:03.274204+00:00",
-   "enisa_eu": "2026-12-19T04:57:03.274204+00:00",
-   "cert_eu": "2026-12-19T04:57:03.274204+00:00",
-   "shadowserver": "2026-12-19T04:57:03.274204+00:00",
-   "gossithedog": "2026-12-19T04:57:03.274204+00:00",
-   "malwaretechblog": "2026-12-19T04:57:03.274204+00:00"
+   "thehackersnews": "2026-12-19T11:53:22.691504+00:00",
+   "bleepincomputer": "2026-12-19T11:53:22.691504+00:00",
+   "therecord_media": "2026-12-19T11:53:22.691504+00:00",
+   "securityweek": "2026-12-19T11:53:22.691504+00:00",
+   "unit42_intel": "2026-12-19T11:53:22.691504+00:00",
+   "esetresearch": "2026-12-19T11:53:22.691504+00:00",
+   "ciscotalos": "2026-12-19T11:53:22.691504+00:00",
+   "googlecloudsec": "2026-12-19T11:53:22.691504+00:00",
+   "msftsecintel": "2026-12-19T11:53:22.691504+00:00",
+   "vxunderground": "2026-12-19T11:53:22.691504+00:00",
+   "projectzerobugs": "2026-12-19T11:53:22.691504+00:00",
+   "thezdi": "2026-12-19T11:53:22.691504+00:00",
+   "watchtowrcyber": "2026-12-19T11:53:22.691504+00:00",
+   "sans_isc": "2026-12-19T11:53:22.691504+00:00",
+   "cisagov": "2026-12-19T11:53:22.691504+00:00",
+   "enisa_eu": "2026-12-19T11:53:22.691504+00:00",
+   "cert_eu": "2026-12-19T11:53:22.691504+00:00",
+   "shadowserver": "2026-12-19T11:53:22.691504+00:00",
+   "gossithedog": "2026-12-19T11:53:22.691504+00:00",
+   "malwaretechblog": "2026-12-19T11:53:22.691504+00:00"
   },
   "budget": {
    "day": "2026-12-19",
-   "used": 6
+   "used": 15
   },
   "accounts": [
    {
@@ -11184,6 +11033,204 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2134242350163714469",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-19T11:00:03.000Z",
+    "text": "⚠️ A GitHub comment was enough to put vLLM's Intel GPU infrastructure at risk.\n\nVanta details a critical CVSS 10.0 CI/CD flaw that could enable root-level access, credential theft and downstream supply-chain compromise.\n\nFixed. No known exploitation.\n\nhttps://t.co/5DAsNf6k9K https://t.co/0eqtlRBCVs",
+    "urls": [
+     {
+      "u": "https://t.co/5DAsNf6k9K",
+      "d": "vanta.com/resources/pull…"
+     },
+     {
+      "u": "https://t.co/0eqtlRBCVs",
+      "d": "pic.x.com/0eqtlRBCVs"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Supply chain"
+    ]
+   },
+   {
+    "id": "2134242352487080050",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-19T11:00:03.000Z",
+    "text": "Fake Job Interview Led to 1Password Data Breach https://t.co/udg4iUltvt",
+    "urls": [
+     {
+      "u": "https://t.co/udg4iUltvt",
+      "d": "securityweek.com/fake-job-inter…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2134227246714179602",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-19T10:00:02.000Z",
+    "text": "🚨 BREACH ALERT: French web hosting provider alwaysdata confirms a major cyberattack.\n\nAn attacker had access to ALL hosted data for over 30 hours, stealing passwords, API keys and access tokens.\n\nCustomers must treat all stored secrets as compromised.\n\nhttps://t.co/rtW7QhCJv4 https://t.co/do1uxHhZoB",
+    "urls": [
+     {
+      "u": "https://t.co/rtW7QhCJv4",
+      "d": "help.alwaysdata.com/fr/blog/2026-1…"
+     },
+     {
+      "u": "https://t.co/do1uxHhZoB",
+      "d": "pic.x.com/do1uxHhZoB"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2134219691736601077",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-19T09:30:01.000Z",
+    "text": "🚨 HostFall: A new guest-to-host VM escape chain targeting QEMU 10.2.1 on Ubuntu 26.04.1 LTS.\n\nIt chains three previously disclosed vulnerabilities to achieve arbitrary code execution on the host.\n\nThe flaws are patched upstream in QEMU 11.x.\n\nhttps://t.co/QiSfBwCJ5z https://t.co/a1vK9t9lVU",
+    "urls": [
+     {
+      "u": "https://t.co/QiSfBwCJ5z",
+      "d": "github.com/x86byte/HostFa…"
+     },
+     {
+      "u": "https://t.co/a1vK9t9lVU",
+      "d": "pic.x.com/a1vK9t9lVU"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2134212139909083354",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-19T09:00:00.000Z",
+    "text": "🚨 Netherlands: 500+ cyberattack-related data breach reports in ONE WEEK, compared to ~2,500 in all of 2025.\n\nThe Dutch privacy watchdog warns AI is accelerating attacks.\n\nOne AI-assisted attack alone compromised data on nearly 3 million people.\n\nhttps://t.co/tzOAr7pfkj https://t.co/KWBZYM9VFx",
+    "urls": [
+     {
+      "u": "https://t.co/tzOAr7pfkj",
+      "d": "nos.nl/artikel/264430…"
+     },
+     {
+      "u": "https://t.co/KWBZYM9VFx",
+      "d": "pic.x.com/KWBZYM9VFx"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2134198671906312561",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-19T08:06:29.000Z",
+    "text": "This is precisely why I don't have friends.\n\nOne shrimple mistake and next thing you know the Mossad are living inside of your phone and trying to talk to you about bagels https://t.co/eEj0CJwLog",
+    "urls": [
+     {
+      "u": "https://t.co/eEj0CJwLog",
+      "d": "x.com/i/status/21335…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2134197041420988665",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-19T08:00:00.000Z",
+    "text": "🚨 Patched NemesIIS? Attackers may still be inside your IIS servers.\n\nANYRUN identifies EtherSnake, a backdoor using Ethereum-based C2 infrastructure that can survive patching of CVE-2026-142748.\n\nPatching alone isn't enough. Hunt for compromise.\n\nhttps://t.co/JxdYPTTDuY https://t.co/xlwmKFYZCQ",
+    "urls": [
+     {
+      "u": "https://t.co/JxdYPTTDuY",
+      "d": "any.run/cybersecurity-…"
+     },
+     {
+      "u": "https://t.co/xlwmKFYZCQ",
+      "d": "pic.x.com/xlwmKFYZCQ"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "kev": [
+     "CVE-2026-142748"
+    ],
+    "signals": []
+   },
+   {
+    "id": "2134174088801464480",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-19T06:28:48.000Z",
+    "text": "The leading cause of critical infrastructure failures is human error. Cyberattacks against critical infrastructure have historically resulted in very few deaths.\n\nThe idea that operators would (or should) just rip out entire networks and revert to analog-only is laughable.\n\nNot only would it be prohibitively expensive, you'd also lose the benefit of having both digital and analog failsafes, leading to great overall protection.\n\nI suspect it'd actually lead to an increase in deaths, even assuming a substantial amount of cyberattacks. The issue isn't digital systems, its a lack of appropriate fallbacks and failsafes.\n\nIt's far easier to design digital networks with analog protections and human oversight than it is to design a purely-analog-but-safe critical infrastructure system.",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2134173321902030992",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-19T06:25:45.000Z",
+    "text": "> be me\n> use chatguy thingy for bonk goop (malware)\n> use it for quick py scripts\n> today ask for it check string hash\n> says cant do it\n> ???\n> did it literally few days ago\n> me: \"you did few days ago\"\n> chatguy: \"oh ya lol ur right, srry\"\n> me: \"ok whats this string hash\"\n> chatguy: \"idk\"\n> chatguy: *explains what string hashing is*\n> ???\n\nwhat the fuck is this stinky pile of fucking dog shit? sam altman your new model fucking sucks ass, give me the other chatguy back, he was cool and didnt afraid of goop",
+    "urls": [
+     {
+      "u": "https://t.co/vW6VBjqqPV",
+      "d": "pic.x.com/vW6VBjqqPV"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2134129097626235058",
     "uid": "41258937",
@@ -14385,324 +14432,89 @@
     "cves": [],
     "kev": [],
     "signals": []
-   },
-   {
-    "id": "2133167709806592246",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-16T11:49:49.000Z",
-    "text": "⚠️ AI is finding software vulnerabilities faster than the industry can patch them.\n\nChainguard has unveiled plans to rebuild its OS and replace widely used software libraries to eliminate entire classes of vulnerabilities by design.\n\nInside the plan ↓ https://t.co/lq7amWBaP1 https://t.co/YljKv8pVXS",
-    "urls": [
-     {
-      "u": "https://t.co/lq7amWBaP1",
-      "d": "thehackernews.com/2026/12/rebuil…"
-     },
-     {
-      "u": "https://t.co/YljKv8pVXS",
-      "d": "pic.x.com/YljKv8pVXS"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133163760525140175",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-16T11:34:07.000Z",
-    "text": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents https://t.co/UjOisBQ4JD",
-    "urls": [
-     {
-      "u": "https://t.co/UjOisBQ4JD",
-      "d": "securityweek.com/cyberattack-wa…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133153739385053311",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-16T10:54:18.000Z",
-    "text": "Microsoft fixes Windows Hello issues caused by December updates\nhttps://t.co/ZL26TKGS7L\n\nhttps://t.co/ZL26TKGS7L",
-    "urls": [
-     {
-      "u": "https://t.co/ZL26TKGS7L",
-      "d": "bleepingcomputer.com/news/microsoft…"
-     },
-     {
-      "u": "https://t.co/ZL26TKGS7L",
-      "d": "bleepingcomputer.com/news/microsoft…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133126108044476716",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-16T09:04:30.000Z",
-    "text": "errmerrrgerddd weve got ai in the vape https://t.co/rc2pr6mEez https://t.co/frackuiDsO",
-    "urls": [
-     {
-      "u": "https://t.co/rc2pr6mEez",
-      "d": "pic.x.com/rc2pr6mEez"
-     },
-     {
-      "u": "https://t.co/frackuiDsO",
-      "d": "x.com/i/status/21329…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133107605656486285",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-16T07:50:59.000Z",
-    "text": "Bad news, everyone.\n\nWord on DA STREETZ (Telegram) is Threat Actors have compromised world-renown cryptography and Quantum security expert Clavicular.\n\nThreat Actor(s) allegedly compromised his Commas (formerly FanBasis) and his store ArcanePeptides. They were able to weaponize any supporter who had their payment information saved and begin charging customers arbitrary sums of money.\n\nEach transaction displays \"Free John, Free Lick - Spider Maybach was here\".\n\nAs of this writing ArcanePeptides is offline.\n\nInitial reports from DA STREETZ (Telegram) suggest a total of approx. $380,000 may have been fraudulently stolen and/or charged to his supporters.",
-    "urls": [
-     {
-      "u": "https://t.co/I6b8Xw8gQq",
-      "d": "pic.x.com/I6b8Xw8gQq"
-     },
-     {
-      "u": "https://t.co/I6b8Xw8gQq",
-      "d": "pic.x.com/I6b8Xw8gQq"
-     },
-     {
-      "u": "https://t.co/I6b8Xw8gQq",
-      "d": "pic.x.com/I6b8Xw8gQq"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133095100393603564",
-    "uid": "54316357",
-    "cat": "CTI",
-    "at": "2026-12-16T07:01:17.000Z",
-    "text": "Read more at  https://t.co/LX0mVHGg2p\nIoCs available in our GitHub repo: https://t.co/CruCLyy02Q 6/6",
-    "urls": [
-     {
-      "u": "https://t.co/LX0mVHGg2p",
-      "d": "eset.com/blog/en/resear…"
-     },
-     {
-      "u": "https://t.co/CruCLyy02Q",
-      "d": "github.com/eset/malware-i…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133095099500204538",
-    "uid": "54316357",
-    "cat": "CTI",
-    "at": "2026-12-16T07:01:17.000Z",
-    "text": "We attribute this activity to Rusty Boots, an Iran-aligned 🇮🇷 threat actor. We found no links to known APT groups, but its targeting and malware characteristics (serviceable but not without flaws) fit the typical profile we observe from Iran-aligned groups. 5/6",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133095098652971248",
-    "uid": "54316357",
-    "cat": "CTI",
-    "at": "2026-12-16T07:01:17.000Z",
-    "text": "#RandReaper’s UEFI payload is unsigned and is blocked by Secure Boot, if enabled. We found no evidence of a Secure Boot bypass in our telemetry; how the attackers achieved execution remains unclear. 4/6",
-    "urls": [],
-    "mentions": [],
-    "tags": [
-     "RandReaper"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133095097554108654",
-    "uid": "54316357",
-    "cat": "CTI",
-    "at": "2026-12-16T07:01:16.000Z",
-    "text": "#RandReaper’s UEFI payload overwrites fixed and removable drives with RDRAND-generated data while displaying a fake CHKDSK message. After wiping, it shows ASCII art of a pig alongside a message in Hebrew, which machine translates to “We Trust You”. 3/6 https://t.co/3RkHYd2AAf",
-    "urls": [
-     {
-      "u": "https://t.co/3RkHYd2AAf",
-      "d": "pic.x.com/3RkHYd2AAf"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "RandReaper"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133095096182513819",
-    "uid": "54316357",
-    "cat": "CTI",
-    "at": "2026-12-16T07:01:16.000Z",
-    "text": "#RandReaper’s installer supports UEFI and legacy BIOS. After attempting UEFI payload deployment, it sets the wallpaper with a message in Hebrew, which machine translates to “We do not intend to kill you. Entry to the place is forbidden until further notice.” 2/6 https://t.co/9n3EMCBnio",
-    "urls": [
-     {
-      "u": "https://t.co/9n3EMCBnio",
-      "d": "pic.x.com/9n3EMCBnio"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "RandReaper"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133076792353366394",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-16T05:48:32.000Z",
-    "text": "🚨 Two critical 9.8-rated flaws in VMware vCenter and ONLYOFFICE are being actively exploited.\n\nAn AI-assisted vCenter attack stole signing keys within 69 seconds, enabling access even after patching.\n\nAttack details & fixes ↓ https://t.co/r0O0hiLJV7 https://t.co/21E0PbYGCH",
-    "urls": [
-     {
-      "u": "https://t.co/r0O0hiLJV7",
-      "d": "thehackernews.com/2026/12/cisa-f…"
-     },
-     {
-      "u": "https://t.co/21E0PbYGCH",
-      "d": "pic.x.com/21E0PbYGCH"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Exploited in the wild"
-    ]
    }
   ],
   "digest": {
-   "key": "v1|2133820098104152080,2133838208626524537,2133852067429007647,2133853791422480827,2133854335511433608,2133870187854069857,2133881622219063768,2133883639813558563,2133886792357101640,2133889822108565774,2133890820373635415,2133893982929498451,2133896302002155683,2133898121235005820,2133900422322806805,2133902601456337073,2133909268252557782,2133933375199035717,2133935447906635776,2133942864476266554,2133947946580500936,2133976850095325376,2133982425483239597,2133986585398165709,2133986812083511465,2133989421699518760,2134007046160662579,2134014611741388965,2134018892217430514,2134033911449632918,2134056546581524856,2134057378513383670,2134074165628227753,2134078066796486859,2134110022078796011,2134110431333753241,2134121668792733981,2134129097626235058",
-   "overview": "Actively exploited enterprise edge and authentication flaws lead the picture, alongside widespread ClickFix-driven malware, critical LiteLLM and Apache Traffic Server patches, and several large data breaches.",
+   "key": "v1|2133893982929498451,2133896302002155683,2133898121235005820,2133900422322806805,2133902601456337073,2133909268252557782,2133933375199035717,2133935447906635776,2133942864476266554,2133947946580500936,2133976850095325376,2133982425483239597,2133986585398165709,2133986812083511465,2133989421699518760,2134007046160662579,2134014611741388965,2134018892217430514,2134033911449632918,2134056546581524856,2134057378513383670,2134074165628227753,2134078066796486859,2134110022078796011,2134110431333753241,2134121668792733981,2134129097626235058,2134173321902030992,2134174088801464480,2134197041420988665,2134198671906312561,2134212139909083354,2134219691736601077,2134227246714179602,2134242350163714469,2134242352487080050",
+   "overview": "Active exploitation of enterprise VoIP and SonicWall flaws, persistent IIS backdoors, a hosting provider breach exposing customer secrets, and LLM gateway vulnerabilities dominate the picture.",
    "themes": [
     {
-     "title": "Actively exploited edge and enterprise flaws",
-     "summary": "Multiple vendors report attacks on enterprise products. SonicWall fixed a critical SMA 1000 flaw after suspected attacks, and BleepinComputer and SecurityWeek both covered it. Barracuda warned of a third exploited ESG vulnerability since November, reported by SecurityWeek and BleepinComputer. Mitel confirmed active exploitation of eight MiCollab and MiVoice flaws, some rated up to 9.9, targeting domain credentials. P",
+     "title": "Actively exploited flaws and IIS persistence",
+     "summary": "Mitel confirms attackers are actively exploiting eight MiCollab and MiVoice flaws, including critical RCEs up to 9.9, and patches are out. SonicWall fixed an SMA 1000 flaw after suspected attacks. ANYRUN reports the EtherSnake backdoor on IIS servers survives patching of CVE-2026-142748, so defenders should hunt for compromise, not just patch.",
      "posts": [
-      "2133854335511433608",
-      "2134129097626235058",
-      "2133886792357101640",
-      "2133982425483239597"
+      "2133982425483239597",
+      "2134197041420988665",
+      "2134129097626235058"
      ],
-     "cves": [],
+     "cves": [
+      "CVE-2026-142748"
+     ],
      "level": "red",
-     "sources": 3
+     "sources": 2
     },
     {
-     "title": "Data breaches affecting patients and employees",
-     "summary": "Several breaches were reported. BleepinComputer and others covered Quest Diagnostics exposing health data of 2.45 million patients. Deloitte's breach affected nearly 390,000 employees. 1Password linked a November breach to a fake job interview. The Record reported that the UK tax agency chose not to fix a bug behind a breach affecting millions and did not inform victims, per a watchdog investigation.",
+     "title": "Hosting and service breaches expose data and secrets",
+     "summary": "The Hacker News reports French host alwaysdata confirmed an attacker had access to all hosted data for over 30 hours, stealing passwords, API keys and tokens, so customers should treat stored secrets as compromised. BleepingComputer reports Quest Diagnostics exposed health data of 2.45 million patients, Polish energy firms faced attacks disrupting fuel sales, and FreshBooks took its platform offline after a security ",
      "posts": [
+      "2134227246714179602",
       "2134056546581524856",
-      "2133870187854069857",
-      "2133838208626524537",
-      "2133947946580500936"
+      "2134018892217430514",
+      "2134033911449632918"
      ],
      "cves": [],
      "level": "orange",
      "sources": 2
     },
     {
-     "title": "ClickFix-led malware campaigns and espionage",
-     "summary": "Several reports describe active intrusions. Researchers at Unit 42 saw a ClickFix intrusion deploying an evolved Azure30 Node.js backdoor, and Unit 42 also reported a JSCeal (WEEVILPROXY) loader that hit seven organizations. The Hacker News reported SUOMIRAT, a Rust worm spread through ClickFix on compromised WordPress sites, with beacons from 170 IPs. Suspected Iranian hackers are using fake CBS News and Atlantic Co",
+     "title": "LLM gateway and AI infrastructure vulnerabilities",
+     "summary": "Several posts describe serious flaws in AI infrastructure. Five LiteLLM Proxy advisories include critical 9.9 and 9.8 issues enabling admin takeover and API key theft, and a 9.9 LiteLLM flaw was turned into RCE on a machine running Claude Code. A vLLM CI/CD flaw rated CVSS 10.0 could enable root access and supply-chain compromise; it is fixed with no known exploitation.",
+     "posts": [
+      "2133896302002155683",
+      "2133986585398165709",
+      "2134242350163714469"
+     ],
+     "cves": [],
+     "level": "orange",
+     "sources": 1
+    },
+    {
+     "title": "ClickFix-delivered backdoors and worm malware",
+     "summary": "Multiple sources describe ClickFix lures delivering malware. The Hacker News reports SUOMIRAT, a Rust backdoor with worming features, deployed via ClickFix on compromised WordPress sites with beacons from 170 IPs. Unit 42 observed a ClickFix intrusion using a malicious MSI to deploy a NodeJS backdoor with HKCU Run persistence and HTTP/443 C2. Unit 42 also reports active JSCeal (WEEVILPROXY) loader activity against se",
      "posts": [
       "2133989421699518760",
       "2134007046160662579",
-      "2133976850095325376",
-      "2133889822108565774"
+      "2133976850095325376"
      ],
      "cves": [],
      "level": "green",
      "sources": 2
-    },
-    {
-     "title": "Critical advisories: LiteLLM and Apache Traffic Server",
-     "summary": "LiteLLM has five new advisories, two critical (9.9 and 9.8), that could let a low-privilege API key take over the AI gateway. A researcher turned a 9.9-rated LiteLLM flaw into code execution on a machine running Claude Code, which is a proof of concept rather than reported exploitation. Apache Traffic Server patched 39 flaws, two scoring CVSS 10.0, enabling request smuggling past proxies.",
-     "posts": [
-      "2133896302002155683",
-      "2133986585398165709",
-      "2133883639813558563"
-     ],
-     "cves": [],
-     "level": "green",
-     "sources": 1
     }
    ],
-   "based_on": 38,
-   "at": "2026-12-19T04:57:03Z",
+   "based_on": 36,
+   "at": "2026-12-19T11:53:22Z",
    "model": "claude-haiku-5-5"
   }
  },
  "brief": {
-  "key": "v3|2026-12-19|CVE-2025-29927,CVE-2022-0342,CVE-2026-142748,CVE-2026-123903,CVE-2025-4123,CVE-2026-142383",
+  "key": "v3|2026-12-19|CVE-2025-29927,CVE-2022-0342,CVE-2026-142748,CVE-2025-4123,CVE-2026-123903,CVE-2026-142383",
   "points": [
    {
-    "title": "Zyxel firewall improper authentication flaw",
-    "why": "Confirmed exploited in the wild; near-certain exploitation within 30 days; critical, added this week, in the news.",
-    "ref": "CVE-2022-0342",
-    "find": "CVE-2022-0342",
-    "level": "red"
-   },
-   {
     "title": "Microsoft .NET Framework code injection flaw",
-    "why": "Confirmed exploited and used in ransomware campaigns; near-certain exploitation; critical, added within two weeks.",
+    "why": "Confirmed exploited and used in ransomware campaigns; added within the last two weeks.",
     "ref": "CVE-2026-142748",
     "find": "CVE-2026-142748",
     "level": "red"
    },
    {
-    "title": "Vercel Next.js improper authorization flaw",
-    "why": "Confirmed exploited, exploitation near-certain, critical severity, added this week, and in the news.",
+    "title": "Zyxel firewalls improper authentication flaw",
+    "why": "Confirmed exploited, in the news this week, and added to CISA's KEV catalog within seven days.",
+    "ref": "CVE-2022-0342",
+    "find": "CVE-2022-0342",
+    "level": "red"
+   },
+   {
+    "title": "Vercel Next.js improper authorization vulnerability",
+    "why": "Confirmed exploited, in the news this week, and added within the last seven days.",
     "ref": "CVE-2025-29927",
     "find": "CVE-2025-29927",
     "level": "red"
