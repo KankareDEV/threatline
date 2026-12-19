@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T16:55:44Z",
+ "generated": "2026-12-19T21:10:35Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1861,
  "counts": {
-  "red": 35,
+  "red": 34,
   "orange": 50,
-  "green": 56
+  "green": 53
  },
  "sources": [
   {
@@ -56,7 +56,7 @@
    "ransomware": 1,
    "epss_high": 15,
    "epss_known": 75,
-   "news": 66
+   "news": 62
   },
   "timeline": [
    {
@@ -238,15 +238,15 @@
     "n": 5
    },
    {
-    "name": "Cisco",
-    "n": 3
-   },
-   {
     "name": "Drupal",
     "n": 3
    },
    {
     "name": "Apache",
+    "n": 3
+   },
+   {
+    "name": "Cisco",
     "n": 3
    },
    {
@@ -326,13 +326,13 @@
     "due": "2026-12-19"
    },
    {
-    "cve": "CVE-2026-131524",
-    "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+    "cve": "CVE-2026-86934",
+    "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
     "due": "2026-12-19"
    },
    {
-    "cve": "CVE-2026-86934",
-    "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+    "cve": "CVE-2026-131524",
+    "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
     "due": "2026-12-19"
    },
    {
@@ -373,7 +373,7 @@
    },
    {
     "name": "Exploited in the wild",
-    "n": 3
+    "n": 2
    },
    {
     "name": "Supply chain",
@@ -381,7 +381,7 @@
    },
    {
     "name": "Data breach",
-    "n": 9
+    "n": 8
    },
    {
     "name": "Critical flaw",
@@ -389,20 +389,6 @@
    }
   ],
   "actors": [
-   {
-    "name": "Keenadu",
-    "n": 2,
-    "links": [
-     {
-      "label": "Germany sends Android device alerts to Keenadu malware victims",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
-     },
-     {
-      "label": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
-     }
-    ]
-   },
    {
     "name": "Candiru",
     "n": 1,
@@ -420,6 +406,16 @@
      {
       "label": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
       "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+     }
+    ]
+   },
+   {
+    "name": "Keenadu",
+    "n": 1,
+    "links": [
+     {
+      "label": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
      }
     ]
    },
@@ -476,11 +472,6 @@
     "kev": true
    },
    {
-    "cve": "CVE-2026-131524",
-    "n": 1,
-    "kev": true
-   },
-   {
     "cve": "CVE-2026-146857",
     "n": 1,
     "kev": true
@@ -524,12 +515,17 @@
     "cve": "CVE-2026-152654",
     "n": 1,
     "kev": false
+   },
+   {
+    "cve": "CVE-2026-146833",
+    "n": 1,
+    "kev": false
    }
   ],
   "by_source": [
    {
     "name": "The Hacker News",
-    "n": 34
+    "n": 30
    },
    {
     "name": "BleepingComputer",
@@ -1205,68 +1201,6 @@
    }
   },
   {
-   "id": "CVE-2026-131524",
-   "type": "vuln",
-   "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-   "cve": "CVE-2026-131524",
-   "vendor": "Cisco",
-   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-   "date": "2026-12-16",
-   "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-19",
-   "epss": 0.09849,
-   "cvss": {
-    "score": 10.0,
-    "version": "3.1",
-    "severity": "CRITICAL",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
-    },
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-    }
-   ],
-   "cwes": [
-    "CWE-122"
-   ],
-   "score": 77,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 10% chance of exploitation in 30 days",
-     "points": 2
-    },
-    {
-     "label": "CVSS 10.0 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    },
-    {
-     "label": "In the news this week",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Network security firewall software",
-    "summary": "Remote attackers with no login can take over the firewall and run their own commands. Anyone running these firewalls should patch urgently, since it guards the whole network."
-   }
-  },
-  {
    "id": "CVE-2026-146888",
    "type": "vuln",
    "title": "Mitel MiCollab OS Command Injection Vulnerability",
@@ -1829,6 +1763,60 @@
    "ai": {
     "what": "Java blog publishing platform",
     "summary": "Unauthenticated attackers can run arbitrary code through the remote publishing interface before logging in. Operators of affected blog servers should update urgently."
+   }
+  },
+  {
+   "id": "CVE-2026-131524",
+   "type": "vuln",
+   "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "cve": "CVE-2026-131524",
+   "vendor": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "date": "2026-12-16",
+   "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-19",
+   "epss": 0.09849,
+   "cvss": {
+    "score": 10.0,
+    "version": "3.1",
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
+    }
+   ],
+   "cwes": [
+    "CWE-122"
+   ],
+   "score": 72,
+   "level": "red",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 10% chance of exploitation in 30 days",
+     "points": 2
+    },
+    {
+     "label": "CVSS 10.0 critical severity",
+     "points": 10
+    },
+    {
+     "label": "Added in the last 7 days",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Network security firewall software",
+    "summary": "Remote attackers with no login can take over the firewall and run their own commands. Anyone running these firewalls should patch urgently, since it guards the whole network."
    }
   },
   {
@@ -3888,53 +3876,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "type": "news",
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "date": "2026-12-17",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [
-    "CVE-2026-131524"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-    }
-   ],
-   "signals": [
-    "Exploited in the wild"
-   ],
-   "actors": [],
-   "score": 60,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Exploited in the wild in the headline",
-     "points": 20
-    },
-    {
-     "label": "Mentions exploited CVE-2026-131524",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Cisco disclosed a CVSS 10.0 VPN web server flaw in Secure Firewall ASA and FTD, actively exploited. Unauthenticated remote attackers could run code as root or crash devices.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
    "id": "CVE-2026-52910",
    "type": "vuln",
    "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
@@ -5465,47 +5406,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "type": "news",
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "date": "2026-12-16",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
-    }
-   ],
-   "signals": [
-    "Data breach"
-   ],
-   "actors": [],
-   "score": 30,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Data breach in the headline",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "summary": "Attackers stole secrets from the CI systems that build the Julia language, including AWS access keys and PyPI publishing tokens. Maintainers say access is mitigated and found no tampered artifacts.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Credential Access",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
    "type": "news",
    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
@@ -6297,43 +6197,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "type": "news",
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "date": "2026-12-17",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [
-    "CVE-2026-145930"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A newly disclosed Linux kernel flaw, CVE-2026-145930 in kTLS, lets an unprivileged local user gain root. A researcher also reported using it to escape Docker containers.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Privilege Escalation",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
    "type": "news",
    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
@@ -7092,45 +6955,6 @@
      "DE"
     ]
    }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "type": "news",
-   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "date": "2026-12-16",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
-    }
-   ],
-   "signals": [],
-   "actors": [
-    "Keenadu"
-   ],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Germany's BSI is showing warnings on Android devices infected with the Keenadu backdoor, which is preinstalled in low-cost tablets, by sending commands through the malware itself.",
-    "sector": "Consumer",
-    "actors": [],
-    "malware": [
-     "Keenadu"
-    ],
-    "tactic": "Command and Control",
-    "countries": []
-   }
   }
  ],
  "geo": {
@@ -7140,7 +6964,7 @@
   "countries": [
    {
     "cc": "US",
-    "n": 569,
+    "n": 568,
     "groups": [
      {
       "name": "n0n",
@@ -7158,11 +6982,11 @@
     "sectors": [
      {
       "name": "Healthcare",
-      "n": 114
+      "n": 113
      },
      {
       "name": "Professional Services",
-      "n": 97
+      "n": 96
      },
      {
       "name": "Retail & E-Commerce",
@@ -7268,11 +7092,11 @@
    },
    {
     "cc": "CH",
-    "n": 41,
+    "n": 42,
     "groups": [
      {
       "name": "ven0m",
-      "n": 17
+      "n": 18
      },
      {
       "name": "bravox",
@@ -9302,8 +9126,8 @@
    },
    {
     "name": "qilin",
-    "n": 90,
-    "last": "2026-12-17",
+    "n": 91,
+    "last": "2026-12-19",
     "sectors": [
      {
       "name": "Professional Services",
@@ -9321,7 +9145,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 34
+      "n": 35
      },
      {
       "cc": "DE",
@@ -9550,12 +9374,12 @@
    },
    {
     "name": "silentransomgroup",
-    "n": 31,
+    "n": 30,
     "last": "2026-12-17",
     "sectors": [
      {
       "name": "Professional Services",
-      "n": 13
+      "n": 12
      },
      {
       "name": "Energy & Utilities",
@@ -9565,7 +9389,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 9
+      "n": 8
      },
      {
       "cc": "DE",
@@ -10022,8 +9846,8 @@
    },
    {
     "name": "ven0m",
-    "n": 18,
-    "last": "2026-12-14",
+    "n": 19,
+    "last": "2026-12-19",
     "sectors": [
      {
       "name": "Transportation",
@@ -10041,7 +9865,7 @@
     "countries": [
      {
       "cc": "CH",
-      "n": 17
+      "n": 18
      },
      {
       "cc": "SG",
@@ -10162,6 +9986,18 @@
   "recent": [
    {
     "d": "2026-12-19",
+    "cc": "CH",
+    "g": "ven0m",
+    "s": ""
+   },
+   {
+    "d": "2026-12-19",
+    "cc": "US",
+    "g": "barracuda",
+    "s": "Manufacturing"
+   },
+   {
+    "d": "2026-12-19",
     "cc": "US",
     "g": "falcon",
     "s": "Energy & Utilities"
@@ -10183,6 +10019,12 @@
     "cc": "PH",
     "g": "endzone",
     "s": "Financial Services"
+   },
+   {
+    "d": "2026-12-19",
+    "cc": "US",
+    "g": "qilin",
+    "s": "Technology"
    },
    {
     "d": "2026-12-19",
@@ -10381,30 +10223,12 @@
     "cc": "",
     "g": "medusalocker",
     "s": ""
-   },
-   {
-    "d": "2026-12-17",
-    "cc": "BR",
-    "g": "medusalocker",
-    "s": "Agriculture and Food Production"
-   },
-   {
-    "d": "2026-12-17",
-    "cc": "SG",
-    "g": "emperador",
-    "s": "Technology"
-   },
-   {
-    "d": "2026-12-17",
-    "cc": "US",
-    "g": "emperador",
-    "s": "Financial Services"
    }
   ],
   "days": [
    {
     "date": "2026-11-19",
-    "n": 6
+    "n": 3
    },
    {
     "date": "2026-11-20",
@@ -10524,7 +10348,7 @@
    },
    {
     "date": "2026-12-19",
-    "n": 5
+    "n": 8
    }
   ]
  },
@@ -10676,12 +10500,12 @@
    "209811713": "2134242350163714469",
    "50026664": "2134309479617376616",
    "1290332482374598658": "2133947946580500936",
-   "41258937": "2134314061428826331",
+   "41258937": "2134363133645103531",
    "4487645412": "2134057378513383670",
    "54316357": "2133502563500581066",
-   "935278274845974528": "2133577965829038139",
+   "935278274845974528": "2134332936618979639",
    "217462908": "2133002832181621042",
-   "1158139840866791424": "2134198671906312561",
+   "1158139840866791424": "2134380868164817362",
    "702994808181170176": "2133986812083511465",
    "1324374317484793856": "2133575404749238580",
    "6821102": "2133760677546446987",
@@ -10691,30 +10515,30 @@
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2026-12-19T16:55:44.218457+00:00",
-   "bleepincomputer": "2026-12-19T16:55:44.218457+00:00",
-   "therecord_media": "2026-12-19T16:55:44.218457+00:00",
-   "securityweek": "2026-12-19T16:55:44.218457+00:00",
-   "unit42_intel": "2026-12-19T16:55:44.218457+00:00",
-   "esetresearch": "2026-12-19T16:55:44.218457+00:00",
-   "ciscotalos": "2026-12-19T16:55:44.218457+00:00",
-   "googlecloudsec": "2026-12-19T16:55:44.218457+00:00",
-   "msftsecintel": "2026-12-19T16:55:44.218457+00:00",
-   "vxunderground": "2026-12-19T16:55:44.218457+00:00",
-   "projectzerobugs": "2026-12-19T16:55:44.218457+00:00",
-   "thezdi": "2026-12-19T16:55:44.218457+00:00",
-   "watchtowrcyber": "2026-12-19T16:55:44.218457+00:00",
-   "sans_isc": "2026-12-19T16:55:44.218457+00:00",
-   "cisagov": "2026-12-19T16:55:44.218457+00:00",
-   "enisa_eu": "2026-12-19T16:55:44.218457+00:00",
-   "cert_eu": "2026-12-19T16:55:44.218457+00:00",
-   "shadowserver": "2026-12-19T16:55:44.218457+00:00",
-   "gossithedog": "2026-12-19T16:55:44.218457+00:00",
-   "malwaretechblog": "2026-12-19T16:55:44.218457+00:00"
+   "thehackersnews": "2026-12-19T21:10:35.971622+00:00",
+   "bleepincomputer": "2026-12-19T21:10:35.971622+00:00",
+   "therecord_media": "2026-12-19T21:10:35.971622+00:00",
+   "securityweek": "2026-12-19T21:10:35.971622+00:00",
+   "unit42_intel": "2026-12-19T21:10:35.971622+00:00",
+   "esetresearch": "2026-12-19T21:10:35.971622+00:00",
+   "ciscotalos": "2026-12-19T21:10:35.971622+00:00",
+   "googlecloudsec": "2026-12-19T21:10:35.971622+00:00",
+   "msftsecintel": "2026-12-19T21:10:35.971622+00:00",
+   "vxunderground": "2026-12-19T21:10:35.971622+00:00",
+   "projectzerobugs": "2026-12-19T21:10:35.971622+00:00",
+   "thezdi": "2026-12-19T21:10:35.971622+00:00",
+   "watchtowrcyber": "2026-12-19T21:10:35.971622+00:00",
+   "sans_isc": "2026-12-19T21:10:35.971622+00:00",
+   "cisagov": "2026-12-19T21:10:35.971622+00:00",
+   "enisa_eu": "2026-12-19T21:10:35.971622+00:00",
+   "cert_eu": "2026-12-19T21:10:35.971622+00:00",
+   "shadowserver": "2026-12-19T21:10:35.971622+00:00",
+   "gossithedog": "2026-12-19T21:10:35.971622+00:00",
+   "malwaretechblog": "2026-12-19T21:10:35.971622+00:00"
   },
   "budget": {
    "day": "2026-12-19",
-   "used": 23
+   "used": 27
   },
   "accounts": [
    {
@@ -10800,6 +10624,81 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2134380868164817362",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-19T20:10:28.000Z",
+    "text": "I switched it up, purchased a copy of the Bible (New Literary Translation, 2006, updated English) and I've been reading this muthafucka everyday.\n\nI'm an Atheist, but I believe the big ol book is important, and stuff. I've read about 40% of the Bible now. I'm almost done with Old Testament.\n\nP big fan of Yahweh, bro doesn't give a fuck. Some bitch shit talks Moses and gives her leprosy. Some dork tries to bamboozle Moses and Levites, opens a chasm into the earth and kills dude and his whole squad.\n\nLots of animal sacrifice and healthy sprinkles of infanticide, incest, rape, and talking fish, giants, plot holes.\n\nIn summary big fan of the Bible. Shit is badass\n\nMeet me at the tabernacle pussy, I've got a bull and some bread without yeast. We're gonna curse someone for 100 generations",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2134379310689767856",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-19T20:04:17.000Z",
+    "text": "\"wHy HaVe u Jus BeEn PoSTInG bULLsHiT n SaYinG wEiRD sTuFF\"\n\nBitch, it's the holiday season. Physically, I am in goop city. Spiritually, I'm in nappy noo noo city.\n\nI'm done for the remainder of the year bro I don't give a fuck right now https://t.co/nXjzQcCndf",
+    "urls": [
+     {
+      "u": "https://t.co/nXjzQcCndf",
+      "d": "pic.x.com/nXjzQcCndf"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2134363133645103531",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-19T19:00:00.000Z",
+    "text": "Critical PingIDM Vulnerabilities Exploited in Attacks https://t.co/Eo63DjWN1A",
+    "urls": [
+     {
+      "u": "https://t.co/Eo63DjWN1A",
+      "d": "securityweek.com/critical-ping-…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Exploited in the wild"
+    ]
+   },
+   {
+    "id": "2134332936618979639",
+    "uid": "935278274845974528",
+    "cat": "CTI",
+    "at": "2026-12-19T17:00:00.000Z",
+    "text": "Manual workflows can't match modern threat velocity.\n\n⬇️ Watch @cyberproofinc CTO Muraleekrishnan Nair share how they run their global SOC on Google Cloud and are building toward a truly agentic SOC. https://t.co/pVY2nLYSiZ",
+    "urls": [
+     {
+      "u": "https://t.co/pVY2nLYSiZ",
+      "d": "pic.x.com/pVY2nLYSiZ"
+     }
+    ],
+    "mentions": [
+     "cyberproofinc"
+    ],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2134314061428826331",
     "uid": "41258937",
@@ -13602,473 +13501,65 @@
     "cves": [],
     "kev": [],
     "signals": []
-   },
-   {
-    "id": "2133304016146694441",
-    "uid": "1290332482374598658",
-    "cat": "News",
-    "at": "2026-12-16T20:51:26.000Z",
-    "text": "At least 30 Australian corporations and government agencies have suffered cyberattacks in the past two weeks, prompting the country’s prime minister to convene an emergency national cabinet meeting on the evolving crisis https://t.co/aGk3F1ZiRE",
-    "urls": [
-     {
-      "u": "https://t.co/aGk3F1ZiRE",
-      "d": "therecord.media/australia-grap…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133302723315433526",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-16T20:46:18.000Z",
-    "text": "Resy dining reservation service taken offline after security incident\nhttps://t.co/Nms1EuEghJ\n\nhttps://t.co/Nms1EuEghJ",
-    "urls": [
-     {
-      "u": "https://t.co/Nms1EuEghJ",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/Nms1EuEghJ",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133301856642244632",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-16T20:42:52.000Z",
-    "text": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts\nhttps://t.co/Oq5ia5cwbB\n\nhttps://t.co/Oq5ia5cwbB",
-    "urls": [
-     {
-      "u": "https://t.co/Oq5ia5cwbB",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/Oq5ia5cwbB",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133296354063741084",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-16T20:21:00.000Z",
-    "text": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack https://t.co/2vSRmrSgi7",
-    "urls": [
-     {
-      "u": "https://t.co/2vSRmrSgi7",
-      "d": "securityweek.com/critical-vmwar…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133291832175899102",
-    "uid": "964227358218649600",
-    "cat": "Official",
-    "at": "2026-12-16T20:03:02.000Z",
-    "text": "Are you registered for PC8? The journey starts now.⏳ Visit the Practice Area, sharpen your skills with previous President’s Cup challenges, and prepare for Sands of Time: America’s 250 Years of Technology.  Registration is still open: https://t.co/F54qQ5XgTb #PresCup https://t.co/N2LcuU2L5X",
-    "urls": [
-     {
-      "u": "https://t.co/F54qQ5XgTb",
-      "d": "cisa.gov/prescup"
-     },
-     {
-      "u": "https://t.co/N2LcuU2L5X",
-      "d": "pic.x.com/N2LcuU2L5X"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "PresCup"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133288590075449597",
-    "uid": "4487645412",
-    "cat": "CTI",
-    "at": "2026-12-16T19:50:09.000Z",
-    "text": "Amid record security advisory volume, scammers use security-alert language in #phishing for crypto wallet recovery phrases: CVE IDs, a post-quantum upgrade, firmware patches or a \"phrase compromised?\" check. 7 pages; 3 cite real CVEs unrelated to wallets. https://t.co/VCgzkw8U4Q https://t.co/Qd5Tmq08tP",
-    "urls": [
-     {
-      "u": "https://t.co/VCgzkw8U4Q",
-      "d": "bit.ly/3XMyaOn"
-     },
-     {
-      "u": "https://t.co/Qd5Tmq08tP",
-      "d": "pic.x.com/Qd5Tmq08tP"
-     },
-     {
-      "u": "https://t.co/Qd5Tmq08tP",
-      "d": "pic.x.com/Qd5Tmq08tP"
-     },
-     {
-      "u": "https://t.co/Qd5Tmq08tP",
-      "d": "pic.x.com/Qd5Tmq08tP"
-     },
-     {
-      "u": "https://t.co/Qd5Tmq08tP",
-      "d": "pic.x.com/Qd5Tmq08tP"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "phishing"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133283262596542894",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-16T19:28:58.000Z",
-    "text": "‼️ New #Linux exploit gives unprivileged local users root access across 6 major distro families, including #Ubuntu, Debian, RHEL & Fedora.\n\nDubbed \"Dirty Wrap\" (CVE-2026-145930), it can even escape Docker containers under certain conditions.\n\nPublic exploit out.\n\nDetails - https://t.co/wvyJAaO8Wz",
-    "urls": [
-     {
-      "u": "https://t.co/wvyJAaO8Wz",
-      "d": "thehackernews.com/2026/12/new-li…"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "Linux",
-     "Ubuntu"
-    ],
-    "edited": false,
-    "cves": [
-     "CVE-2026-145930"
-    ],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133278056085377447",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-16T19:08:17.000Z",
-    "text": "🚨 UPDATE: Redis confirms the GitHub supply chain attack exposed customer data.\n\nThe attacker stole 8.4 MB of backup data from 26 customer databases using a compromised access key.\n\nGitHub Actions was disabled across 208 repositories. Investigation ongoing.\n\nRead: https://t.co/C16mEcrEQq",
-    "urls": [
-     {
-      "u": "https://t.co/C16mEcrEQq",
-      "d": "thehackernews.com/2026/12/two-re…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Supply chain"
-    ]
-   },
-   {
-    "id": "2133277193056731187",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-16T19:04:51.000Z",
-    "text": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks\nhttps://t.co/ylJYOmJd9T\n\nhttps://t.co/ylJYOmJd9T",
-    "urls": [
-     {
-      "u": "https://t.co/ylJYOmJd9T",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/ylJYOmJd9T",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Exploited in the wild"
-    ]
-   },
-   {
-    "id": "2133275099533058186",
-    "uid": "1290332482374598658",
-    "cat": "News",
-    "at": "2026-12-16T18:56:32.000Z",
-    "text": "A handful of states sued several major AI developers in an effort to ensure the safety of \"high-risk\" models before they are released publicly https://t.co/fYbSs9IOM3",
-    "urls": [
-     {
-      "u": "https://t.co/fYbSs9IOM3",
-      "d": "therecord.media/states-sue-ai-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133275026270880158",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-16T18:56:15.000Z",
-    "text": "We are doing Christmas giveaways. \n\nPlease follow that account if you want free cybersecurity stuff (books, courses, stickers, merchandise, silly pictures of cats) https://t.co/6IqA49jWNP",
-    "urls": [
-     {
-      "u": "https://t.co/6IqA49jWNP",
-      "d": "x.com/i/status/21332…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133274154493489300",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-16T18:52:47.000Z",
-    "text": "‼️ BREAKING — Hackers are exploiting a maximum-severity (CVSS 10.0) Cisco VPN flaw in ASA and FTD firewalls that allows remote code execution as root -- no login required.\n\nCisco knew about the attacks in November but didn't publicly disclose the flaw until December.\n\nFull details ↓ https://t.co/OJUUw7I5gs",
-    "urls": [
-     {
-      "u": "https://t.co/OJUUw7I5gs",
-      "d": "thehackernews.com/2026/12/cisco-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133267669365481616",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-16T18:27:01.000Z",
-    "text": "> United States Department of Justice \n> compromised\n> omg how\n> look inside\n> nemesIIS https://t.co/F5k3CQvb7E",
-    "urls": [
-     {
-      "u": "https://t.co/F5k3CQvb7E",
-      "d": "pic.x.com/F5k3CQvb7E"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133259629907824887",
-    "uid": "4487645412",
-    "cat": "CTI",
-    "at": "2026-12-16T17:55:04.000Z",
-    "text": "We observed an active #AutoHotkey polling backdoor (#AHKBot Looper pattern) delivered via a trojanized trading-terminal installer; the backdoor polls C2 173.0.62[.]242, previously tied to FakeCaptcha lures. IOCs: https://t.co/KFNuwmFGQ6 https://t.co/sWUjLV3x1N",
-    "urls": [
-     {
-      "u": "https://t.co/KFNuwmFGQ6",
-      "d": "bit.ly/4lbAeJt"
-     },
-     {
-      "u": "https://t.co/sWUjLV3x1N",
-      "d": "pic.x.com/sWUjLV3x1N"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "AHKBot",
-     "AutoHotkey"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133257323305119916",
-    "uid": "86973588",
-    "cat": "Vulnerabilities",
-    "at": "2026-12-16T17:45:54.000Z",
-    "text": "Apple released patches for 347 CVEs this week. @dustin_childs broke them down in a new way. Check out his blog with an easily searchable table at https://t.co/aP9crPVzFI",
-    "urls": [
-     {
-      "u": "https://t.co/aP9crPVzFI",
-      "d": "zerodayinitiative.com/blog/2026/12/1…"
-     }
-    ],
-    "mentions": [
-     "dustin_childs"
-    ],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133253394718671283",
-    "uid": "1290332482374598658",
-    "cat": "News",
-    "at": "2026-12-16T17:30:17.000Z",
-    "text": "Nebraska's largest county said several government offices, including some in Omaha, would be closed due to an ongoing cyberattack. Local police were using pen and paper for many tasks, including booking suspects https://t.co/Cn05V87ipM",
-    "urls": [
-     {
-      "u": "https://t.co/Cn05V87ipM",
-      "d": "therecord.media/omaha-and-coun…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133246732008149414",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-16T17:03:49.000Z",
-    "text": "‼️ BREAKING: Germany is using #Android malware to warn its own victims.\n\nThe BSI has hijacked Keenadu’s communications to display security alerts directly on infected devices.\n\nThe backdoor has been detected on 220,000+ devices — and even a factory reset won’t remove it.\n\nRead more: https://t.co/JVhberrcaK",
-    "urls": [
-     {
-      "u": "https://t.co/JVhberrcaK",
-      "d": "thehackernews.com/2026/12/german…"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "Android"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133245458743238862",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-16T16:58:45.000Z",
-    "text": "‼️ BREAKING: Hackers breach Julia programming language’s CI systems for the second time this year.\n\nAttackers stole AWS keys, PyPI publishing tokens and other sensitive credentials.\n\nFull story ↓ https://t.co/34LJzX3krG https://t.co/V3IQ6f4lIe",
-    "urls": [
-     {
-      "u": "https://t.co/34LJzX3krG",
-      "d": "thehackernews.com/2026/12/hacker…"
-     },
-     {
-      "u": "https://t.co/V3IQ6f4lIe",
-      "d": "pic.x.com/V3IQ6f4lIe"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
    }
   ],
   "digest": {
-   "key": "v1|2133976850095325376,2133982425483239597,2133986585398165709,2133986812083511465,2133989421699518760,2134007046160662579,2134014611741388965,2134018892217430514,2134033911449632918,2134056546581524856,2134057378513383670,2134074165628227753,2134078066796486859,2134110022078796011,2134110431333753241,2134121668792733981,2134129097626235058,2134173321902030992,2134174088801464480,2134197041420988665,2134198671906312561,2134212139909083354,2134219691736601077,2134227246714179602,2134242350163714469,2134242352487080050,2134271260867609000,2134272551064895891,2134276364031136221,2134303521767870910,2134306511975301570,2134307317537509857,2134309479617376616,2134314061428826331",
-   "overview": "Active exploitation of enterprise and edge software leads, followed by backdoors and ClickFix malware, large data breaches, and new flaws in AI developer tooling.",
+   "key": "v1|2134033911449632918,2134056546581524856,2134057378513383670,2134074165628227753,2134078066796486859,2134110022078796011,2134110431333753241,2134121668792733981,2134129097626235058,2134173321902030992,2134174088801464480,2134197041420988665,2134198671906312561,2134212139909083354,2134219691736601077,2134227246714179602,2134242350163714469,2134242352487080050,2134271260867609000,2134272551064895891,2134276364031136221,2134303521767870910,2134306511975301570,2134307317537509857,2134309479617376616,2134314061428826331,2134332936618979639,2134363133645103531,2134379310689767856,2134380868164817362",
+   "overview": "Several vendor edge and web flaws are under active exploitation, a patched IIS backdoor may persist, multiple breaches expose customer data and secrets, and developer tooling has new risks.",
    "themes": [
     {
-     "title": "Actively exploited enterprise and edge flaws",
-     "summary": "Mitel confirms active exploitation of eight MiCollab and MiVoice flaws, including RCE rated up to 9.9, with patches available. Barracuda warns of a third exploited ESG flaw since November, SonicWall fixed an SMA 1000 flaw after suspected attacks, and Acronis cPanel backup plugin flaws are being exploited.",
+     "title": "Edge and web flaws under active exploitation",
+     "summary": "SecurityWeek reports that exploitation is underway for PingIDM vulnerabilities, Acronis cPanel backup plugin flaws, and a second Drupal flaw found by Anthropic. Barracuda warns of a third exploited ESG vulnerability since November. SonicWall fixed an SMA 1000 flaw after suspected attacks. The posts do not give CVE IDs.",
      "posts": [
-      "2133982425483239597",
+      "2134363133645103531",
       "2134272551064895891",
       "2134129097626235058",
       "2134314061428826331"
      ],
      "cves": [],
      "level": "red",
-     "sources": 2
+     "sources": 1
     },
     {
-     "title": "Backdoors and ClickFix-delivered malware campaigns",
-     "summary": "Several posts describe intrusions delivering new malware. ANYRUN reports EtherSnake, an IIS backdoor using Ethereum-based C2 that survives patching of CVE-2026-142748, so hunting is needed. Other reports cover SUOMIRAT, a Rust worm spread via ClickFix on compromised WordPress sites, a Unit42 ClickFix MSI intrusion deploying a Node.js backdoor, and JSCeal loader activity hitting seven organizations.",
+     "title": "Patched IIS backdoor may survive patching",
+     "summary": "The Hacker News, citing ANY.RUN, identifies EtherSnake, a backdoor using Ethereum-based C2 that can survive patching of CVE-2026-142748 in IIS servers. The post advises hunting for compromise, not just patching.",
      "posts": [
-      "2134197041420988665",
-      "2133989421699518760",
-      "2134007046160662579",
-      "2133976850095325376"
+      "2134197041420988665"
      ],
      "cves": [
       "CVE-2026-142748"
      ],
      "level": "red",
-     "sources": 2
+     "sources": 1
     },
     {
-     "title": "Major breaches exposing customer data and secrets",
-     "summary": "alwaysdata confirms an attacker had access to all hosted data for over 30 hours, so customers should treat stored passwords, API keys and tokens as compromised. Quest Diagnostics reports 2.45 million patients affected, Konami reports up to 2.24 million accounts, and FreshBooks took its platform offline after a security threat.",
+     "title": "Breaches expose customer data and secrets",
+     "summary": "The Hacker News reports that French host alwaysdata confirmed an attack in which an intruder had access to all hosted data for over 30 hours, stealing passwords, API keys and tokens, so customers should treat stored secrets as compromised. BleepingComputer reports breaches at Quest Diagnostics (2.45 million patients) and Konami (up to 2.24 million accounts). SecurityWeek reports that a fake job interview led to a 1Pa",
      "posts": [
       "2134227246714179602",
+      "2134242352487080050",
       "2134056546581524856",
-      "2134307317537509857",
-      "2134033911449632918"
+      "2134307317537509857"
      ],
      "cves": [],
      "level": "orange",
-     "sources": 2
+     "sources": 3
     },
     {
-     "title": "Flaws in AI developer and LLM tooling",
-     "summary": "Researchers turned a 9.9-rated LiteLLM Proxy flaw into remote code execution on a machine running Claude Code, exposing API keys. A vLLM Intel GPU CI/CD flaw rated CVSS 10.0 was fixed with no known exploitation. A Drupal flaw found by Anthropic is now under attack, and the Dutch watchdog says AI is accelerating attacks.",
+     "title": "Developer tooling and virtualization flaws",
+     "summary": "The Hacker News reports a CVSS 10.0 CI/CD flaw in vLLM's Intel GPU infrastructure, triggered via a GitHub comment, which is fixed with no known exploitation. BleepingComputer reports that GitHub bug reports for OpenAI Codex and Claude Code were used to push malware. The Hacker News describes HostFall, a QEMU 10.2.1 VM escape chain of three previously disclosed flaws, patched in QEMU 11.x.",
      "posts": [
-      "2133986585398165709",
       "2134242350163714469",
-      "2134306511975301570",
-      "2134212139909083354"
+      "2134309479617376616",
+      "2134219691736601077"
      ],
      "cves": [],
      "level": "orange",
      "sources": 2
     }
    ],
-   "based_on": 34,
-   "at": "2026-12-19T16:55:44Z",
+   "based_on": 30,
+   "at": "2026-12-19T21:10:35Z",
    "model": "claude-haiku-5-5"
   }
  },
