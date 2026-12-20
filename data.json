@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T07:56:11Z",
+ "generated": "2026-12-20T14:22:56Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1861,
  "counts": {
   "red": 34,
   "orange": 48,
-  "green": 53
+  "green": 34
  },
  "sources": [
   {
@@ -56,7 +56,7 @@
    "ransomware": 1,
    "epss_high": 15,
    "epss_known": 75,
-   "news": 60
+   "news": 41
   },
   "timeline": [
    {
@@ -306,13 +306,13 @@
   ],
   "deadlines": [
    {
-    "cve": "CVE-2026-151754",
-    "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+    "cve": "CVE-2026-133146",
+    "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
     "due": "2026-12-20"
    },
    {
-    "cve": "CVE-2026-133146",
-    "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+    "cve": "CVE-2026-151754",
+    "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
     "due": "2026-12-20"
    },
    {
@@ -381,7 +381,7 @@
    },
    {
     "name": "Data breach",
-    "n": 8
+    "n": 7
    },
    {
     "name": "Critical flaw",
@@ -389,16 +389,6 @@
    }
   ],
   "actors": [
-   {
-    "name": "Candiru",
-    "n": 1,
-    "links": [
-     {
-      "label": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
-     }
-    ]
-   },
    {
     "name": "ClickFix",
     "n": 1,
@@ -440,16 +430,6 @@
     ]
    },
    {
-    "name": "TA393",
-    "n": 1,
-    "links": [
-     {
-      "label": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
-     }
-    ]
-   },
-   {
     "name": "TraderTraitor",
     "n": 1,
     "links": [
@@ -467,8 +447,13 @@
     "kev": true
    },
    {
+    "cve": "CVE-2026-138442",
+    "n": 1,
+    "kev": false
+   },
+   {
     "cve": "CVE-2026-133146",
-    "n": 2,
+    "n": 1,
     "kev": true
    },
    {
@@ -492,9 +477,9 @@
     "kev": true
    },
    {
-    "cve": "CVE-2026-138442",
+    "cve": "CVE-2026-152070",
     "n": 1,
-    "kev": false
+    "kev": true
    },
    {
     "cve": "CVE-2017-10271",
@@ -510,34 +495,24 @@
     "cve": "CVE-2026-152654",
     "n": 1,
     "kev": false
-   },
-   {
-    "cve": "CVE-2026-146833",
-    "n": 1,
-    "kev": false
-   },
-   {
-    "cve": "CVE-2026-147700",
-    "n": 1,
-    "kev": false
    }
   ],
   "by_source": [
    {
     "name": "The Hacker News",
-    "n": 28
+    "n": 20
    },
    {
     "name": "BleepingComputer",
     "n": 15
    },
    {
-    "name": "CISA advisories",
-    "n": 12
-   },
-   {
     "name": "The Record",
     "n": 5
+   },
+   {
+    "name": "CISA advisories",
+    "n": 1
    }
   ]
  },
@@ -1321,69 +1296,6 @@
    }
   },
   {
-   "id": "CVE-2026-151754",
-   "type": "vuln",
-   "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "cve": "CVE-2026-151754",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "date": "2026-12-17",
-   "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-20",
-   "epss": 0.02784,
-   "cvss": {
-    "score": 9.2,
-    "version": "4.0",
-    "severity": "CRITICAL",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
-    },
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-    }
-   ],
-   "cwes": [
-    "CWE-78",
-    "CWE-306"
-   ],
-   "score": 76,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 3% chance of exploitation in 30 days",
-     "points": 1
-    },
-    {
-     "label": "CVSS 9.2 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    },
-    {
-     "label": "In the news this week",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Email security appliance",
-    "summary": "Someone with web access to the device, no login needed, can run system commands on it, possibly gaining full control. Anyone running this email gateway should act urgently."
-   }
-  },
-  {
    "id": "CVE-2026-133146",
    "type": "vuln",
    "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
@@ -1407,10 +1319,6 @@
     {
      "label": "NVD entry",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
-    },
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
     },
     {
      "label": "The Hacker News",
@@ -1995,6 +1903,61 @@
    "ai": {
     "what": "Business collaboration and conferencing server",
     "summary": "A logged-in user can run commands on the server through unchecked input, potentially taking full control and affecting data and availability. Administrators should patch and review user accounts."
+   }
+  },
+  {
+   "id": "CVE-2026-151754",
+   "type": "vuln",
+   "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "cve": "CVE-2026-151754",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "date": "2026-12-17",
+   "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-20",
+   "epss": 0.02784,
+   "cvss": {
+    "score": 9.2,
+    "version": "4.0",
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    }
+   ],
+   "cwes": [
+    "CWE-78",
+    "CWE-306"
+   ],
+   "score": 71,
+   "level": "red",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 3% chance of exploitation in 30 days",
+     "points": 1
+    },
+    {
+     "label": "CVSS 9.2 critical severity",
+     "points": 10
+    },
+    {
+     "label": "Added in the last 7 days",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Email security appliance",
+    "summary": "Someone with web access to the device, no login needed, can run system commands on it, possibly gaining full control. Anyone running this email gateway should act urgently."
    }
   },
   {
@@ -2991,64 +2954,6 @@
    }
   },
   {
-   "id": "CVE-2026-154269",
-   "type": "vuln",
-   "title": "Drupal Core Missing Authorization Vulnerability",
-   "cve": "CVE-2026-154269",
-   "vendor": "Drupal",
-   "product": "Core",
-   "date": "2026-12-17",
-   "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-20",
-   "epss": 0.01575,
-   "cvss": {
-    "score": 5.3,
-    "version": "3.1",
-    "severity": "MEDIUM",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-    "by": "CISA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
-    },
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-    }
-   ],
-   "cwes": [
-    "CWE-862"
-   ],
-   "score": 65,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 2% chance of exploitation in 30 days",
-     "points": 0
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    },
-    {
-     "label": "In the news this week",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Website content management system",
-    "summary": "Anyone on the internet, without logging in, can view information that should stay restricted on affected websites. Site owners and administrators should apply the update promptly."
-   }
-  },
-  {
    "id": "CVE-2024-3157",
    "type": "vuln",
    "title": "Google Chromium Out-of-Bounds Write Vulnerability",
@@ -3868,6 +3773,56 @@
    }
   },
   {
+   "id": "CVE-2026-154269",
+   "type": "vuln",
+   "title": "Drupal Core Missing Authorization Vulnerability",
+   "cve": "CVE-2026-154269",
+   "vendor": "Drupal",
+   "product": "Core",
+   "date": "2026-12-17",
+   "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-20",
+   "epss": 0.01575,
+   "cvss": {
+    "score": 5.3,
+    "version": "3.1",
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "by": "CISA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    }
+   ],
+   "cwes": [
+    "CWE-862"
+   ],
+   "score": 60,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 2% chance of exploitation in 30 days",
+     "points": 0
+    },
+    {
+     "label": "Added in the last 7 days",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Website content management system",
+    "summary": "Anyone on the internet, without logging in, can view information that should stay restricted on affected websites. Site owners and administrators should apply the update promptly."
+   }
+  },
+  {
    "id": "CVE-2026-52910",
    "type": "vuln",
    "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
@@ -4647,52 +4602,6 @@
    }
   },
   {
-   "id": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "type": "news",
-   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "date": "2026-12-18",
-   "sources": [
-    "CISA advisories"
-   ],
-   "cves": [
-    "CVE-2026-133146",
-    "CVE-2026-146857",
-    "CVE-2026-146859",
-    "CVE-2026-146868",
-    "CVE-2026-146879",
-    "CVE-2026-146888"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 40,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Mentions exploited CVE-2026-133146",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "CISA added 22 vulnerabilities to its Known Exploited Vulnerabilities catalog after evidence of active exploitation. Affected products include Zyxel firewalls, Apple, Apache, Google Chromium, Liferay, and Argo CD.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
    "type": "news",
    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
@@ -4810,6 +4719,52 @@
    ],
    "ai": {
     "summary": "Barracuda Networks released patches for a command injection flaw in its Email Security Gateway that attackers exploited as a zero-day. Organisations running the gateway are affected.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Initial Access",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "type": "news",
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "date": "2026-12-18",
+   "sources": [
+    "CISA advisories"
+   ],
+   "cves": [
+    "CVE-2026-146857",
+    "CVE-2026-146859",
+    "CVE-2026-146868",
+    "CVE-2026-146879",
+    "CVE-2026-146888",
+    "CVE-2026-152070"
+   ],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "CISA advisories",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 40,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    },
+    {
+     "label": "Mentions exploited CVE-2026-146857",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "CISA added 22 vulnerabilities to its Known Exploited Vulnerabilities catalog after evidence of active exploitation. Affected products include Zyxel firewalls, Apple, Apache, Google Chromium, Liferay, and Argo CD.",
     "sector": "Technology",
     "actors": [],
     "malware": [],
@@ -5106,49 +5061,6 @@
     "malware": [],
     "tactic": "Exfiltration",
     "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "type": "news",
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "date": "2026-12-17",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
-    }
-   ],
-   "signals": [
-    "Data breach"
-   ],
-   "actors": [],
-   "score": 30,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Data breach in the headline",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "summary": "Hackers breached a U.S. Justice Department system used to send emergency alerts to federal staff. Copied data may include employees' phone numbers and text messages; the system is offline.",
-    "sector": "Government",
-    "actors": [],
-    "malware": [],
-    "tactic": "Exfiltration",
-    "countries": [
-     "US"
-    ]
    }
   },
   {
@@ -6107,690 +6019,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-   "type": "news",
-   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-   "date": "2026-12-17",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
-    }
-   ],
-   "signals": [],
-   "actors": [
-    "TA393"
-   ],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Espionage-motivated cluster TA393 is using credential phishing against government, investment, and energy organisations in the UAE and Saudi Arabia, plus consultancies and law firms working with them.",
-    "sector": "Government",
-    "actors": [
-     "TA393"
-    ],
-    "malware": [],
-    "tactic": "Credential Access",
-    "countries": [
-     "AE",
-     "SA"
-    ]
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "type": "news",
-   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "date": "2026-12-17",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Attackers exploited a critical flaw in Barracuda Email Security Gateway appliances to gain root access, install persistent files, and delete log entries. A patch is available.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Persistence",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "type": "news",
-   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "date": "2026-12-17",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "The PHP Foundation announced a critical security release scheduled for December 17, 2026, addressing vulnerabilities in all supported PHP versions.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-   "type": "news",
-   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "date": "2026-12-17",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Google agreed to pay $1 billion to settle with the US FTC over children's privacy violations linked to its Gemini AI. The FTC says it is the largest penalty ever under the Children's Online Privacy Protection Rule.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-   "type": "news",
-   "title": "Inductive Automation Ignition",
-   "date": "2026-12-17",
-   "sources": [
-    "CISA advisories"
-   ],
-   "cves": [
-    "CVE-2026-146833"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Inductive Automation Ignition Gateway versions 8.3.0 to 8.3.10 and 8.1 fail to enforce a legacy database access permission, allowing modification of database records. Critical infrastructure users are affected worldwide.",
-    "sector": "Industrial Control",
-    "actors": [],
-    "malware": [],
-    "tactic": "Privilege Escalation",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-   "type": "news",
-   "title": "Lantronix Inc. EDS5000",
-   "date": "2026-12-17",
-   "sources": [
-    "CISA advisories"
-   ],
-   "cves": [
-    "CVE-2026-147700"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Lantronix EDS5000 firmware before 2.3.0.1R1 has a link-following flaw letting unauthenticated attackers make a root-privileged service overwrite predictable files. Critical infrastructure users are affected worldwide.",
-    "sector": "Communications",
-    "actors": [],
-    "malware": [],
-    "tactic": "Privilege Escalation",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-   "type": "news",
-   "title": "DPS Telecom NetGuardian832-G5",
-   "date": "2026-12-17",
-   "sources": [
-    "CISA advisories"
-   ],
-   "cves": [
-    "CVE-2026-134590",
-    "CVE-2026-134906",
-    "CVE-2026-134911",
-    "CVE-2026-140328",
-    "CVE-2026-140438",
-    "CVE-2026-140439"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Multiple vulnerabilities in DPS Telecom NetGuardian832-G5 devices, versions 5.0B through 5.6I.0093, could let an attacker take full control of the device. Sixteen CVEs are listed.",
-    "sector": "Communications",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
-   "type": "news",
-   "title": "Crebri Technologies ERP",
-   "date": "2026-12-17",
-   "sources": [
-    "CISA advisories"
-   ],
-   "cves": [
-    "CVE-2026-147536"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Crebri Technologies ERP has a password recovery flaw letting unauthenticated attackers obtain reset tokens and take over any user's account. Critical manufacturing users are affected worldwide.",
-    "sector": "Critical Manufacturing",
-    "actors": [],
-    "malware": [],
-    "tactic": "Credential Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
-   "type": "news",
-   "title": "Tenda Technology Co. HG15",
-   "date": "2026-12-17",
-   "sources": [
-    "CISA advisories"
-   ],
-   "cves": [
-    "CVE-2026-134905",
-    "CVE-2026-146410"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT devices up to 4.0.0-260302 have hard-coded credentials and hidden functions. Attackers could gain admin access, alter firewall rules, and reach a root telnet service.",
-    "sector": "Communications",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-   "type": "news",
-   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-   "date": "2026-12-17",
-   "sources": [
-    "CISA advisories"
-   ],
-   "cves": [
-    "CVE-2026-147761"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Tozed ZLT X300 and X300A 5G CPE routers up to V7.0.0.0 contain an OS command injection flaw. Attackers could inject commands and execute code on the device.",
-    "sector": "Communications",
-    "actors": [],
-    "malware": [],
-    "tactic": "Execution",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-   "type": "news",
-   "title": "Tycon Systems TPDIN-SC48-20",
-   "date": "2026-12-17",
-   "sources": [
-    "CISA advisories"
-   ],
-   "cves": [
-    "CVE-2026-149932",
-    "CVE-2026-149933",
-    "CVE-2026-149934",
-    "CVE-2026-149935",
-    "CVE-2026-149936",
-    "CVE-2026-149937"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Tycon Systems TPDIN-SC48-20 V3 switch board firmware below 3.2.0 has several flaws. Attackers could operate relays and power ports without authorization, leak stored credentials, crash the device, or run code.",
-    "sector": "Industrial Control",
-    "actors": [],
-    "malware": [],
-    "tactic": "Impact",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-   "type": "news",
-   "title": "OFFIS DCMTK",
-   "date": "2026-12-17",
-   "sources": [
-    "CISA advisories"
-   ],
-   "cves": [
-    "CVE-2026-125131",
-    "CVE-2026-44031"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "OFFIS DCMTK medical imaging toolkit versions below 3.6.9 and 3.7.1 have flaws enabling memory leaks or denial-of-service. Healthcare is the key sector, with deployment reported worldwide.",
-    "sector": "Healthcare",
-    "actors": [],
-    "malware": [],
-    "tactic": "Impact",
-    "countries": [
-     "DE"
-    ]
-   }
-  },
-  {
-   "id": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-   "type": "news",
-   "title": "Netis Systems MW5360",
-   "date": "2026-12-17",
-   "sources": [
-    "CISA advisories"
-   ],
-   "cves": [
-    "CVE-2026-144285"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Netis MW5360 routers up to V1.0.1.7563 contain a hidden undocumented web-management function. Exploitation could give attackers full device control, arbitrary command execution, and network disruption.",
-    "sector": "Information Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": [
-     "CN"
-    ]
-   }
-  },
-  {
-   "id": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-   "type": "news",
-   "title": "LPD-MAX LPD-503",
-   "date": "2026-12-17",
-   "sources": [
-    "CISA advisories"
-   ],
-   "cves": [
-    "CVE-2026-123793"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "LPD-MAX LPD-503 devices expose unprotected web interfaces. An unauthenticated attacker can view and change network and Modbus configuration, affecting critical manufacturing and chemical sectors.",
-    "sector": "Critical Manufacturing",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": [
-     "AU"
-    ]
-   }
-  },
-  {
-   "id": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-   "type": "news",
-   "title": "Oxford Instruments Imaris Viewer",
-   "date": "2026-12-17",
-   "sources": [
-    "CISA advisories"
-   ],
-   "cves": [
-    "CVE-2026-155310",
-    "CVE-2026-155311"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Oxford Instruments Imaris Viewer up to version 11.01 has two flaws, an uninitialized pointer and an out-of-bounds read. Exploitation could expose information or allow arbitrary code execution, affecting healthcare users.",
-    "sector": "Healthcare",
-    "actors": [],
-    "malware": [],
-    "tactic": "Execution",
-    "countries": [
-     "GB"
-    ]
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "type": "news",
-   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "date": "2026-12-17",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A commentary forecasting cybersecurity trends for 2027, arguing AI is accelerating the discovery and exploitation of software flaws. It references recent CISA Known Exploited Vulnerabilities additions.",
-    "sector": "",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "type": "news",
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "date": "2026-12-17",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Attackers abused the jsDelivr and Lowe's CDNs to load a WebRTC-based payment card skimmer on eight sites. The malicious script was disguised as legitimate libraries such as Vue, jQuery, and Bootstrap.",
-    "sector": "Retail",
-    "actors": [],
-    "malware": [],
-    "tactic": "Collection",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "type": "news",
-   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "date": "2026-12-17",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
-    }
-   ],
-   "signals": [],
-   "actors": [
-    "Candiru"
-   ],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Citizen Lab reported a zero-click WeChat exploit on Android that ran code after a friend request was sent, even if unaccepted. Tencent fixed the flaws in October, and the attack is linked to spyware vendor Candiru.",
-    "sector": "Technology",
-    "actors": [
-     "Candiru"
-    ],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
    "type": "news",
    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
@@ -6869,687 +6097,375 @@
  ],
  "geo": {
   "window_days": 30,
-  "total": 1499,
-  "located": 1329,
+  "total": 373,
+  "located": 318,
   "countries": [
    {
     "cc": "US",
-    "n": 558,
+    "n": 127,
     "groups": [
      {
       "name": "n0n",
-      "n": 79
+      "n": 24
      },
      {
       "name": "thegentlemen",
-      "n": 45
+      "n": 14
      },
      {
-      "name": "2027 dataleaks",
-      "n": 40
+      "name": "incransom",
+      "n": 10
      }
     ],
     "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 26
+     },
      {
       "name": "Healthcare",
-      "n": 113
+      "n": 24
      },
-     {
-      "name": "Professional Services",
-      "n": 95
-     },
-     {
-      "name": "Technology",
-      "n": 51
-     }
-    ]
-   },
-   {
-    "cc": "GB",
-    "n": 125,
-    "groups": [
-     {
-      "name": "n0n",
-      "n": 57
-     },
-     {
-      "name": "2027 dataleaks",
-      "n": 20
-     },
-     {
-      "name": "thegentlemen",
-      "n": 5
-     }
-    ],
-    "sectors": [
      {
       "name": "Retail & E-Commerce",
-      "n": 39
-     },
-     {
-      "name": "Professional Services",
-      "n": 27
-     },
-     {
-      "name": "Technology",
-      "n": 11
+      "n": 12
      }
     ]
    },
    {
     "cc": "DE",
-    "n": 61,
+    "n": 21,
     "groups": [
      {
-      "name": "thegentlemen",
-      "n": 8
-     },
-     {
-      "name": "qilin",
-      "n": 7
+      "name": "n0n",
+      "n": 5
      },
      {
       "name": "safepay",
-      "n": 6
+      "n": 3
+     },
+     {
+      "name": "silentransomgroup",
+      "n": 2
      }
     ],
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 15
-     },
-     {
-      "name": "Healthcare",
-      "n": 10
+      "n": 8
      },
      {
       "name": "Professional Services",
-      "n": 6
+      "n": 4
+     },
+     {
+      "name": "Healthcare",
+      "n": 4
      }
     ]
    },
    {
     "cc": "CA",
-    "n": 56,
+    "n": 16,
     "groups": [
      {
       "name": "n0n",
-      "n": 18
-     },
-     {
-      "name": "braincipher",
-      "n": 10
-     },
-     {
-      "name": "thegentlemen",
-      "n": 3
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 8
-     },
-     {
-      "name": "Healthcare",
-      "n": 7
-     },
-     {
-      "name": "Other",
       "n": 6
-     }
-    ]
-   },
-   {
-    "cc": "CH",
-    "n": 47,
-    "groups": [
-     {
-      "name": "ven0m",
-      "n": 24
      },
      {
-      "name": "bravox",
-      "n": 3
+      "name": "incransom",
+      "n": 2
      },
      {
-      "name": "2027 dataleaks",
+      "name": "play",
       "n": 2
      }
     ],
     "sectors": [
      {
-      "name": "Transportation",
-      "n": 4
+      "name": "Retail & E-Commerce",
+      "n": 3
      },
      {
-      "name": "Energy & Utilities",
-      "n": 4
+      "name": "Other",
+      "n": 2
      },
      {
       "name": "Professional Services",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "cc": "GB",
+    "n": 16,
+    "groups": [
+     {
+      "name": "n0n",
+      "n": 3
+     },
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "interlock",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Other",
       "n": 4
+     },
+     {
+      "name": "Transportation",
+      "n": 3
+     },
+     {
+      "name": "Manufacturing",
+      "n": 2
      }
     ]
    },
    {
     "cc": "IT",
-    "n": 39,
+    "n": 13,
     "groups": [
      {
       "name": "thegentlemen",
-      "n": 8
-     },
-     {
-      "name": "emperador",
-      "n": 5
+      "n": 3
      },
      {
       "name": "akira",
-      "n": 4
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 7
+      "n": 1
      },
      {
-      "name": "Manufacturing",
-      "n": 7
-     },
-     {
-      "name": "Other",
-      "n": 7
-     }
-    ]
-   },
-   {
-    "cc": "BR",
-    "n": 37,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 9
-     },
-     {
-      "name": "m3rx",
-      "n": 6
-     },
-     {
-      "name": "medusalocker",
-      "n": 5
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 6
-     },
-     {
-      "name": "Technology",
-      "n": 6
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 4
-     }
-    ]
-   },
-   {
-    "cc": "AU",
-    "n": 29,
-    "groups": [
-     {
-      "name": "2027 dataleaks",
-      "n": 18
-     },
-     {
-      "name": "qilin",
-      "n": 2
-     },
-     {
-      "name": "m3rx",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 11
-     },
-     {
-      "name": "Professional Services",
-      "n": 5
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 3
-     }
-    ]
-   },
-   {
-    "cc": "FR",
-    "n": 26,
-    "groups": [
-     {
-      "name": "alduin",
-      "n": 7
-     },
-     {
-      "name": "n0n",
-      "n": 3
-     },
-     {
-      "name": "qilin",
-      "n": 2
+      "name": "payload",
+      "n": 1
      }
     ],
     "sectors": [
      {
       "name": "Other",
-      "n": 5
+      "n": 4
      },
      {
-      "name": "Retail & E-Commerce",
-      "n": 4
+      "name": "Hospitality",
+      "n": 2
      },
      {
       "name": "Manufacturing",
-      "n": 4
+      "n": 2
      }
     ]
    },
    {
     "cc": "IN",
-    "n": 26,
+    "n": 9,
     "groups": [
-     {
-      "name": "orova",
-      "n": 5
-     },
      {
       "name": "pixelleaks",
       "n": 4
      },
      {
-      "name": "thegentlemen",
-      "n": 3
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 5
-     },
-     {
-      "name": "Technology",
-      "n": 4
-     },
-     {
-      "name": "Other",
-      "n": 3
-     }
-    ]
-   },
-   {
-    "cc": "MX",
-    "n": 20,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 6
-     },
-     {
-      "name": "qilin",
-      "n": 3
-     },
-     {
-      "name": "2027 dataleaks",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 4
-     },
-     {
-      "name": "Government & Defense",
-      "n": 2
-     },
-     {
-      "name": "Hospitality",
-      "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "AE",
-    "n": 19,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 4
-     },
-     {
-      "name": "sanguis",
-      "n": 3
+      "name": "rhysida",
+      "n": 1
      },
      {
       "name": "orova",
-      "n": 3
+      "n": 1
      }
     ],
     "sectors": [
      {
-      "name": "Retail & E-Commerce",
-      "n": 5
+      "name": "Technology",
+      "n": 2
      },
      {
-      "name": "Other",
-      "n": 5
+      "name": "Energy & Utilities",
+      "n": 2
      },
      {
       "name": "Professional Services",
-      "n": 4
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "FR",
+    "n": 7,
+    "groups": [
+     {
+      "name": "alduin",
+      "n": 2
+     },
+     {
+      "name": "n0n",
+      "n": 1
+     },
+     {
+      "name": "spacebears",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Other",
+      "n": 2
+     },
+     {
+      "name": "Technology",
+      "n": 2
+     },
+     {
+      "name": "Professional Services",
+      "n": 1
      }
     ]
    },
    {
     "cc": "ES",
-    "n": 19,
+    "n": 6,
     "groups": [
      {
       "name": "qilin",
-      "n": 3
-     },
-     {
-      "name": "medusalocker",
       "n": 2
      },
      {
-      "name": "aoqin",
-      "n": 2
+      "name": "lockbit5",
+      "n": 1
+     },
+     {
+      "name": "puppeteer",
+      "n": 1
      }
     ],
     "sectors": [
      {
-      "name": "Manufacturing",
-      "n": 3
-     },
-     {
-      "name": "Other",
-      "n": 3
-     },
-     {
-      "name": "Hospitality",
+      "name": "Technology",
       "n": 2
+     },
+     {
+      "name": "Manufacturing",
+      "n": 1
+     },
+     {
+      "name": "Education",
+      "n": 1
      }
     ]
    },
    {
     "cc": "JP",
-    "n": 15,
+    "n": 6,
     "groups": [
      {
       "name": "incransom",
       "n": 3
      },
      {
-      "name": "thegentlemen",
-      "n": 2
+      "name": "everstake",
+      "n": 1
      },
      {
-      "name": "everest",
-      "n": 2
+      "name": "thecabal",
+      "n": 1
      }
     ],
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 6
+      "n": 4
      },
+     {
+      "name": "Other",
+      "n": 1
+     },
+     {
+      "name": "Healthcare",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "MX",
+    "n": 6,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "eclipse",
+      "n": 1
+     },
+     {
+      "name": "rhysida",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Energy & Utilities",
+      "n": 2
+     },
+     {
+      "name": "Healthcare",
+      "n": 1
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "BR",
+    "n": 5,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "qilin",
+      "n": 1
+     },
+     {
+      "name": "medusalocker",
+      "n": 1
+     }
+    ],
+    "sectors": [
      {
       "name": "Professional Services",
       "n": 2
      },
      {
-      "name": "Healthcare",
-      "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "KR",
-    "n": 13,
-    "groups": [
-     {
-      "name": "metaencryptor",
-      "n": 7
-     },
-     {
-      "name": "hyflock",
-      "n": 2
-     },
-     {
-      "name": "tempest",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 6
-     },
-     {
-      "name": "Technology",
-      "n": 5
-     },
-     {
       "name": "Retail & E-Commerce",
       "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "PH",
-    "n": 13,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 3
      },
      {
-      "name": "safepay",
-      "n": 3
-     },
-     {
-      "name": "endzone",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 4
-     },
-     {
-      "name": "Financial Services",
-      "n": 3
-     },
-     {
-      "name": "Technology",
-      "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "RU",
-    "n": 13,
-    "groups": [
-     {
-      "name": "gorgona",
-      "n": 13
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 3
-     },
-     {
-      "name": "Agriculture and Food Production",
-      "n": 2
-     },
-     {
-      "name": "Other",
-      "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "TR",
-    "n": 13,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 5
-     },
-     {
-      "name": "soulgroup",
-      "n": 2
-     },
-     {
-      "name": "nightspire",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 3
-     },
-     {
-      "name": "Manufacturing",
-      "n": 3
-     },
-     {
-      "name": "Transportation",
-      "n": 3
-     }
-    ]
-   },
-   {
-    "cc": "MY",
-    "n": 9,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 3
-     },
-     {
-      "name": "lamashtu",
-      "n": 2
-     },
-     {
-      "name": "deadlock",
+      "name": "Government & Defense",
       "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Transportation",
-      "n": 2
-     },
-     {
-      "name": "Manufacturing",
-      "n": 2
-     },
-     {
-      "name": "Other",
-      "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "SG",
-    "n": 9,
-    "groups": [
-     {
-      "name": "safepay",
-      "n": 2
-     },
-     {
-      "name": "emperador",
-      "n": 1
-     },
-     {
-      "name": "genesis",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 2
-     },
-     {
-      "name": "Technology",
-      "n": 1
-     },
-     {
-      "name": "Hospitality",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "TH",
-    "n": 9,
-    "groups": [
-     {
-      "name": "lamashtu",
-      "n": 3
-     },
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "safepay",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 2
-     },
-     {
-      "name": "Agriculture and Food Production",
-      "n": 2
-     },
-     {
-      "name": "Manufacturing",
-      "n": 2
      }
     ]
    },
    {
     "cc": "CO",
-    "n": 8,
+    "n": 4,
     "groups": [
-     {
-      "name": "qilin",
-      "n": 2
-     },
      {
       "name": "thegentlemen",
       "n": 2
      },
      {
-      "name": "memory hole",
+      "name": "soulgroup",
+      "n": 1
+     },
+     {
+      "name": "whitearmor",
       "n": 1
      }
     ],
@@ -7559,57 +6475,121 @@
       "n": 2
      },
      {
-      "name": "Retail & E-Commerce",
+      "name": "Manufacturing",
       "n": 1
      },
      {
-      "name": "Professional Services",
+      "name": "Other",
       "n": 1
      }
     ]
    },
    {
-    "cc": "IL",
-    "n": 8,
+    "cc": "KR",
+    "n": 4,
     "groups": [
      {
-      "name": "2027 dataleaks",
+      "name": "hyflock",
       "n": 2
      },
      {
-      "name": "safepay",
-      "n": 2
+      "name": "everest",
+      "n": 1
      },
      {
-      "name": "handsome boy hacking club",
+      "name": "nightspire",
       "n": 1
      }
     ],
     "sectors": [
      {
+      "name": "Manufacturing",
+      "n": 2
+     },
+     {
+      "name": "Energy & Utilities",
+      "n": 1
+     },
+     {
       "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "SG",
+    "n": 4,
+    "groups": [
+     {
+      "name": "safepay",
       "n": 2
      },
      {
-      "name": "Professional Services",
+      "name": "panzer",
+      "n": 1
+     },
+     {
+      "name": "orova",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Other",
       "n": 2
      },
      {
-      "name": "Retail & E-Commerce",
+      "name": "Manufacturing",
+      "n": 1
+     },
+     {
+      "name": "Energy & Utilities",
       "n": 1
      }
     ]
    },
    {
     "cc": "TW",
-    "n": 8,
+    "n": 4,
     "groups": [
      {
       "name": "thegentlemen",
-      "n": 4
+      "n": 2
      },
      {
-      "name": "genesis",
+      "name": "safepay",
+      "n": 1
+     },
+     {
+      "name": "osiris",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 1
+     },
+     {
+      "name": "Manufacturing",
+      "n": 1
+     },
+     {
+      "name": "Other",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "AU",
+    "n": 3,
+    "groups": [
+     {
+      "name": "qilin",
+      "n": 1
+     },
+     {
+      "name": "spacebears",
       "n": 1
      },
      {
@@ -7619,139 +6599,39 @@
     ],
     "sectors": [
      {
-      "name": "Technology",
-      "n": 3
-     },
-     {
-      "name": "Transportation",
-      "n": 1
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "NL",
-    "n": 7,
-    "groups": [
-     {
-      "name": "tempest",
+      "name": "Other",
       "n": 2
      },
-     {
-      "name": "booba project",
-      "n": 1
-     },
-     {
-      "name": "incransom",
-      "n": 1
-     }
-    ],
-    "sectors": [
      {
       "name": "Professional Services",
-      "n": 2
-     },
-     {
-      "name": "Financial Services",
-      "n": 1
-     },
-     {
-      "name": "Education",
       "n": 1
      }
     ]
    },
    {
-    "cc": "SA",
-    "n": 7,
+    "cc": "CH",
+    "n": 3,
     "groups": [
      {
-      "name": "thegentlemen",
-      "n": 4
-     },
-     {
-      "name": "sanguis",
+      "name": "bravox",
       "n": 1
      },
      {
-      "name": "wallstreet",
+      "name": "play",
+      "n": 1
+     },
+     {
+      "name": "qilin",
       "n": 1
      }
     ],
     "sectors": [
-     {
-      "name": "Transportation",
-      "n": 2
-     },
-     {
-      "name": "Other",
-      "n": 1
-     },
      {
       "name": "Energy & Utilities",
       "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "AR",
-    "n": 6,
-    "groups": [
-     {
-      "name": "qilin",
-      "n": 2
      },
      {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "puppeteer",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Financial Services",
-      "n": 3
-     },
-     {
-      "name": "Transportation",
-      "n": 1
-     },
-     {
-      "name": "Technology",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "BE",
-    "n": 6,
-    "groups": [
-     {
-      "name": "qilin",
-      "n": 2
-     },
-     {
-      "name": "incransom",
-      "n": 1
-     },
-     {
-      "name": "vexy ransomware",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Education",
-      "n": 3
-     },
-     {
-      "name": "Other",
+      "name": "Manufacturing",
       "n": 1
      },
      {
@@ -7762,680 +6642,248 @@
    },
    {
     "cc": "CN",
-    "n": 6,
+    "n": 3,
     "groups": [
      {
       "name": "eclipse",
-      "n": 2
-     },
-     {
-      "name": "whitearmor",
       "n": 1
      },
      {
-      "name": "aoqin",
+      "name": "aurora",
+      "n": 1
+     },
+     {
+      "name": "vexy ransomware",
       "n": 1
      }
     ],
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 5
+      "n": 2
      }
     ]
    },
    {
     "cc": "ID",
-    "n": 6,
+    "n": 3,
     "groups": [
      {
       "name": "hyflock",
       "n": 2
      },
      {
-      "name": "sanguis",
-      "n": 1
-     },
-     {
-      "name": "orova",
+      "name": "n0n",
       "n": 1
      }
     ],
     "sectors": [
      {
-      "name": "Financial Services",
+      "name": "Government & Defense",
       "n": 2
      },
+     {
+      "name": "Financial Services",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "IL",
+    "n": 3,
+    "groups": [
+     {
+      "name": "bravox",
+      "n": 1
+     },
+     {
+      "name": "n0n",
+      "n": 1
+     },
+     {
+      "name": "safepay",
+      "n": 1
+     }
+    ],
+    "sectors": [
      {
       "name": "Manufacturing",
+      "n": 1
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     },
+     {
+      "name": "Healthcare",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "MY",
+    "n": 3,
+    "groups": [
+     {
+      "name": "orova",
+      "n": 1
+     },
+     {
+      "name": "braincipher",
+      "n": 1
+     },
+     {
+      "name": "medusalocker",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 1
+     },
+     {
+      "name": "Other",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "PH",
+    "n": 3,
+    "groups": [
+     {
+      "name": "safepay",
       "n": 2
      },
      {
-      "name": "Government & Defense",
+      "name": "endzone",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 1
+     },
+     {
+      "name": "Financial Services",
+      "n": 1
+     },
+     {
+      "name": "Other",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "SA",
+    "n": 3,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "black-eris",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 1
+     },
+     {
+      "name": "Agriculture and Food Production",
+      "n": 1
+     },
+     {
+      "name": "Transportation",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "AR",
+    "n": 2,
+    "groups": [
+     {
+      "name": "puppeteer",
+      "n": 1
+     },
+     {
+      "name": "safepay",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 1
+     },
+     {
+      "name": "Financial Services",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "BE",
+    "n": 2,
+    "groups": [
+     {
+      "name": "qilin",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Education",
       "n": 2
      }
     ]
    },
    {
     "cc": "CL",
-    "n": 5,
+    "n": 2,
     "groups": [
-     {
-      "name": "play",
-      "n": 1
-     },
-     {
-      "name": "thegentlemen",
-      "n": 1
-     },
-     {
-      "name": "wallstreet",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 1
-     },
-     {
-      "name": "Other",
-      "n": 1
-     },
-     {
-      "name": "Technology",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "FI",
-    "n": 5,
-    "groups": [
-     {
-      "name": "2027 dataleaks",
-      "n": 3
-     },
-     {
-      "name": "falcon",
-      "n": 1
-     },
      {
       "name": "qilin",
       "n": 1
+     },
+     {
+      "name": "safepay",
+      "n": 1
      }
     ],
     "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 2
-     },
      {
       "name": "Technology",
-      "n": 1
-     },
-     {
-      "name": "Financial Services",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "ZA",
-    "n": 5,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "scarlettgroup",
-      "n": 1
-     },
-     {
-      "name": "m3rx",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Energy & Utilities",
-      "n": 1
-     },
-     {
-      "name": "Healthcare",
-      "n": 1
-     },
-     {
-      "name": "Professional Services",
       "n": 1
      }
     ]
    },
    {
     "cc": "CZ",
-    "n": 4,
+    "n": 2,
     "groups": [
      {
-      "name": "rhysida",
-      "n": 1
-     },
-     {
-      "name": "lamashtu",
-      "n": 1
-     },
-     {
       "name": "thegentlemen",
+      "n": 1
+     },
+     {
+      "name": "everest",
       "n": 1
      }
     ],
     "sectors": [
      {
       "name": "Technology",
-      "n": 2
-     },
-     {
-      "name": "Manufacturing",
       "n": 1
      },
      {
       "name": "Retail & E-Commerce",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "DK",
-    "n": 4,
-    "groups": [
-     {
-      "name": "2027 dataleaks",
-      "n": 2
-     },
-     {
-      "name": "tempest",
-      "n": 1
-     },
-     {
-      "name": "n0n",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 1
-     },
-     {
-      "name": "Other",
-      "n": 1
-     },
-     {
-      "name": "Healthcare",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "GR",
-    "n": 4,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "2027 dataleaks",
-      "n": 1
-     },
-     {
-      "name": "tempest",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 3
-     },
-     {
-      "name": "Technology",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "IE",
-    "n": 4,
-    "groups": [
-     {
-      "name": "iah6477",
-      "n": 1
-     },
-     {
-      "name": "n0n",
-      "n": 1
-     },
-     {
-      "name": "kotik",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 3
-     },
-     {
-      "name": "Professional Services",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "IR",
-    "n": 4,
-    "groups": [
-     {
-      "name": "braincipher",
-      "n": 1
-     },
-     {
-      "name": "m3rx",
-      "n": 1
-     },
-     {
-      "name": "black x",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 1
-     },
-     {
-      "name": "Technology",
-      "n": 1
-     },
-     {
-      "name": "Manufacturing",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "NO",
-    "n": 4,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 1
-     },
-     {
-      "name": "safepay",
-      "n": 1
-     },
-     {
-      "name": "n0n",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 2
-     },
-     {
-      "name": "Manufacturing",
-      "n": 1
-     },
-     {
-      "name": "Energy & Utilities",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "NZ",
-    "n": 4,
-    "groups": [
-     {
-      "name": "ailock",
-      "n": 1
-     },
-     {
-      "name": "2027 dataleaks",
-      "n": 1
-     },
-     {
-      "name": "play",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Energy & Utilities",
-      "n": 1
-     },
-     {
-      "name": "Education",
-      "n": 1
-     },
-     {
-      "name": "Other",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "RO",
-    "n": 4,
-    "groups": [
-     {
-      "name": "safepay",
-      "n": 1
-     },
-     {
-      "name": "m3rx",
-      "n": 1
-     },
-     {
-      "name": "qilin",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 2
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 1
-     },
-     {
-      "name": "Other",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "VN",
-    "n": 4,
-    "groups": [
-     {
-      "name": "orova",
-      "n": 2
-     },
-     {
-      "name": "qilin",
-      "n": 1
-     },
-     {
-      "name": "aoqin",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 2
-     },
-     {
-      "name": "Manufacturing",
-      "n": 1
-     },
-     {
-      "name": "Technology",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "AT",
-    "n": 3,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 1
-     },
-     {
-      "name": "m3rx",
-      "n": 1
-     },
-     {
-      "name": "aurora",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 1
-     },
-     {
-      "name": "Other",
-      "n": 1
-     },
-     {
-      "name": "Hospitality",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "DO",
-    "n": 3,
-    "groups": [
-     {
-      "name": "lockbit5",
-      "n": 1
-     },
-     {
-      "name": "booba project",
-      "n": 1
-     },
-     {
-      "name": "hyflock",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Education",
-      "n": 2
-     },
-     {
-      "name": "Manufacturing",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "JO",
-    "n": 3,
-    "groups": [
-     {
-      "name": "sanguis",
-      "n": 3
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 2
-     },
-     {
-      "name": "Financial Services",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "PL",
-    "n": 3,
-    "groups": [
-     {
-      "name": "alduin",
-      "n": 1
-     },
-     {
-      "name": "thegentlemen",
-      "n": 1
-     },
-     {
-      "name": "spacebears",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 2
-     },
-     {
-      "name": "Hospitality",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "PS",
-    "n": 3,
-    "groups": [
-     {
-      "name": "pixelleaks",
-      "n": 2
-     },
-     {
-      "name": "qilin",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Transportation",
-      "n": 1
-     },
-     {
-      "name": "Manufacturing",
-      "n": 1
-     },
-     {
-      "name": "Agriculture and Food Production",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "PT",
-    "n": 3,
-    "groups": [
-     {
-      "name": "n0n",
-      "n": 1
-     },
-     {
-      "name": "qilin",
-      "n": 1
-     },
-     {
-      "name": "thegentlemen",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "SE",
-    "n": 3,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "pixelleaks",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 2
-     },
-     {
-      "name": "Professional Services",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "BH",
-    "n": 2,
-    "groups": [
-     {
-      "name": "sanguis",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "CY",
-    "n": 2,
-    "groups": [
-     {
-      "name": "emperador",
-      "n": 1
-     },
-     {
-      "name": "m3rx",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Financial Services",
-      "n": 1
-     },
-     {
-      "name": "Other",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "EC",
-    "n": 2,
-    "groups": [
-     {
-      "name": "qilin",
-      "n": 1
-     },
-     {
-      "name": "safepay",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Agriculture and Food Production",
-      "n": 1
-     },
-     {
-      "name": "Professional Services",
       "n": 1
      }
     ]
@@ -8465,89 +6913,21 @@
     ]
    },
    {
-    "cc": "HR",
+    "cc": "IR",
     "n": 2,
     "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "KE",
-    "n": 2,
-    "groups": [
-     {
-      "name": "everest",
-      "n": 1
-     },
      {
       "name": "black x",
       "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Transportation",
-      "n": 1
      },
      {
-      "name": "Energy & Utilities",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "KW",
-    "n": 2,
-    "groups": [
-     {
-      "name": "sanguis",
-      "n": 1
-     },
-     {
-      "name": "eclipse",
+      "name": "pixelleaks",
       "n": 1
      }
     ],
     "sectors": [
      {
-      "name": "Other",
-      "n": 1
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "LU",
-    "n": 2,
-    "groups": [
-     {
-      "name": "m3rx",
-      "n": 1
-     },
-     {
-      "name": "thegentlemen",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 1
-     },
-     {
-      "name": "Technology",
+      "name": "Manufacturing",
       "n": 1
      }
     ]
@@ -8577,7 +6957,95 @@
     ]
    },
    {
-    "cc": "AD",
+    "cc": "NO",
+    "n": 2,
+    "groups": [
+     {
+      "name": "n0n",
+      "n": 1
+     },
+     {
+      "name": "everest",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Energy & Utilities",
+      "n": 1
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "NZ",
+    "n": 2,
+    "groups": [
+     {
+      "name": "play",
+      "n": 1
+     },
+     {
+      "name": "falcon",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Other",
+      "n": 1
+     },
+     {
+      "name": "Healthcare",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "PS",
+    "n": 2,
+    "groups": [
+     {
+      "name": "pixelleaks",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 1
+     },
+     {
+      "name": "Agriculture and Food Production",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "TR",
+    "n": 2,
+    "groups": [
+     {
+      "name": "nightspire",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 1
+     },
+     {
+      "name": "Manufacturing",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "AT",
     "n": 1,
     "groups": [
      {
@@ -8587,39 +7055,7 @@
     ],
     "sectors": [
      {
-      "name": "Financial Services",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "AI",
-    "n": 1,
-    "groups": [
-     {
-      "name": "qilin",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "BD",
-    "n": 1,
-    "groups": [
-     {
-      "name": "braincipher",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
+      "name": "Hospitality",
       "n": 1
      }
     ]
@@ -8668,7 +7104,23 @@
     ]
    },
    {
-    "cc": "CD",
+    "cc": "DK",
+    "n": 1,
+    "groups": [
+     {
+      "name": "n0n",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "DO",
     "n": 1,
     "groups": [
      {
@@ -8678,17 +7130,17 @@
     ],
     "sectors": [
      {
-      "name": "Professional Services",
+      "name": "Education",
       "n": 1
      }
     ]
    },
    {
-    "cc": "CU",
+    "cc": "EC",
     "n": 1,
     "groups": [
      {
-      "name": "2027 dataleaks",
+      "name": "safepay",
       "n": 1
      }
     ],
@@ -8764,17 +7216,17 @@
     ]
    },
    {
-    "cc": "HN",
+    "cc": "HR",
     "n": 1,
     "groups": [
      {
-      "name": "qilin",
+      "name": "thegentlemen",
       "n": 1
      }
     ],
     "sectors": [
      {
-      "name": "Financial Services",
+      "name": "Technology",
       "n": 1
      }
     ]
@@ -8796,23 +7248,39 @@
     ]
    },
    {
-    "cc": "IO",
+    "cc": "IE",
     "n": 1,
     "groups": [
      {
-      "name": "h4x0r laab",
+      "name": "eclipse",
       "n": 1
      }
     ],
     "sectors": [
      {
-      "name": "Hospitality",
+      "name": "Technology",
       "n": 1
      }
     ]
    },
    {
-    "cc": "MA",
+    "cc": "KW",
+    "n": 1,
+    "groups": [
+     {
+      "name": "eclipse",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "LU",
     "n": 1,
     "groups": [
      {
@@ -8822,7 +7290,7 @@
     ],
     "sectors": [
      {
-      "name": "Manufacturing",
+      "name": "Technology",
       "n": 1
      }
     ]
@@ -8844,43 +7312,75 @@
     ]
    },
    {
-    "cc": "PA",
+    "cc": "NL",
     "n": 1,
     "groups": [
      {
-      "name": "barracuda",
+      "name": "direwolf",
       "n": 1
      }
     ],
     "sectors": [
      {
-      "name": "Education",
+      "name": "Professional Services",
       "n": 1
      }
     ]
    },
    {
-    "cc": "PE",
+    "cc": "PL",
     "n": 1,
     "groups": [
      {
-      "name": "akira",
+      "name": "spacebears",
       "n": 1
      }
     ],
     "sectors": [
      {
-      "name": "Healthcare",
+      "name": "Professional Services",
       "n": 1
      }
     ]
    },
    {
-    "cc": "PK",
+    "cc": "RO",
     "n": 1,
     "groups": [
      {
-      "name": "m3rx",
+      "name": "thegentlemen",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "SE",
+    "n": 1,
+    "groups": [
+     {
+      "name": "pixelleaks",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "TH",
+    "n": 1,
+    "groups": [
+     {
+      "name": "safepay",
       "n": 1
      }
     ],
@@ -8892,17 +7392,33 @@
     ]
    },
    {
-    "cc": "RW",
+    "cc": "VN",
     "n": 1,
     "groups": [
      {
-      "name": "osiris",
+      "name": "orova",
       "n": 1
      }
     ],
     "sectors": [
      {
-      "name": "Other",
+      "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "ZA",
+    "n": 1,
+    "groups": [
+     {
+      "name": "rhysida",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
       "n": 1
      }
     ]
@@ -8911,252 +7427,168 @@
   "groups": [
    {
     "name": "n0n",
-    "n": 180,
-    "last": "2026-12-17",
+    "n": 47,
+    "last": "2026-11-25",
     "sectors": [
      {
-      "name": "Retail & E-Commerce",
-      "n": 53
-     },
-     {
       "name": "Technology",
-      "n": 15
+      "n": 9
      },
      {
       "name": "Healthcare",
-      "n": 14
+      "n": 6
+     },
+     {
+      "name": "Professional Services",
+      "n": 5
      }
     ],
     "countries": [
      {
       "cc": "US",
-      "n": 79
-     },
-     {
-      "cc": "GB",
-      "n": 57
+      "n": 24
      },
      {
       "cc": "CA",
-      "n": 18
+      "n": 6
      },
      {
       "cc": "DE",
       "n": 5
      },
      {
-      "cc": "FR",
+      "cc": "GB",
       "n": 3
+     },
+     {
+      "cc": "IT",
+      "n": 1
      }
     ]
    },
    {
     "name": "thegentlemen",
-    "n": 154,
-    "last": "2026-12-16",
+    "n": 38,
+    "last": "2026-11-30",
     "sectors": [
      {
-      "name": "Manufacturing",
-      "n": 27
-     },
-     {
-      "name": "Professional Services",
-      "n": 21
-     },
-     {
       "name": "Healthcare",
-      "n": 20
+      "n": 9
+     },
+     {
+      "name": "Technology",
+      "n": 6
+     },
+     {
+      "name": "Manufacturing",
+      "n": 6
      }
     ],
     "countries": [
      {
       "cc": "US",
-      "n": 45
-     },
-     {
-      "cc": "BR",
-      "n": 9
-     },
-     {
-      "cc": "DE",
-      "n": 8
+      "n": 14
      },
      {
       "cc": "IT",
-      "n": 8
+      "n": 3
      },
      {
-      "cc": "MX",
-      "n": 6
+      "cc": "DE",
+      "n": 2
+     },
+     {
+      "cc": "BR",
+      "n": 2
+     },
+     {
+      "cc": "CO",
+      "n": 2
      }
     ],
     "about": "The Gentlemen is a ransomware-as-a-service group that emerged in July–August 2025 and quickly claimed over 320 victims in 17+ countries. It offers affiliates a 90% revenue share and uses a Go-based locker against Windows, Linux, NAS, and BSD. A 2026 compromised C2 server revealed over 1,570 linked victims.",
     "origin": ""
    },
    {
-    "name": "2027 dataleaks",
-    "n": 116,
-    "last": "2026-12-18",
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 45
-     },
-     {
-      "name": "Healthcare",
-      "n": 34
-     },
-     {
-      "name": "Technology",
-      "n": 10
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 40
-     },
-     {
-      "cc": "GB",
-      "n": 20
-     },
-     {
-      "cc": "AU",
-      "n": 18
-     },
-     {
-      "cc": "DE",
-      "n": 5
-     },
-     {
-      "cc": "FI",
-      "n": 3
-     }
-    ]
-   },
-   {
     "name": "qilin",
-    "n": 92,
-    "last": "2026-12-19",
+    "n": 24,
+    "last": "2026-11-30",
     "sectors": [
      {
-      "name": "Professional Services",
-      "n": 17
-     },
-     {
-      "name": "Other",
-      "n": 15
-     },
-     {
-      "name": "Manufacturing",
-      "n": 15
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 35
-     },
-     {
-      "cc": "DE",
-      "n": 7
-     },
-     {
-      "cc": "GB",
+      "name": "Education",
       "n": 5
      },
      {
-      "cc": "BR",
+      "name": "Retail & E-Commerce",
       "n": 4
      },
      {
-      "cc": "MX",
-      "n": 3
+      "name": "Manufacturing",
+      "n": 4
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 8
+     },
+     {
+      "cc": "DE",
+      "n": 2
+     },
+     {
+      "cc": "ES",
+      "n": 2
+     },
+     {
+      "cc": "BE",
+      "n": 2
+     },
+     {
+      "cc": "GB",
+      "n": 1
      }
     ],
     "about": "Qilin ransomware was first observed in July 2022. It is written in Golang and offers multiple encryption modes that the operator controls. The group uses double extortion, demanding payment for a decryptor and for not releasing stolen data.",
     "origin": ""
    },
    {
-    "name": "braincipher",
-    "n": 46,
-    "last": "2026-12-15",
+    "name": "rhysida",
+    "n": 19,
+    "last": "2026-11-30",
     "sectors": [
      {
       "name": "Professional Services",
-      "n": 11
-     },
-     {
-      "name": "Healthcare",
-      "n": 9
-     },
-     {
-      "name": "Technology",
-      "n": 4
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 25
-     },
-     {
-      "cc": "CA",
       "n": 10
      },
      {
-      "cc": "GB",
-      "n": 3
-     },
-     {
-      "cc": "MX",
+      "name": "Manufacturing",
       "n": 2
      },
      {
-      "cc": "BR",
+      "name": "Other",
       "n": 1
-     }
-    ],
-    "about": "Brain Cipher emerged in July 2024 with Windows and Linux variants. It reportedly uses a leaked LockBit Black build and is suspected of exploiting CVE-2023-28252. Ransom demands are paid in Monero. In 2025 it moved its negotiation portal to a new server.",
-    "origin": ""
-   },
-   {
-    "name": "rhysida",
-    "n": 40,
-    "last": "2026-12-18",
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 13
-     },
-     {
-      "name": "Technology",
-      "n": 6
-     },
-     {
-      "name": "Healthcare",
-      "n": 5
      }
     ],
     "countries": [
      {
       "cc": "US",
-      "n": 11
+      "n": 7
      },
      {
-      "cc": "BR",
-      "n": 3
-     },
-     {
-      "cc": "CA",
+      "cc": "GB",
       "n": 1
      },
      {
-      "cc": "FR",
+      "cc": "MX",
       "n": 1
      },
      {
-      "cc": "CZ",
+      "cc": "ZA",
+      "n": 1
+     },
+     {
+      "cc": "IN",
       "n": 1
      }
     ],
@@ -9165,661 +7597,45 @@
    },
    {
     "name": "incransom",
-    "n": 38,
-    "last": "2026-12-18",
+    "n": 18,
+    "last": "2026-11-30",
     "sectors": [
      {
       "name": "Professional Services",
-      "n": 7
+      "n": 5
      },
      {
       "name": "Healthcare",
-      "n": 6
+      "n": 3
      },
      {
       "name": "Manufacturing",
-      "n": 4
+      "n": 3
      }
     ],
     "countries": [
      {
       "cc": "US",
-      "n": 23
-     },
-     {
-      "cc": "CA",
-      "n": 3
+      "n": 10
      },
      {
       "cc": "JP",
       "n": 3
      },
      {
-      "cc": "IT",
+      "cc": "CA",
       "n": 2
      },
      {
-      "cc": "CH",
-      "n": 2
+      "cc": "DE",
+      "n": 1
+     },
+     {
+      "cc": "IT",
+      "n": 1
      }
     ],
     "about": "INC Ransom is a prolific ransomware-as-a-service operation active since July 2023. It targets healthcare, government, education, and manufacturing in North America and Europe, with no sector excluded. It posted over 200 victims in 2025 alone.",
-    "origin": ""
-   },
-   {
-    "name": "m3rx",
-    "n": 35,
-    "last": "2026-12-17",
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 6
-     },
-     {
-      "name": "Other",
-      "n": 6
-     },
-     {
-      "name": "Technology",
-      "n": 6
-     }
-    ],
-    "countries": [
-     {
-      "cc": "BR",
-      "n": 6
-     },
-     {
-      "cc": "US",
-      "n": 5
-     },
-     {
-      "cc": "DE",
-      "n": 4
-     },
-     {
-      "cc": "IT",
-      "n": 2
-     },
-     {
-      "cc": "AU",
-      "n": 2
-     }
-    ],
-    "about": "M3rx is a small ransomware group first observed in 2025 that uses AES-CTR and AES-GCM encryption. It has targeted organizations in England, the United States, Australia, Germany, Italy, and Switzerland, with about eight claimed victims, including a Sydney property firm.",
-    "origin": ""
-   },
-   {
-    "name": "vortex",
-    "n": 32,
-    "last": "2026-12-18",
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 24
-     },
-     {
-      "name": "Manufacturing",
-      "n": 2
-     },
-     {
-      "name": "Government & Defense",
-      "n": 1
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 23
-     },
-     {
-      "cc": "DE",
-      "n": 2
-     },
-     {
-      "cc": "ES",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "name": "silentransomgroup",
-    "n": 29,
-    "last": "2026-12-17",
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 12
-     },
-     {
-      "name": "Energy & Utilities",
-      "n": 1
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 8
-     },
-     {
-      "cc": "DE",
-      "n": 2
-     },
-     {
-      "cc": "GB",
-      "n": 1
-     }
-    ],
-    "about": "Silentransomgroup is described in the notes as a former Conti team, also tracked as Chatty Spider and UNC3753. The notes give no further details on its operations or targets.",
-    "origin": ""
-   },
-   {
-    "name": "booba project",
-    "n": 28,
-    "last": "2026-12-17",
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 7
-     },
-     {
-      "name": "Government & Defense",
-      "n": 7
-     },
-     {
-      "name": "Education",
-      "n": 5
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 21
-     },
-     {
-      "cc": "CH",
-      "n": 2
-     },
-     {
-      "cc": "DE",
-      "n": 2
-     },
-     {
-      "cc": "NL",
-      "n": 1
-     },
-     {
-      "cc": "FR",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "name": "safepay",
-    "n": 27,
-    "last": "2026-12-08",
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 5
-     },
-     {
-      "name": "Manufacturing",
-      "n": 5
-     },
-     {
-      "name": "Professional Services",
-      "n": 4
-     }
-    ],
-    "countries": [
-     {
-      "cc": "DE",
-      "n": 6
-     },
-     {
-      "cc": "PH",
-      "n": 3
-     },
-     {
-      "cc": "US",
-      "n": 3
-     },
-     {
-      "cc": "TH",
-      "n": 2
-     },
-     {
-      "cc": "IL",
-      "n": 2
-     }
-    ],
-    "about": "SafePay emerged in September 2024 and grew rapidly while rejecting the RaaS model, running all operations in-house. It claimed over 300 victims worldwide by mid-2025. An early high-profile attack on UK telematics firm Microlise reportedly stole 1.2 TB of data.",
-    "origin": ""
-   },
-   {
-    "name": "medusalocker",
-    "n": 26,
-    "last": "2026-12-18",
-    "sectors": [
-     {
-      "name": "Financial Services",
-      "n": 4
-     },
-     {
-      "name": "Technology",
-      "n": 3
-     },
-     {
-      "name": "Manufacturing",
-      "n": 2
-     }
-    ],
-    "countries": [
-     {
-      "cc": "BR",
-      "n": 5
-     },
-     {
-      "cc": "US",
-      "n": 4
-     },
-     {
-      "cc": "ES",
-      "n": 2
-     },
-     {
-      "cc": "IN",
-      "n": 2
-     },
-     {
-      "cc": "IT",
-      "n": 1
-     }
-    ],
-    "about": "The notes describe a DDoS bot named Medusa, written in .NET 2.0, whose command-and-control moved from IRC in its predecessor to HTTP in its current version. They do not describe ransomware activity, so the link to the MedusaLocker label is unconfirmed.",
-    "origin": ""
-   },
-   {
-    "name": "ven0m",
-    "n": 25,
-    "last": "2026-12-19",
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 3
-     },
-     {
-      "name": "Transportation",
-      "n": 3
-     },
-     {
-      "name": "Technology",
-      "n": 2
-     }
-    ],
-    "countries": [
-     {
-      "cc": "CH",
-      "n": 24
-     },
-     {
-      "cc": "SG",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "name": "akira",
-    "n": 22,
-    "last": "2026-12-14",
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 6
-     },
-     {
-      "name": "Professional Services",
-      "n": 3
-     },
-     {
-      "name": "Technology",
-      "n": 2
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 8
-     },
-     {
-      "cc": "IT",
-      "n": 4
-     },
-     {
-      "cc": "GB",
-      "n": 1
-     },
-     {
-      "cc": "PE",
-      "n": 1
-     }
-    ],
-    "about": "Akira reportedly emerged in March 2023 and has been speculated to have ties to the former Conti group. Its affiliates reportedly also work with Snatch and BlackByte. The first version was written in C++ and later versions in Rust. Initial access has involved brute-force attacks on Cisco VPNs and exploitation of two CVEs.",
-    "origin": ""
-   },
-   {
-    "name": "aurora",
-    "n": 22,
-    "last": "2026-12-16",
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 6
-     },
-     {
-      "name": "Professional Services",
-      "n": 4
-     },
-     {
-      "name": "Other",
-      "n": 3
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 4
-     },
-     {
-      "cc": "GB",
-      "n": 2
-     },
-     {
-      "cc": "IT",
-      "n": 2
-     },
-     {
-      "cc": "DE",
-      "n": 2
-     },
-     {
-      "cc": "AD",
-      "n": 1
-     }
-    ],
-    "about": "Aurora is ransomware associated with a multi-purpose Go-based malware in use since mid-2022. Multiple criminal teams distribute it, and it is also sold on underground forums as an infostealer and botnet under the same name.",
-    "origin": ""
-   },
-   {
-    "name": "inception",
-    "n": 22,
-    "last": "2026-12-12",
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 6
-     },
-     {
-      "name": "Healthcare",
-      "n": 5
-     },
-     {
-      "name": "Hospitality",
-      "n": 5
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 19
-     },
-     {
-      "cc": "GB",
-      "n": 1
-     },
-     {
-      "cc": "CH",
-      "n": 1
-     },
-     {
-      "cc": "CA",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "name": "play",
-    "n": 21,
-    "last": "2026-12-17",
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 5
-     },
-     {
-      "name": "Other",
-      "n": 5
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 4
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 8
-     },
-     {
-      "cc": "GB",
-      "n": 3
-     },
-     {
-      "cc": "CA",
-      "n": 3
-     },
-     {
-      "cc": "DE",
-      "n": 2
-     },
-     {
-      "cc": "CL",
-      "n": 1
-     }
-    ],
-    "about": "Play ransomware, first observed in June 2022, uses double extortion, stealing data before encryption. It has targeted numerous organizations in Latin America. Entry methods include phishing, exposed internet services and compromised valid accounts. In 2023 Symantec reported tools to enumerate and exfiltrate network data.",
-    "origin": ""
-   },
-   {
-    "name": "emperador",
-    "n": 20,
-    "last": "2026-12-19",
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 7
-     },
-     {
-      "name": "Technology",
-      "n": 4
-     },
-     {
-      "name": "Financial Services",
-      "n": 4
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 11
-     },
-     {
-      "cc": "IT",
-      "n": 5
-     },
-     {
-      "cc": "SG",
-      "n": 1
-     },
-     {
-      "cc": "CY",
-      "n": 1
-     },
-     {
-      "cc": "CH",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "name": "everest",
-    "n": 20,
-    "last": "2026-12-11",
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 6
-     },
-     {
-      "name": "Healthcare",
-      "n": 3
-     },
-     {
-      "name": "Manufacturing",
-      "n": 2
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 2
-     },
-     {
-      "cc": "JP",
-      "n": 2
-     },
-     {
-      "cc": "KE",
-      "n": 1
-     },
-     {
-      "cc": "IT",
-      "n": 1
-     },
-     {
-      "cc": "CO",
-      "n": 1
-     }
-    ],
-    "about": "Everest collects and analyzes information about its victims, focusing on customer privacy, financial data, databases, and credit card information. It leaks stolen data on the darknet. It threatens to leak data and keep victims' files if they do not make contact.",
-    "origin": ""
-   },
-   {
-    "name": "orova",
-    "n": 20,
-    "last": "2026-12-12",
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 5
-     },
-     {
-      "name": "Manufacturing",
-      "n": 4
-     },
-     {
-      "name": "Professional Services",
-      "n": 4
-     }
-    ],
-    "countries": [
-     {
-      "cc": "IN",
-      "n": 5
-     },
-     {
-      "cc": "US",
-      "n": 5
-     },
-     {
-      "cc": "AE",
-      "n": 3
-     },
-     {
-      "cc": "VN",
-      "n": 2
-     },
-     {
-      "cc": "MX",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "name": "pear",
-    "n": 19,
-    "last": "2026-12-14",
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 6
-     },
-     {
-      "name": "Other",
-      "n": 4
-     },
-     {
-      "name": "Professional Services",
-      "n": 3
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 19
-     }
-    ],
-    "about": "PEAR (Pure Extraction And Ransom) describes itself as a private, disciplined team with no ties to other threat actors, claiming long experience monitoring the field. The notes give no date of appearance, attack methods, or targets, and the claims are self-reported and unverified.",
-    "origin": ""
-   },
-   {
-    "name": "metaencryptor",
-    "n": 17,
-    "last": "2026-12-18",
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 5
-     },
-     {
-      "name": "Technology",
-      "n": 4
-     },
-     {
-      "name": "Professional Services",
-      "n": 3
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 8
-     },
-     {
-      "cc": "KR",
-      "n": 7
-     },
-     {
-      "cc": "GB",
-      "n": 1
-     },
-     {
-      "cc": "MX",
-      "n": 1
-     }
-    ],
-    "about": "MetaEncryptor is a ransomware group first observed in mid-2023. It targets medium-to-large enterprises in legal, technology, logistics, manufacturing, and finance sectors, mainly in the UK, Europe, and Southeast Asia. It uses AES-256/RSA-2048 encryption and double extortion.",
     "origin": ""
    },
    {
@@ -9864,42 +7680,651 @@
     ]
    },
    {
-    "name": "sanguis",
+    "name": "safepay",
     "n": 17,
-    "last": "2026-12-19",
+    "last": "2026-11-24",
     "sectors": [
      {
-      "name": "Healthcare",
-      "n": 5
+      "name": "Professional Services",
+      "n": 3
      },
      {
       "name": "Other",
-      "n": 4
+      "n": 3
      },
      {
-      "name": "Financial Services",
-      "n": 3
+      "name": "Technology",
+      "n": 2
      }
     ],
     "countries": [
      {
-      "cc": "AE",
+      "cc": "DE",
       "n": 3
      },
      {
-      "cc": "JO",
-      "n": 3
-     },
-     {
-      "cc": "BH",
+      "cc": "US",
       "n": 2
+     },
+     {
+      "cc": "PH",
+      "n": 2
+     },
+     {
+      "cc": "SG",
+      "n": 2
+     },
+     {
+      "cc": "GB",
+      "n": 1
+     }
+    ],
+    "about": "SafePay emerged in September 2024 and grew rapidly while rejecting the RaaS model, running all operations in-house. It claimed over 300 victims worldwide by mid-2025. An early high-profile attack on UK telematics firm Microlise reportedly stole 1.2 TB of data.",
+    "origin": ""
+   },
+   {
+    "name": "silentransomgroup",
+    "n": 14,
+    "last": "2026-11-30",
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 8
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 4
+     },
+     {
+      "cc": "DE",
+      "n": 2
+     }
+    ],
+    "about": "Silentransomgroup is described in the notes as a former Conti team, also tracked as Chatty Spider and UNC3753. The notes give no further details on its operations or targets.",
+    "origin": ""
+   },
+   {
+    "name": "aurora",
+    "n": 12,
+    "last": "2026-11-30",
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 5
+     },
+     {
+      "name": "Other",
+      "n": 2
+     },
+     {
+      "name": "Hospitality",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "DE",
+      "n": 2
+     },
+     {
+      "cc": "AT",
+      "n": 1
+     },
+     {
+      "cc": "GB",
+      "n": 1
+     },
+     {
+      "cc": "US",
+      "n": 1
+     },
+     {
+      "cc": "IT",
+      "n": 1
+     }
+    ],
+    "about": "Aurora is ransomware associated with a multi-purpose Go-based malware in use since mid-2022. Multiple criminal teams distribute it, and it is also sold on underground forums as an infostealer and botnet under the same name.",
+    "origin": ""
+   },
+   {
+    "name": "everest",
+    "n": 12,
+    "last": "2026-11-26",
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 4
+     },
+     {
+      "name": "Healthcare",
+      "n": 2
+     },
+     {
+      "name": "Other",
+      "n": 2
+     }
+    ],
+    "countries": [
+     {
+      "cc": "KR",
+      "n": 1
+     },
+     {
+      "cc": "CZ",
+      "n": 1
+     },
+     {
+      "cc": "FR",
+      "n": 1
+     },
+     {
+      "cc": "NO",
+      "n": 1
+     },
+     {
+      "cc": "HK",
+      "n": 1
+     }
+    ],
+    "about": "Everest collects and analyzes information about its victims, focusing on customer privacy, financial data, databases, and credit card information. It leaks stolen data on the darknet. It threatens to leak data and keep victims' files if they do not make contact.",
+    "origin": ""
+   },
+   {
+    "name": "silentvault",
+    "n": 12,
+    "last": "2026-11-25",
+    "sectors": [
+     {
+      "name": "Agriculture and Food Production",
+      "n": 1
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     },
+     {
+      "name": "Transportation",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 2
+     },
+     {
+      "cc": "GB",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "name": "medusalocker",
+    "n": 9,
+    "last": "2026-11-25",
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 2
+     },
+     {
+      "name": "Healthcare",
+      "n": 2
+     },
+     {
+      "name": "Agriculture and Food Production",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 2
+     },
+     {
+      "cc": "IT",
+      "n": 1
      },
      {
       "cc": "ES",
       "n": 1
      },
      {
+      "cc": "BR",
+      "n": 1
+     },
+     {
+      "cc": "MY",
+      "n": 1
+     }
+    ],
+    "about": "The notes describe a DDoS bot named Medusa, written in .NET 2.0, whose command-and-control moved from IRC in its predecessor to HTTP in its current version. They do not describe ransomware activity, so the link to the MedusaLocker label is unconfirmed.",
+    "origin": ""
+   },
+   {
+    "name": "spacebears",
+    "n": 9,
+    "last": "2026-11-27",
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 3
+     },
+     {
+      "name": "Manufacturing",
+      "n": 2
+     },
+     {
+      "name": "Healthcare",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "DE",
+      "n": 2
+     },
+     {
+      "cc": "MK",
+      "n": 1
+     },
+     {
+      "cc": "PL",
+      "n": 1
+     },
+     {
+      "cc": "AU",
+      "n": 1
+     },
+     {
+      "cc": "MX",
+      "n": 1
+     }
+    ],
+    "about": "Space Bears is a double-extortion ransomware group that emerged in April 2024. It uses a polished corporate-style leak site and Phobos RaaS infrastructure, and targets small and mid-sized firms in manufacturing, technology, and healthcare.",
+    "origin": ""
+   },
+   {
+    "name": "inception",
+    "n": 8,
+    "last": "2026-11-30",
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 2
+     },
+     {
+      "name": "Manufacturing",
+      "n": 2
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 7
+     },
+     {
+      "cc": "CA",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "name": "eclipse",
+    "n": 7,
+    "last": "2026-11-30",
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 2
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 1
+     },
+     {
+      "name": "Energy & Utilities",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "CN",
+      "n": 1
+     },
+     {
       "cc": "KW",
+      "n": 1
+     },
+     {
+      "cc": "MX",
+      "n": 1
+     },
+     {
+      "cc": "GH",
+      "n": 1
+     },
+     {
+      "cc": "IT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "name": "play",
+    "n": 7,
+    "last": "2026-11-30",
+    "sectors": [
+     {
+      "name": "Other",
+      "n": 3
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 2
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 2
+     },
+     {
+      "cc": "CA",
+      "n": 2
+     },
+     {
+      "cc": "GB",
+      "n": 1
+     },
+     {
+      "cc": "CH",
+      "n": 1
+     },
+     {
+      "cc": "NZ",
+      "n": 1
+     }
+    ],
+    "about": "Play ransomware, first observed in June 2022, uses double extortion, stealing data before encryption. It has targeted numerous organizations in Latin America. Entry methods include phishing, exposed internet services and compromised valid accounts. In 2023 Symantec reported tools to enumerate and exfiltrate network data.",
+    "origin": ""
+   },
+   {
+    "name": "hyflock",
+    "n": 6,
+    "last": "2026-11-30",
+    "sectors": [
+     {
+      "name": "Government & Defense",
+      "n": 2
+     },
+     {
+      "name": "Manufacturing",
+      "n": 1
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "KR",
+      "n": 2
+     },
+     {
+      "cc": "ID",
+      "n": 2
+     },
+     {
+      "cc": "US",
+      "n": 1
+     },
+     {
+      "cc": "DO",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "name": "iah6477",
+    "n": 6,
+    "last": "2026-11-27",
+    "sectors": [
+     {
+      "name": "Other",
+      "n": 2
+     },
+     {
+      "name": "Professional Services",
+      "n": 1
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 3
+     },
+     {
+      "cc": "CA",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "name": "aoqin",
+    "n": 5,
+    "last": "2026-11-30",
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 2
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 1
+     },
+     {
+      "name": "Healthcare",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "name": "dark project",
+    "n": 5,
+    "last": "2026-11-25",
+    "sectors": [
+     {
+      "name": "Other",
+      "n": 2
+     },
+     {
+      "name": "Education",
+      "n": 2
+     },
+     {
+      "name": "Manufacturing",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 5
+     }
+    ],
+    "about": "Dark Project is a newly emerged ransomware leak operation, active as of August 2026. It uses double extortion: it steals sensitive data before encrypting local systems, then threatens to leak it on its dark web portal.",
+    "origin": ""
+   },
+   {
+    "name": "orova",
+    "n": 5,
+    "last": "2026-11-26",
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 2
+     },
+     {
+      "name": "Manufacturing",
+      "n": 1
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "VN",
+      "n": 1
+     },
+     {
+      "cc": "SG",
+      "n": 1
+     },
+     {
+      "cc": "IN",
+      "n": 1
+     },
+     {
+      "cc": "HK",
+      "n": 1
+     },
+     {
+      "cc": "MY",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "name": "anubis",
+    "n": 4,
+    "last": "2026-11-26",
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 2
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 3
+     },
+     {
+      "cc": "DE",
+      "n": 1
+     }
+    ],
+    "about": "Anubis is a ransomware-as-a-service group active since December 2024. It targets healthcare, engineering, construction, and professional services, offers affiliates a flexible revenue split, and has an optional destructive wipe mode.",
+    "origin": ""
+   },
+   {
+    "name": "nightspire",
+    "n": 4,
+    "last": "2026-11-27",
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 1
+     },
+     {
+      "name": "Manufacturing",
+      "n": 1
+     },
+     {
+      "name": "Energy & Utilities",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "TR",
+      "n": 2
+     },
+     {
+      "cc": "KR",
+      "n": 1
+     },
+     {
+      "cc": "US",
+      "n": 1
+     }
+    ],
+    "about": "NightSpire is a ransomware group that emerged in March 2025 and claimed over 250 victims across retail, manufacturing, healthcare, finance, and education in the US, France, India, Taiwan, and Japan. It uses aggressive double extortion with ransom deadlines as short as two days.",
+    "origin": ""
+   },
+   {
+    "name": "soulgroup",
+    "n": 4,
+    "last": "2026-11-27",
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 2
+     },
+     {
+      "name": "Government & Defense",
+      "n": 2
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 3
+     },
+     {
+      "cc": "CO",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "name": "vexy ransomware",
+    "n": 4,
+    "last": "2026-11-23",
+    "sectors": [],
+    "countries": [
+     {
+      "cc": "IT",
+      "n": 1
+     },
+     {
+      "cc": "DE",
+      "n": 1
+     },
+     {
+      "cc": "BG",
+      "n": 1
+     },
+     {
+      "cc": "CN",
       "n": 1
      }
     ]
@@ -9907,250 +8332,250 @@
   ],
   "recent": [
    {
-    "d": "2026-12-19",
-    "cc": "US",
-    "g": "shiba",
+    "d": "2026-11-30",
+    "cc": "DE",
+    "g": "silentransomgroup",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "",
+    "g": "silentransomgroup",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "IL",
+    "g": "bravox",
     "s": "Manufacturing"
    },
    {
-    "d": "2026-12-19",
-    "cc": "CH",
-    "g": "ven0m",
+    "d": "2026-11-30",
+    "cc": "US",
+    "g": "incransom",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "US",
+    "g": "incransom",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "US",
+    "g": "incransom",
+    "s": "Healthcare"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "DE",
+    "g": "incransom",
+    "s": "Retail & E-Commerce"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "GB",
+    "g": "interlock",
     "s": "Other"
    },
    {
-    "d": "2026-12-19",
-    "cc": "CH",
-    "g": "ven0m",
+    "d": "2026-11-30",
+    "cc": "US",
+    "g": "interlock",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "US",
+    "g": "aoqin",
+    "s": "Retail & E-Commerce"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "US",
+    "g": "aoqin",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "US",
+    "g": "apt73",
     "s": "Transportation"
    },
    {
-    "d": "2026-12-19",
-    "cc": "CH",
-    "g": "ven0m",
-    "s": "Technology"
-   },
-   {
-    "d": "2026-12-19",
-    "cc": "CH",
-    "g": "ven0m",
+    "d": "2026-11-30",
+    "cc": "US",
+    "g": "barracuda",
     "s": "Government & Defense"
    },
    {
-    "d": "2026-12-19",
-    "cc": "CH",
-    "g": "ven0m",
-    "s": "Government & Defense"
-   },
-   {
-    "d": "2026-12-19",
-    "cc": "CH",
-    "g": "ven0m",
-    "s": "Hospitality"
-   },
-   {
-    "d": "2026-12-19",
-    "cc": "",
-    "g": "sub-rosa",
+    "d": "2026-11-30",
+    "cc": "US",
+    "g": "rhysida",
     "s": "Professional Services"
    },
    {
-    "d": "2026-12-19",
-    "cc": "",
-    "g": "emperador",
-    "s": "Technology"
-   },
-   {
-    "d": "2026-12-19",
-    "cc": "CH",
-    "g": "ven0m",
-    "s": ""
-   },
-   {
-    "d": "2026-12-19",
+    "d": "2026-11-30",
     "cc": "US",
-    "g": "barracuda",
+    "g": "lockbit5",
+    "s": "Energy & Utilities"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "ES",
+    "g": "lockbit5",
     "s": "Manufacturing"
    },
    {
-    "d": "2026-12-19",
-    "cc": "US",
-    "g": "falcon",
-    "s": "Energy & Utilities"
-   },
-   {
-    "d": "2026-12-19",
-    "cc": "CH",
-    "g": "falcon",
-    "s": "Energy & Utilities"
-   },
-   {
-    "d": "2026-12-19",
-    "cc": "",
-    "g": "sanguis",
+    "d": "2026-11-30",
+    "cc": "IT",
+    "g": "thegentlemen",
     "s": ""
    },
    {
-    "d": "2026-12-19",
-    "cc": "AU",
-    "g": "endzone",
-    "s": "Professional Services"
-   },
-   {
-    "d": "2026-12-19",
-    "cc": "PH",
-    "g": "endzone",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-12-19",
-    "cc": "FR",
-    "g": "qilin",
+    "d": "2026-11-30",
+    "cc": "SG",
+    "g": "panzer",
     "s": "Other"
    },
    {
-    "d": "2026-12-19",
-    "cc": "US",
-    "g": "qilin",
-    "s": "Technology"
+    "d": "2026-11-30",
+    "cc": "KR",
+    "g": "hyflock",
+    "s": "Manufacturing"
    },
    {
-    "d": "2026-12-19",
-    "cc": "US",
-    "g": "thecabal",
-    "s": "Government & Defense"
+    "d": "2026-11-30",
+    "cc": "CA",
+    "g": "incransom",
+    "s": "Manufacturing"
    },
    {
-    "d": "2026-12-18",
-    "cc": "PH",
-    "g": "tempest",
+    "d": "2026-11-30",
+    "cc": "US",
+    "g": "inception",
     "s": "Retail & E-Commerce"
    },
    {
-    "d": "2026-12-18",
-    "cc": "",
-    "g": "rhysida",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-18",
+    "d": "2026-11-30",
     "cc": "CA",
-    "g": "rhysida",
-    "s": "Manufacturing"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "IT",
-    "g": "2027 dataleaks",
-    "s": "Professional Services"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "US",
-    "g": "shiba",
-    "s": "Government & Defense"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "US",
-    "g": "2027 dataleaks",
+    "g": "incransom",
     "s": "Healthcare"
    },
    {
-    "d": "2026-12-18",
-    "cc": "IL",
-    "g": "handsome boy hacking club",
-    "s": "Technology"
-   },
-   {
-    "d": "2026-12-18",
+    "d": "2026-11-30",
     "cc": "GB",
-    "g": "2027 dataleaks",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "US",
-    "g": "sub-rosa",
-    "s": "Professional Services"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "US",
-    "g": "rhysida",
-    "s": "Government & Defense"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "BR",
-    "g": "rhysida",
-    "s": "Professional Services"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "",
-    "g": "sanguis",
+    "g": "play",
     "s": "Other"
    },
    {
-    "d": "2026-12-18",
+    "d": "2026-11-30",
     "cc": "US",
-    "g": "medusalocker",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "",
-    "g": "medusalocker",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "",
-    "g": "medusalocker",
-    "s": "Technology"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "",
-    "g": "medusalocker",
+    "g": "payoutsking",
     "s": ""
    },
    {
-    "d": "2026-12-18",
-    "cc": "ES",
-    "g": "medusalocker",
-    "s": "Financial Services"
+    "d": "2026-11-30",
+    "cc": "US",
+    "g": "kotik",
+    "s": "Technology"
    },
    {
-    "d": "2026-12-18",
-    "cc": "BE",
-    "g": "incransom",
+    "d": "2026-11-30",
+    "cc": "DE",
+    "g": "qilin",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "GB",
+    "g": "qilin",
+    "s": "Other"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "CL",
+    "g": "qilin",
+    "s": ""
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "ES",
+    "g": "qilin",
     "s": "Education"
    },
    {
-    "d": "2026-12-18",
+    "d": "2026-11-30",
+    "cc": "CN",
+    "g": "eclipse",
+    "s": "Manufacturing"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "BR",
+    "g": "qilin",
+    "s": "Retail & E-Commerce"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "SA",
+    "g": "black-eris",
+    "s": "Healthcare"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "IT",
+    "g": "akira",
+    "s": "Hospitality"
+   },
+   {
+    "d": "2026-11-30",
     "cc": "",
-    "g": "vortex",
+    "g": "akira",
+    "s": "Other"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "",
+    "g": "akira",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-11-30",
+    "cc": "",
+    "g": "aurora",
+    "s": "Other"
+   },
+   {
+    "d": "2026-11-29",
+    "cc": "US",
+    "g": "rhysida",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-11-29",
+    "cc": "US",
+    "g": "incransom",
     "s": ""
    },
    {
-    "d": "2026-12-18",
+    "d": "2026-11-29",
     "cc": "",
-    "g": "vortex",
-    "s": "Government & Defense"
+    "g": "whitearmor",
+    "s": "Technology"
    },
    {
-    "d": "2026-12-18",
-    "cc": "BR",
-    "g": "medusalocker",
-    "s": "Retail & E-Commerce"
+    "d": "2026-11-29",
+    "cc": "GB",
+    "g": "rhysida",
+    "s": "Other"
    }
   ],
   "days": [
    {
     "date": "2026-11-20",
-    "n": 21
+    "n": 20
    },
    {
     "date": "2026-11-21",
@@ -10170,11 +8595,11 @@
    },
    {
     "date": "2026-11-25",
-    "n": 92
+    "n": 90
    },
    {
     "date": "2026-11-26",
-    "n": 33
+    "n": 32
    },
    {
     "date": "2026-11-27",
@@ -10194,79 +8619,79 @@
    },
    {
     "date": "2026-12-01",
-    "n": 52
+    "n": 0
    },
    {
     "date": "2026-12-02",
-    "n": 106
+    "n": 0
    },
    {
     "date": "2026-12-03",
-    "n": 52
+    "n": 0
    },
    {
     "date": "2026-12-04",
-    "n": 105
+    "n": 0
    },
    {
     "date": "2026-12-05",
-    "n": 21
+    "n": 0
    },
    {
     "date": "2026-12-06",
-    "n": 26
+    "n": 0
    },
    {
     "date": "2026-12-07",
-    "n": 61
+    "n": 0
    },
    {
     "date": "2026-12-08",
-    "n": 54
+    "n": 0
    },
    {
     "date": "2026-12-09",
-    "n": 68
+    "n": 0
    },
    {
     "date": "2026-12-10",
-    "n": 85
+    "n": 0
    },
    {
     "date": "2026-12-11",
-    "n": 51
+    "n": 0
    },
    {
     "date": "2026-12-12",
-    "n": 50
+    "n": 0
    },
    {
     "date": "2026-12-13",
-    "n": 31
+    "n": 0
    },
    {
     "date": "2026-12-14",
-    "n": 67
+    "n": 0
    },
    {
     "date": "2026-12-15",
-    "n": 63
+    "n": 0
    },
    {
     "date": "2026-12-16",
-    "n": 141
+    "n": 0
    },
    {
     "date": "2026-12-17",
-    "n": 39
+    "n": 0
    },
    {
     "date": "2026-12-18",
-    "n": 31
+    "n": 0
    },
    {
     "date": "2026-12-19",
-    "n": 19
+    "n": 0
    },
    {
     "date": "2026-12-20",
@@ -10420,9 +8845,9 @@
   "profiles_at": "2026-12-17T12:51:08.645627+00:00",
   "since": {
    "209811713": "2134242350163714469",
-   "50026664": "2134309479617376616",
+   "50026664": "2134637996058054966",
    "1290332482374598658": "2133947946580500936",
-   "41258937": "2134468838397726972",
+   "41258937": "2134642477344690259",
    "4487645412": "2134057378513383670",
    "54316357": "2133502563500581066",
    "935278274845974528": "2134332936618979639",
@@ -10437,30 +8862,30 @@
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2026-12-20T07:56:11.295383+00:00",
-   "bleepincomputer": "2026-12-20T07:56:11.295383+00:00",
-   "therecord_media": "2026-12-20T07:56:11.295383+00:00",
-   "securityweek": "2026-12-20T07:56:11.295383+00:00",
-   "unit42_intel": "2026-12-20T07:56:11.295383+00:00",
-   "esetresearch": "2026-12-20T07:56:11.295383+00:00",
-   "ciscotalos": "2026-12-20T07:56:11.295383+00:00",
-   "googlecloudsec": "2026-12-20T07:56:11.295383+00:00",
-   "msftsecintel": "2026-12-20T07:56:11.295383+00:00",
-   "vxunderground": "2026-12-20T07:56:11.295383+00:00",
-   "projectzerobugs": "2026-12-20T07:56:11.295383+00:00",
-   "thezdi": "2026-12-20T07:56:11.295383+00:00",
-   "watchtowrcyber": "2026-12-20T07:56:11.295383+00:00",
-   "sans_isc": "2026-12-20T07:56:11.295383+00:00",
-   "cisagov": "2026-12-20T07:56:11.295383+00:00",
-   "enisa_eu": "2026-12-20T07:56:11.295383+00:00",
-   "cert_eu": "2026-12-20T07:56:11.295383+00:00",
-   "shadowserver": "2026-12-20T07:56:11.295383+00:00",
-   "gossithedog": "2026-12-20T07:56:11.295383+00:00",
-   "malwaretechblog": "2026-12-20T07:56:11.295383+00:00"
+   "thehackersnews": "2026-12-20T14:22:56.417139+00:00",
+   "bleepincomputer": "2026-12-20T14:22:56.417139+00:00",
+   "therecord_media": "2026-12-20T14:22:56.417139+00:00",
+   "securityweek": "2026-12-20T14:22:56.417139+00:00",
+   "unit42_intel": "2026-12-20T14:22:56.417139+00:00",
+   "esetresearch": "2026-12-20T14:22:56.417139+00:00",
+   "ciscotalos": "2026-12-20T14:22:56.417139+00:00",
+   "googlecloudsec": "2026-12-20T14:22:56.417139+00:00",
+   "msftsecintel": "2026-12-20T14:22:56.417139+00:00",
+   "vxunderground": "2026-12-20T14:22:56.417139+00:00",
+   "projectzerobugs": "2026-12-20T14:22:56.417139+00:00",
+   "thezdi": "2026-12-20T14:22:56.417139+00:00",
+   "watchtowrcyber": "2026-12-20T14:22:56.417139+00:00",
+   "sans_isc": "2026-12-20T14:22:56.417139+00:00",
+   "cisagov": "2026-12-20T14:22:56.417139+00:00",
+   "enisa_eu": "2026-12-20T14:22:56.417139+00:00",
+   "cert_eu": "2026-12-20T14:22:56.417139+00:00",
+   "shadowserver": "2026-12-20T14:22:56.417139+00:00",
+   "gossithedog": "2026-12-20T14:22:56.417139+00:00",
+   "malwaretechblog": "2026-12-20T14:22:56.417139+00:00"
   },
   "budget": {
    "day": "2026-12-20",
-   "used": 9
+   "used": 12
   },
   "accounts": [
    {
@@ -10546,6 +8971,67 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2134642477344690259",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-20T13:30:00.000Z",
+    "text": "Microsoft Security Scan Triggered Major Azure Outage https://t.co/YACNGOyj7X",
+    "urls": [
+     {
+      "u": "https://t.co/YACNGOyj7X",
+      "d": "securityweek.com/microsoft-secu…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2134640461209915747",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-20T13:22:00.000Z",
+    "text": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks https://t.co/g3Z883REgO",
+    "urls": [
+     {
+      "u": "https://t.co/g3Z883REgO",
+      "d": "securityweek.com/palo-alto-netw…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2134637996058054966",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-20T13:12:12.000Z",
+    "text": "Autodesk Revit drops to $279 for a full year of BIM design\nhttps://t.co/3VcssBHxH6\n\nhttps://t.co/3VcssBHxH6",
+    "urls": [
+     {
+      "u": "https://t.co/3VcssBHxH6",
+      "d": "bleepingcomputer.com/offer/deals/au…"
+     },
+     {
+      "u": "https://t.co/3VcssBHxH6",
+      "d": "bleepingcomputer.com/offer/deals/au…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2134551455483015211",
     "uid": "1540951016",
@@ -12779,451 +11265,16 @@
     "cves": [],
     "kev": [],
     "signals": []
-   },
-   {
-    "id": "2133541814892212539",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-17T12:36:22.000Z",
-    "text": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability https://t.co/JgjGTKihE5",
-    "urls": [
-     {
-      "u": "https://t.co/JgjGTKihE5",
-      "d": "securityweek.com/us-justice-dep…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133538755386470867",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-17T12:24:13.000Z",
-    "text": "Microsoft: Users may need to reinstall Windows to fix update failures\nhttps://t.co/xphhiRqwqy\n\nhttps://t.co/xphhiRqwqy",
-    "urls": [
-     {
-      "u": "https://t.co/xphhiRqwqy",
-      "d": "bleepingcomputer.com/news/microsoft…"
-     },
-     {
-      "u": "https://t.co/xphhiRqwqy",
-      "d": "bleepingcomputer.com/news/microsoft…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133535733965070840",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-17T12:12:12.000Z",
-    "text": "A $430 VPN 3-Yr subscription is only $59 with this promo code\nhttps://t.co/lKoCi6mxnV\n\nhttps://t.co/lKoCi6mxnV",
-    "urls": [
-     {
-      "u": "https://t.co/lKoCi6mxnV",
-      "d": "bleepingcomputer.com/offer/deals/a-…"
-     },
-     {
-      "u": "https://t.co/lKoCi6mxnV",
-      "d": "bleepingcomputer.com/offer/deals/a-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133531717583679628",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-17T11:56:15.000Z",
-    "text": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability https://t.co/heLOsSj1It",
-    "urls": [
-     {
-      "u": "https://t.co/heLOsSj1It",
-      "d": "securityweek.com/microsoft-flag…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133530466539970872",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-17T11:51:16.000Z",
-    "text": "Things holding me back from what I want to accomplish:\n\n1. Money",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133525625101222251",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-17T11:32:02.000Z",
-    "text": "⚡ Google agrees to a record $1 BILLION FTC settlement over children's privacy violations.\n\nThe FTC says Google enabled Gemini AI for children under 13 without parental consent.\n\nGoogle must now offer AI-free Search to parents and schools.\n\nFull story ↓ https://t.co/xogvuwJYKb https://t.co/Q91eukgotw",
-    "urls": [
-     {
-      "u": "https://t.co/xogvuwJYKb",
-      "d": "thehackernews.com/2026/12/google…"
-     },
-     {
-      "u": "https://t.co/Q91eukgotw",
-      "d": "pic.x.com/Q91eukgotw"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133522603356643664",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-17T11:20:02.000Z",
-    "text": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks\nhttps://t.co/Z1xvSWmBpv\n\nhttps://t.co/Z1xvSWmBpv",
-    "urls": [
-     {
-      "u": "https://t.co/Z1xvSWmBpv",
-      "d": "bleepingcomputer.com/news/microsoft…"
-     },
-     {
-      "u": "https://t.co/Z1xvSWmBpv",
-      "d": "bleepingcomputer.com/news/microsoft…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Exploited in the wild"
-    ]
-   },
-   {
-    "id": "2133516633838641435",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-17T10:56:18.000Z",
-    "text": "Abbott Data Breach Reportedly Impacts 14.5 Million People https://t.co/b5c97DNggK",
-    "urls": [
-     {
-      "u": "https://t.co/b5c97DNggK",
-      "d": "securityweek.com/abbott-data-br…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2133512459092971669",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-17T10:39:43.000Z",
-    "text": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks https://t.co/6vxZh5rGVj",
-    "urls": [
-     {
-      "u": "https://t.co/6vxZh5rGVj",
-      "d": "securityweek.com/code-execution…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Exploited in the wild"
-    ]
-   },
-   {
-    "id": "2133511495309001151",
-    "uid": "6821102",
-    "cat": "Vulnerabilities",
-    "at": "2026-12-17T10:35:53.000Z",
-    "text": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary] https://t.co/NqhA1Ac3ff https://t.co/gSlLbffGFY",
-    "urls": [
-     {
-      "u": "https://t.co/NqhA1Ac3ff",
-      "d": "isc.sans.edu/diary/33596"
-     },
-     {
-      "u": "https://t.co/gSlLbffGFY",
-      "d": "pic.x.com/gSlLbffGFY"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133510583760888192",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-17T10:32:16.000Z",
-    "text": "> little people live inside my computer\n> ask them question\n> \"can i have local ai thingie\"\n> no want depend on ai companies\n> dumb paying $20/month\n> people living inside my computer answer\n> need some computer hardware\n> would cost 8 years worth of chatgpt pro\n> owie https://t.co/dxUIS7jbNQ",
-    "urls": [
-     {
-      "u": "https://t.co/dxUIS7jbNQ",
-      "d": "pic.x.com/dxUIS7jbNQ"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133502563500581066",
-    "uid": "54316357",
-    "cat": "CTI",
-    "at": "2026-12-17T10:00:24.000Z",
-    "text": "IoCs are available in our GitHub repo: https://t.co/10zp8XTWUr 7/7",
-    "urls": [
-     {
-      "u": "https://t.co/10zp8XTWUr",
-      "d": "github.com/eset/malware-i…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133502562045136954",
-    "uid": "54316357",
-    "cat": "CTI",
-    "at": "2026-12-17T10:00:24.000Z",
-    "text": "DarkSwordBroker’s kernel exploit closely matches the exploitation of CVE-2025-43520 in DarkSword. The malware also incorporates code based on the bad_query sandbox escape to access other apps’ data without exploiting the kernel. 6/7 https://t.co/dSHJK3LhpT",
-    "urls": [
-     {
-      "u": "https://t.co/dSHJK3LhpT",
-      "d": "pic.x.com/dSHJK3LhpT"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [
-     "CVE-2025-43520"
-    ],
-    "kev": [
-     "CVE-2025-43520"
-    ],
-    "signals": []
-   },
-   {
-    "id": "2133502560833040583",
-    "uid": "54316357",
-    "cat": "CTI",
-    "at": "2026-12-17T10:00:23.000Z",
-    "text": "The same website distributes DarkSwordBroker, iOS malware masquerading as a functional free VPN app named AuraTunnel. It attempts to collect and decrypt keychain data and targets the data containers of more than 150 cryptocurrency wallet apps. 5/7 https://t.co/RDVEf8DkaC",
-    "urls": [
-     {
-      "u": "https://t.co/RDVEf8DkaC",
-      "d": "pic.x.com/RDVEf8DkaC"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133502559385948257",
-    "uid": "54316357",
-    "cat": "CTI",
-    "at": "2026-12-17T10:00:23.000Z",
-    "text": "After gaining root access, GhostBroker enables accessibility services, device admin privileges, and screen capture without user approval. It misuses scrcpy for covert screen mirroring and a modified version of vitRemote for remote control. 4/7 https://t.co/gnumBKmVcM",
-    "urls": [
-     {
-      "u": "https://t.co/gnumBKmVcM",
-      "d": "pic.x.com/gnumBKmVcM"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133502558412931460",
-    "uid": "54316357",
-    "cat": "CTI",
-    "at": "2026-12-17T10:00:23.000Z",
-    "text": "GhostBroker comes bundled with 133 exploit profiles targeting various Android device configurations. It exploits two kernel vulnerabilities – CVE-2026-43499 (GhostLock) and CVE-2026-43284 (Dirty Frag) – to obtain temporary root access. 3/7",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [
-     "CVE-2026-43284",
-     "CVE-2026-43499"
-    ],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133502524103537055",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-17T10:00:14.000Z",
-    "text": "New GhostBroker Android malware uses 133 exploits to root devices\nhttps://t.co/tmrdJISXRl\n\nhttps://t.co/tmrdJISXRl",
-    "urls": [
-     {
-      "u": "https://t.co/tmrdJISXRl",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/tmrdJISXRl",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133489686618259593",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-17T09:09:14.000Z",
-    "text": "🚨 Hackers are turning trusted IT tools against the organizations that use them.\n\nAnalysis of 8.4M security events across 5,500 organizations reveals:\n\n→ 15% experienced malicious use of legitimate tools.\n→ Some remote management tools had 20–60x the baseline abuse ratio.\n\nSee the findings: https://t.co/SjonQGHdTc",
-    "urls": [
-     {
-      "u": "https://t.co/SjonQGHdTc",
-      "d": "thehackernews.com/expert-insight…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133484930982416569",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-17T08:50:20.000Z",
-    "text": "‼️ PHP admins, get ready to patch TODAY.\n\nPHP has announced a critical security release for Dec 17, between 14:00–14:30 UTC.\n\nAll supported PHP versions are affected. Critical flaws impact non-default or uncommon setups.\n\nWhat you need to know ↓ https://t.co/7dtTpJMhyz https://t.co/UgwHR4yhoB",
-    "urls": [
-     {
-      "u": "https://t.co/7dtTpJMhyz",
-      "d": "thehackernews.com/2026/12/to-me-…"
-     },
-     {
-      "u": "https://t.co/UgwHR4yhoB",
-      "d": "pic.x.com/UgwHR4yhoB"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Critical flaw"
-    ]
-   },
-   {
-    "id": "2133482041815757184",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-17T08:38:51.000Z",
-    "text": "‼️ BREAKING - Hackers are exploiting a critical Barracuda Email Security Gateway flaw (CVE-2026-151754, CVSS 9.2) to gain root access, establish persistence, and erase logs.\n\nNo login required. Patching alone won't clean compromised devices.\n\nFull details ↓ https://t.co/ucvK70gK1d",
-    "urls": [
-     {
-      "u": "https://t.co/ucvK70gK1d",
-      "d": "thehackernews.com/2026/12/hacker…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [
-     "CVE-2026-151754"
-    ],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133480344796188684",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-17T08:32:07.000Z",
-    "text": "⚠️ NEW: A suspected hack-for-hire group, TA393, is targeting government, energy and investment organizations in the UAE and Saudi Arabia.\n\nThe espionage campaign targets Microsoft and Apple credentials — and even Signal private chats.\n\nHow the attacks work ↓ https://t.co/IEkRH691Ve",
-    "urls": [
-     {
-      "u": "https://t.co/IEkRH691Ve",
-      "d": "thehackernews.com/2026/12/suspec…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
    }
   ],
   "digest": {
-   "key": "v1|2134197041420988665,2134198671906312561,2134212139909083354,2134219691736601077,2134227246714179602,2134242350163714469,2134242352487080050,2134271260867609000,2134272551064895891,2134276364031136221,2134303521767870910,2134306511975301570,2134307317537509857,2134309479617376616,2134314061428826331,2134332936618979639,2134363133645103531,2134379310689767856,2134380868164817362,2134406390412120567,2134445385460703511,2134468838397726972,2134489855161770026,2134490040340295945,2134520374411088304,2134526379383193709,2134527459882102789,2134551455483015211",
-   "overview": "Active exploitation of enterprise edge and web-app flaws leads, followed by a patched-but-still-compromised IIS backdoor, several breaches, and risks in virtualization and AI developer tooling.",
+   "key": "v1|2134303521767870910,2134306511975301570,2134307317537509857,2134309479617376616,2134314061428826331,2134332936618979639,2134363133645103531,2134379310689767856,2134380868164817362,2134406390412120567,2134445385460703511,2134468838397726972,2134489855161770026,2134490040340295945,2134520374411088304,2134526379383193709,2134527459882102789,2134551455483015211,2134637996058054966,2134640461209915747,2134642477344690259",
+   "overview": "Active exploitation of several enterprise software flaws leads the picture, followed by a large Konami breach, malware abuse of AI coding tools' GitHub bug reports, and a security-scan-linked Azure outage.",
    "themes": [
     {
-     "title": "Enterprise and web flaws under active exploitation",
-     "summary": "SecurityWeek reports that attacks are exploiting PingIDM flaws, Acronis cPanel backup plugin flaws, and a second Anthropic-found Drupal flaw. Barracuda warns of a third exploited ESG vulnerability since November. Several posts come from one outlet, so this is a single-source picture, but the cluster spans identity, backup, CMS, and email security products.",
+     "title": "Exploited flaws in PingIDM, Acronis and Drupal",
+     "summary": "SecurityWeek reports that critical PingIDM vulnerabilities are being exploited in attacks, and that fresh flaws in Acronis' cPanel backup plugin are also being used. A second Drupal flaw, which the post says was found by Anthropic, is also under attack. The posts name no CVE IDs, so affected versions and patch status need checking against vendor advisories.",
      "posts": [
-      "2134272551064895891",
       "2134363133645103531",
       "2134314061428826331",
       "2134306511975301570"
@@ -13233,45 +11284,38 @@
      "sources": 1
     },
     {
-     "title": "IIS backdoor survives patching of CVE-2026-142748",
-     "summary": "The Hacker News, citing ANY.RUN research, identifies EtherSnake, a backdoor using Ethereum-based C2 infrastructure. It can persist on IIS servers after CVE-2026-142748 is patched, so the post urges defenders to hunt for compromise rather than rely on patching alone.",
+     "title": "Konami breach affects up to 2.24 million accounts",
+     "summary": "BleepinComputer reports a Konami breach that impacts up to 2.24 million accounts, with records dating back to 2003. The post gives no details on the attack vector, data types or disclosure timeline. Only one source covers it in this set.",
      "posts": [
-      "2134197041420988665"
+      "2134307317537509857"
      ],
-     "cves": [
-      "CVE-2026-142748"
-     ],
-     "level": "red",
+     "cves": [],
+     "level": "orange",
      "sources": 1
     },
     {
-     "title": "Breaches exposing credentials and customer data",
-     "summary": "French host alwaysdata confirms an attacker accessed all hosted data for over 30 hours, stealing passwords, API keys, and tokens, so customers should treat stored secrets as compromised. Konami reports a breach affecting up to 2.24 million accounts dating to 2003. 1Password was breached through a fake job interview. The Dutch privacy watchdog reports 500+ breach reports in one week, against about 2,500 for all of 202",
+     "title": "Malware pushed via GitHub bug reports for AI coding tools",
+     "summary": "BleepinComputer, citing Ax Sharma, reports that GitHub bug reports for OpenAI Codex and Claude Code were used to push malware. The post frames this as fixes or reports leading to malicious content. Only one source covers it in this set, so the mechanics are unconfirmed here.",
      "posts": [
-      "2134227246714179602",
-      "2134307317537509857",
-      "2134242352487080050",
-      "2134212139909083354"
-     ],
-     "cves": [],
-     "level": "orange",
-     "sources": 3
-    },
-    {
-     "title": "Virtualization and developer AI tooling risks",
-     "summary": "HostFall is a guest-to-host VM escape chain against QEMU 10.2.1 on Ubuntu 26.04.1 LTS. It chains three previously disclosed flaws and is patched upstream in QEMU 11.x. A critical CVSS 10.0 CI/CD flaw in vLLM's Intel GPU infrastructure is fixed, with no known exploitation. BleepingComputer reports that GitHub bug reports in OpenAI Codex and Claude Code were used to push malware.",
-     "posts": [
-      "2134219691736601077",
-      "2134242350163714469",
       "2134309479617376616"
      ],
      "cves": [],
-     "level": "orange",
-     "sources": 2
+     "level": "green",
+     "sources": 1
+    },
+    {
+     "title": "Microsoft security scan linked to Azure outage",
+     "summary": "SecurityWeek reports that a Microsoft security scan triggered a major Azure outage. The post is brief and gives no scope, duration or root-cause detail. It matters mainly as a reminder that security tooling can cause availability incidents.",
+     "posts": [
+      "2134642477344690259"
+     ],
+     "cves": [],
+     "level": "green",
+     "sources": 1
     }
    ],
-   "based_on": 28,
-   "at": "2026-12-20T07:56:11Z",
+   "based_on": 21,
+   "at": "2026-12-20T14:22:56Z",
    "model": "claude-haiku-5-5"
   }
  },
