@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-20T00:49:43Z",
+ "generated": "2026-12-20T07:56:11Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1861,
  "counts": {
   "red": 34,
-  "orange": 50,
+  "orange": 48,
   "green": 53
  },
  "sources": [
@@ -56,7 +56,7 @@
    "ransomware": 1,
    "epss_high": 15,
    "epss_known": 75,
-   "news": 62
+   "news": 60
   },
   "timeline": [
    {
@@ -373,7 +373,7 @@
    },
    {
     "name": "Exploited in the wild",
-    "n": 2
+    "n": 1
    },
    {
     "name": "Supply chain",
@@ -502,11 +502,6 @@
     "kev": true
    },
    {
-    "cve": "CVE-2026-142383",
-    "n": 1,
-    "kev": true
-   },
-   {
     "cve": "CVE-2026-149556",
     "n": 1,
     "kev": false
@@ -520,12 +515,17 @@
     "cve": "CVE-2026-146833",
     "n": 1,
     "kev": false
+   },
+   {
+    "cve": "CVE-2026-147700",
+    "n": 1,
+    "kev": false
    }
   ],
   "by_source": [
    {
     "name": "The Hacker News",
-    "n": 30
+    "n": 28
    },
    {
     "name": "BleepingComputer",
@@ -709,68 +709,6 @@
    }
   },
   {
-   "id": "CVE-2026-142383",
-   "type": "vuln",
-   "title": "Fortinet FortiWeb Path Traversal Vulnerability",
-   "cve": "CVE-2026-142383",
-   "vendor": "Fortinet",
-   "product": "FortiWeb",
-   "date": "2026-12-16",
-   "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-19",
-   "epss": 0.75921,
-   "cvss": {
-    "score": 9.8,
-    "version": "3.1",
-    "severity": "CRITICAL",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
-    },
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
-    }
-   ],
-   "cwes": [
-    "CWE-22"
-   ],
-   "score": 94,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 76% chance of exploitation in 30 days",
-     "points": 19
-    },
-    {
-     "label": "CVSS 9.8 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    },
-    {
-     "label": "In the news this week",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Web application firewall appliance",
-    "summary": "An unauthenticated attacker can use path traversal in the admin interface to bypass login and perform actions as an administrator. Anyone running this appliance should patch urgently."
-   }
-  },
-  {
    "id": "CVE-2026-123903",
    "type": "vuln",
    "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
@@ -877,6 +815,60 @@
    "ai": {
     "what": "Dashboard tool for monitoring data",
     "summary": "Attackers can redirect users to a malicious site that runs harmful scripts in their browser. With the image renderer plugin, they may also read server resources. Teams using these dashboards should care."
+   }
+  },
+  {
+   "id": "CVE-2026-142383",
+   "type": "vuln",
+   "title": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "cve": "CVE-2026-142383",
+   "vendor": "Fortinet",
+   "product": "FortiWeb",
+   "date": "2026-12-16",
+   "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-19",
+   "epss": 0.75921,
+   "cvss": {
+    "score": 9.8,
+    "version": "3.1",
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
+    }
+   ],
+   "cwes": [
+    "CWE-22"
+   ],
+   "score": 89,
+   "level": "red",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 76% chance of exploitation in 30 days",
+     "points": 19
+    },
+    {
+     "label": "CVSS 9.8 critical severity",
+     "points": 10
+    },
+    {
+     "label": "Added in the last 7 days",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Web application firewall appliance",
+    "summary": "An unauthenticated attacker can use path traversal in the admin interface to bypass login and perform actions as an administrator. Anyone running this appliance should patch urgently."
    }
   },
   {
@@ -4869,88 +4861,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "type": "news",
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "date": "2026-12-17",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [
-    "CVE-2026-142383"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 40,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Mentions exploited CVE-2026-142383",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A newly patched critical path traversal flaw in Fortinet FortiWeb is being actively exploited. Unauthenticated remote attackers can bypass authentication and act as administrators.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-   "type": "news",
-   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "date": "2026-12-17",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
-    }
-   ],
-   "signals": [
-    "Exploited in the wild"
-   ],
-   "actors": [],
-   "score": 40,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Exploited in the wild in the headline",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Attackers are exploiting a critical flaw in Drupal's JSON:API module to expose restricted site data. Only sites with the module installed are affected, and fixed versions are available.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
    "type": "news",
    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
@@ -6959,12 +6869,12 @@
  ],
  "geo": {
   "window_days": 30,
-  "total": 1494,
-  "located": 1327,
+  "total": 1499,
+  "located": 1329,
   "countries": [
    {
     "cc": "US",
-    "n": 561,
+    "n": 558,
     "groups": [
      {
       "name": "n0n",
@@ -6996,7 +6906,7 @@
    },
    {
     "cc": "GB",
-    "n": 126,
+    "n": 125,
     "groups": [
      {
       "name": "n0n",
@@ -7092,11 +7002,11 @@
    },
    {
     "cc": "CH",
-    "n": 43,
+    "n": 47,
     "groups": [
      {
       "name": "ven0m",
-      "n": 19
+      "n": 24
      },
      {
       "name": "bravox",
@@ -7109,15 +7019,15 @@
     ],
     "sectors": [
      {
+      "name": "Transportation",
+      "n": 4
+     },
+     {
       "name": "Energy & Utilities",
       "n": 4
      },
      {
       "name": "Professional Services",
-      "n": 4
-     },
-     {
-      "name": "Manufacturing",
       "n": 4
      }
     ]
@@ -7219,6 +7129,38 @@
     ]
    },
    {
+    "cc": "FR",
+    "n": 26,
+    "groups": [
+     {
+      "name": "alduin",
+      "n": 7
+     },
+     {
+      "name": "n0n",
+      "n": 3
+     },
+     {
+      "name": "qilin",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Other",
+      "n": 5
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 4
+     },
+     {
+      "name": "Manufacturing",
+      "n": 4
+     }
+    ]
+   },
+   {
     "cc": "IN",
     "n": 26,
     "groups": [
@@ -7247,38 +7189,6 @@
      {
       "name": "Other",
       "n": 3
-     }
-    ]
-   },
-   {
-    "cc": "FR",
-    "n": 25,
-    "groups": [
-     {
-      "name": "alduin",
-      "n": 7
-     },
-     {
-      "name": "n0n",
-      "n": 3
-     },
-     {
-      "name": "thegentlemen",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 4
-     },
-     {
-      "name": "Manufacturing",
-      "n": 4
-     },
-     {
-      "name": "Technology",
-      "n": 4
      }
     ]
    },
@@ -7348,7 +7258,7 @@
    },
    {
     "cc": "ES",
-    "n": 18,
+    "n": 19,
     "groups": [
      {
       "name": "qilin",
@@ -7373,14 +7283,14 @@
       "n": 3
      },
      {
-      "name": "Agriculture and Food Production",
+      "name": "Hospitality",
       "n": 2
      }
     ]
    },
    {
     "cc": "JP",
-    "n": 16,
+    "n": 15,
     "groups": [
      {
       "name": "incransom",
@@ -7401,11 +7311,11 @@
       "n": 6
      },
      {
-      "name": "Other",
-      "n": 3
+      "name": "Professional Services",
+      "n": 2
      },
      {
-      "name": "Professional Services",
+      "name": "Healthcare",
       "n": 2
      }
     ]
@@ -7531,38 +7441,6 @@
     ]
    },
    {
-    "cc": "CO",
-    "n": 9,
-    "groups": [
-     {
-      "name": "qilin",
-      "n": 2
-     },
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "whitearmor",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 3
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 1
-     },
-     {
-      "name": "Professional Services",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "MY",
     "n": 9,
     "groups": [
@@ -7655,6 +7533,38 @@
      {
       "name": "Manufacturing",
       "n": 2
+     }
+    ]
+   },
+   {
+    "cc": "CO",
+    "n": 8,
+    "groups": [
+     {
+      "name": "qilin",
+      "n": 2
+     },
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "memory hole",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 2
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 1
+     },
+     {
+      "name": "Professional Services",
+      "n": 1
      }
     ]
    },
@@ -8343,6 +8253,26 @@
     ]
    },
    {
+    "cc": "JO",
+    "n": 3,
+    "groups": [
+     {
+      "name": "sanguis",
+      "n": 3
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 2
+     },
+     {
+      "name": "Financial Services",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "PL",
     "n": 3,
     "groups": [
@@ -8447,6 +8377,22 @@
     ]
    },
    {
+    "cc": "BH",
+    "n": 2,
+    "groups": [
+     {
+      "name": "sanguis",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 2
+     }
+    ]
+   },
+   {
     "cc": "CY",
     "n": 2,
     "groups": [
@@ -8531,26 +8477,6 @@
      {
       "name": "Technology",
       "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "JO",
-    "n": 2,
-    "groups": [
-     {
-      "name": "sanguis",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 1
-     },
-     {
-      "name": "Financial Services",
-      "n": 1
      }
     ]
    },
@@ -8708,22 +8634,6 @@
      }
     ],
     "sectors": []
-   },
-   {
-    "cc": "BH",
-    "n": 1,
-    "groups": [
-     {
-      "name": "sanguis",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 1
-     }
-    ]
    },
    {
     "cc": "BJ",
@@ -9126,7 +9036,7 @@
    },
    {
     "name": "qilin",
-    "n": 91,
+    "n": 92,
     "last": "2026-12-19",
     "sectors": [
      {
@@ -9134,12 +9044,12 @@
       "n": 17
      },
      {
-      "name": "Manufacturing",
+      "name": "Other",
       "n": 15
      },
      {
-      "name": "Other",
-      "n": 14
+      "name": "Manufacturing",
+      "n": 15
      }
     ],
     "countries": [
@@ -9255,7 +9165,7 @@
    },
    {
     "name": "incransom",
-    "n": 39,
+    "n": 38,
     "last": "2026-12-18",
     "sectors": [
      {
@@ -9274,7 +9184,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 24
+      "n": 23
      },
      {
       "cc": "CA",
@@ -9531,6 +9441,35 @@
     "origin": ""
    },
    {
+    "name": "ven0m",
+    "n": 25,
+    "last": "2026-12-19",
+    "sectors": [
+     {
+      "name": "Other",
+      "n": 3
+     },
+     {
+      "name": "Transportation",
+      "n": 3
+     },
+     {
+      "name": "Technology",
+      "n": 2
+     }
+    ],
+    "countries": [
+     {
+      "cc": "CH",
+      "n": 24
+     },
+     {
+      "cc": "SG",
+      "n": 1
+     }
+    ]
+   },
+   {
     "name": "akira",
     "n": 22,
     "last": "2026-12-14",
@@ -9693,6 +9632,47 @@
     "origin": ""
    },
    {
+    "name": "emperador",
+    "n": 20,
+    "last": "2026-12-19",
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 7
+     },
+     {
+      "name": "Technology",
+      "n": 4
+     },
+     {
+      "name": "Financial Services",
+      "n": 4
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 11
+     },
+     {
+      "cc": "IT",
+      "n": 5
+     },
+     {
+      "cc": "SG",
+      "n": 1
+     },
+     {
+      "cc": "CY",
+      "n": 1
+     },
+     {
+      "cc": "CH",
+      "n": 1
+     }
+    ]
+   },
+   {
     "name": "everest",
     "n": 20,
     "last": "2026-12-11",
@@ -9772,76 +9752,6 @@
      },
      {
       "cc": "MX",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "name": "ven0m",
-    "n": 20,
-    "last": "2026-12-19",
-    "sectors": [
-     {
-      "name": "Hospitality",
-      "n": 2
-     },
-     {
-      "name": "Transportation",
-      "n": 2
-     },
-     {
-      "name": "Other",
-      "n": 2
-     }
-    ],
-    "countries": [
-     {
-      "cc": "CH",
-      "n": 19
-     },
-     {
-      "cc": "SG",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "name": "emperador",
-    "n": 19,
-    "last": "2026-12-17",
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 7
-     },
-     {
-      "name": "Financial Services",
-      "n": 4
-     },
-     {
-      "name": "Transportation",
-      "n": 4
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 11
-     },
-     {
-      "cc": "IT",
-      "n": 5
-     },
-     {
-      "cc": "SG",
-      "n": 1
-     },
-     {
-      "cc": "CY",
-      "n": 1
-     },
-     {
-      "cc": "CH",
       "n": 1
      }
     ]
@@ -9954,36 +9864,84 @@
     ]
    },
    {
-    "name": "gorgona",
-    "n": 16,
-    "last": "2026-12-17",
+    "name": "sanguis",
+    "n": 17,
+    "last": "2026-12-19",
     "sectors": [
      {
-      "name": "Technology",
+      "name": "Healthcare",
+      "n": 5
+     },
+     {
+      "name": "Other",
+      "n": 4
+     },
+     {
+      "name": "Financial Services",
       "n": 3
-     },
-     {
-      "name": "Agriculture and Food Production",
-      "n": 2
-     },
-     {
-      "name": "Hospitality",
-      "n": 2
      }
     ],
     "countries": [
      {
-      "cc": "RU",
-      "n": 13
+      "cc": "AE",
+      "n": 3
      },
      {
-      "cc": "MX",
+      "cc": "JO",
+      "n": 3
+     },
+     {
+      "cc": "BH",
+      "n": 2
+     },
+     {
+      "cc": "ES",
+      "n": 1
+     },
+     {
+      "cc": "KW",
       "n": 1
      }
     ]
    }
   ],
   "recent": [
+   {
+    "d": "2026-12-19",
+    "cc": "US",
+    "g": "shiba",
+    "s": "Manufacturing"
+   },
+   {
+    "d": "2026-12-19",
+    "cc": "CH",
+    "g": "ven0m",
+    "s": "Other"
+   },
+   {
+    "d": "2026-12-19",
+    "cc": "CH",
+    "g": "ven0m",
+    "s": "Transportation"
+   },
+   {
+    "d": "2026-12-19",
+    "cc": "CH",
+    "g": "ven0m",
+    "s": "Technology"
+   },
+   {
+    "d": "2026-12-19",
+    "cc": "CH",
+    "g": "ven0m",
+    "s": "Government & Defense"
+   },
+   {
+    "d": "2026-12-19",
+    "cc": "CH",
+    "g": "ven0m",
+    "s": "Government & Defense"
+   },
    {
     "d": "2026-12-19",
     "cc": "CH",
@@ -9995,6 +9953,12 @@
     "cc": "",
     "g": "sub-rosa",
     "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-19",
+    "cc": "",
+    "g": "emperador",
+    "s": "Technology"
    },
    {
     "d": "2026-12-19",
@@ -10022,6 +9986,12 @@
    },
    {
     "d": "2026-12-19",
+    "cc": "",
+    "g": "sanguis",
+    "s": ""
+   },
+   {
+    "d": "2026-12-19",
     "cc": "AU",
     "g": "endzone",
     "s": "Professional Services"
@@ -10031,6 +10001,12 @@
     "cc": "PH",
     "g": "endzone",
     "s": "Financial Services"
+   },
+   {
+    "d": "2026-12-19",
+    "cc": "FR",
+    "g": "qilin",
+    "s": "Other"
    },
    {
     "d": "2026-12-19",
@@ -10112,6 +10088,12 @@
    },
    {
     "d": "2026-12-18",
+    "cc": "",
+    "g": "sanguis",
+    "s": "Other"
+   },
+   {
+    "d": "2026-12-18",
     "cc": "US",
     "g": "medusalocker",
     "s": "Financial Services"
@@ -10163,72 +10145,12 @@
     "cc": "BR",
     "g": "medusalocker",
     "s": "Retail & E-Commerce"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "",
-    "g": "medusalocker",
-    "s": ""
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "ES",
-    "g": "hyflock",
-    "s": "Government & Defense"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "",
-    "g": "sub-rosa",
-    "s": "Professional Services"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "PH",
-    "g": "soulgroup",
-    "s": "Manufacturing"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "BR",
-    "g": "medusalocker",
-    "s": "Manufacturing"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "",
-    "g": "medusalocker",
-    "s": "Government & Defense"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "GB",
-    "g": "metaencryptor",
-    "s": "Professional Services"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "US",
-    "g": "metaencryptor",
-    "s": "Education"
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "MX",
-    "g": "metaencryptor",
-    "s": ""
-   },
-   {
-    "d": "2026-12-18",
-    "cc": "PL",
-    "g": "alduin",
-    "s": "Hospitality"
    }
   ],
   "days": [
    {
     "date": "2026-11-20",
-    "n": 30
+    "n": 21
    },
    {
     "date": "2026-11-21",
@@ -10316,7 +10238,7 @@
    },
    {
     "date": "2026-12-12",
-    "n": 47
+    "n": 50
    },
    {
     "date": "2026-12-13",
@@ -10336,15 +10258,15 @@
    },
    {
     "date": "2026-12-17",
-    "n": 38
+    "n": 39
    },
    {
     "date": "2026-12-18",
-    "n": 30
+    "n": 31
    },
    {
     "date": "2026-12-19",
-    "n": 10
+    "n": 19
    },
    {
     "date": "2026-12-20",
@@ -10500,45 +10422,45 @@
    "209811713": "2134242350163714469",
    "50026664": "2134309479617376616",
    "1290332482374598658": "2133947946580500936",
-   "41258937": "2134363133645103531",
+   "41258937": "2134468838397726972",
    "4487645412": "2134057378513383670",
    "54316357": "2133502563500581066",
    "935278274845974528": "2134332936618979639",
    "217462908": "2133002832181621042",
-   "1158139840866791424": "2134445385460703511",
+   "1158139840866791424": "2134527459882102789",
    "702994808181170176": "2133986812083511465",
    "1324374317484793856": "2133575404749238580",
    "6821102": "2133760677546446987",
    "964227358218649600": "2134303521767870910",
    "24683268": "2130733859905867914",
-   "1540951016": "2134174088801464480",
+   "1540951016": "2134551455483015211",
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2026-12-20T00:49:43.893614+00:00",
-   "bleepincomputer": "2026-12-20T00:49:43.893614+00:00",
-   "therecord_media": "2026-12-20T00:49:43.893614+00:00",
-   "securityweek": "2026-12-20T00:49:43.893614+00:00",
-   "unit42_intel": "2026-12-20T00:49:43.893614+00:00",
-   "esetresearch": "2026-12-20T00:49:43.893614+00:00",
-   "ciscotalos": "2026-12-20T00:49:43.893614+00:00",
-   "googlecloudsec": "2026-12-20T00:49:43.893614+00:00",
-   "msftsecintel": "2026-12-20T00:49:43.893614+00:00",
-   "vxunderground": "2026-12-20T00:49:43.893614+00:00",
-   "projectzerobugs": "2026-12-20T00:49:43.893614+00:00",
-   "thezdi": "2026-12-20T00:49:43.893614+00:00",
-   "watchtowrcyber": "2026-12-20T00:49:43.893614+00:00",
-   "sans_isc": "2026-12-20T00:49:43.893614+00:00",
-   "cisagov": "2026-12-20T00:49:43.893614+00:00",
-   "enisa_eu": "2026-12-20T00:49:43.893614+00:00",
-   "cert_eu": "2026-12-20T00:49:43.893614+00:00",
-   "shadowserver": "2026-12-20T00:49:43.893614+00:00",
-   "gossithedog": "2026-12-20T00:49:43.893614+00:00",
-   "malwaretechblog": "2026-12-20T00:49:43.893614+00:00"
+   "thehackersnews": "2026-12-20T07:56:11.295383+00:00",
+   "bleepincomputer": "2026-12-20T07:56:11.295383+00:00",
+   "therecord_media": "2026-12-20T07:56:11.295383+00:00",
+   "securityweek": "2026-12-20T07:56:11.295383+00:00",
+   "unit42_intel": "2026-12-20T07:56:11.295383+00:00",
+   "esetresearch": "2026-12-20T07:56:11.295383+00:00",
+   "ciscotalos": "2026-12-20T07:56:11.295383+00:00",
+   "googlecloudsec": "2026-12-20T07:56:11.295383+00:00",
+   "msftsecintel": "2026-12-20T07:56:11.295383+00:00",
+   "vxunderground": "2026-12-20T07:56:11.295383+00:00",
+   "projectzerobugs": "2026-12-20T07:56:11.295383+00:00",
+   "thezdi": "2026-12-20T07:56:11.295383+00:00",
+   "watchtowrcyber": "2026-12-20T07:56:11.295383+00:00",
+   "sans_isc": "2026-12-20T07:56:11.295383+00:00",
+   "cisagov": "2026-12-20T07:56:11.295383+00:00",
+   "enisa_eu": "2026-12-20T07:56:11.295383+00:00",
+   "cert_eu": "2026-12-20T07:56:11.295383+00:00",
+   "shadowserver": "2026-12-20T07:56:11.295383+00:00",
+   "gossithedog": "2026-12-20T07:56:11.295383+00:00",
+   "malwaretechblog": "2026-12-20T07:56:11.295383+00:00"
   },
   "budget": {
    "day": "2026-12-20",
-   "used": 2
+   "used": 9
   },
   "accounts": [
    {
@@ -10624,6 +10546,131 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2134551455483015211",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-20T07:28:19.000Z",
+    "text": "You may have lost money in the stock market, but have you ever been so underwater on your investments that you log on to LinkedIn to endorse zoophilia? https://t.co/PnaqFoHY37",
+    "urls": [
+     {
+      "u": "https://t.co/PnaqFoHY37",
+      "d": "pic.x.com/PnaqFoHY37"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2134527459882102789",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-20T05:52:58.000Z",
+    "text": "It's actually cringe I wrote all of this on the malware Twitter thing. I know 99% of you don't give a fuck about what I have to say about having children.\n\nBut ... I don't know, bro. I gotta say it. It's been such an incredible experience.\n\nOkay bye bye I love you",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2134526379383193709",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-20T05:48:41.000Z",
+    "text": "Long night time schizo rant while I'm next to my sleep toddler. I don't expect anyone to read it all, or care, but I want to say it.\n\nHaving children is a very silly experience. It makes your brain feel funny things and it illustrates how whimsical human emotions are.\n\nI miss my child free life. It was easy. My wife and I could do whatever we wanted. We had nfinite free time. It was calm. It was awesome.\n\nHowever, I do not regret my son at all. It is possible for silly human brain to simultaneously mourn loss of something but want something else.\n\nThe love I feel for my son is incomprehensible. It cannot be described.\n\nIf there were ever a scenario where I had to choose either my life, or my sons, I would sacrifice myself immediately with zero hesitation. His life is infinitely more important and valuable than mine.\n\nIf my son was in a dire situation and needed money, I would gladly give him every penny I had. My sons happiness, security, and livelihood is infinitely more important than mine.\n\nWhenever he cries, or feels hurt, I wish there was a way I could absorb the pain from his body into mine. I would gladly endure any pain, heartache, or suffering, on behalf of my son so he could live life comfortably and care free.\n\nI have never in my entire existence felt this way about anyone or anything else.\n\nThere is something you cannot experience until you've had a child. Having a child, and bonding with it, rewires your brain and you will begin to feel things you didn't even know you could feel. Having a child is like being able to see a color someone else cannot. How could you even possibly fathom a color your brain is fundamentally incapable of understanding?\n\nIf you don't want kids, that's fine. People will say \"oHH wHAt aBoUt wHeN yoUrE oLdEr\", but if you don't want children, and you're okay accepting the possibility of dying alone (that's not me dissing people who don't want kids) then that is fine. Live your life how you want.\n\nBut I would highly recommend having a child. It will be extraordinary difficult. It will test your patience. You will be tired. You will spend a ton of money. You will constantly be worried about their safety or health. But, the love you will feel, the compassion you will experience, the joy you will experience when they experience joy, will make everything else feel microscopic.\n\nHaving a child puts a lot into perspective. You became aware of the fragility of life and your own mortality. They begin experiencing things you remember experiencing and you are suddenly teleported back to your child hood. In an odd way, it is rejuvenating. Things seem magical again.\n\nMy wife and I didn't give a fuck about Christmas, but now we spend a considerable amount of time, energy, and money, ensuring our son can have a truly special Christmas. His happiness from a Christmas tree, or something as simple as blocks he can stack up, makes you feel so fulfilled. This tiny little human being feels joy, safety, love, comfort, and he doesn't have a care in the world because we can provide this to him, our beautiful baby boy.\n\nI could rant about this for forever.\n\nHim rolling over for the first time, him crawling for the first time, him walking for the first time.\n\nThe first time he saw a tree. The first time he saw rain. The first time he saw snow. The first time he had candy. The first time he went trick or treating. The first time he saw fireworks. The first time he recognized his reflection in a mirror. The first time he touched a bunny rabbit. The first time he spoke his first words. The first time he touched grass. The first time he played in the dirt. The first time he played in the pool. The first time he played with a balloon. The first time he heard thunder. The first time he had soda.\n\nImagine not ever experiencing these things. My wife and I had the opportunity and privilege to allow someone else to experience them. It allows us to re experience joy over simple things.\n\nI don't know, dawg. It's so fucking cool and badass.",
+    "urls": [
+     {
+      "u": "https://t.co/Wwgvtr5hcB",
+      "d": "x.com/favwontmiss/st…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2134520374411088304",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-20T05:24:49.000Z",
+    "text": "Some insights and advice that hopefully will help people looking to break into the tech industry.\n\nFor as long as I've been in tech (over a decade), the industry has had a huge 'no man's land' that exists between the most proficient you can get with degrees/certs, and the lowest level companies are willing to hire up.\n\nTypically, the norm sits around mid-senior level, which means you end up in a catch-22 of you need a job to reach mid-senior level, but no company is willing to hire below mid-senior level, so you can't get a job.\n\nThere are a couple of roles here and there. Unpaid internships, etc. But honestly, for as long as I've known, the tech industry has been absolutely bleak for anyone starting out. \n\nThe best I ever saw it be was the covid over-hiring frenzy, but then they just laid everyone off a couple months/years later. It's very unfortunate. Most companies would rather just hire seniors than spend the money to train juniors, which will come back to bite them sooner or later.\n\nAnother major issue is the tech economy is highly sensitive to economic conditions, especially high interest rates. Right now it's the worst I've personally seen. We're on like year 4 of mass layoffs.\n\nRight now, there's thousands of tech people out of work and desperately seeking roles. Which mean the few companies that are hiring can just take a senior or even principal level candidates, and offer them well below market pay, because they'd rather than than be unemployed.\n\nSo you're basically competing with senior and principal level engineers willing to take mid-level pay. The last job posting for a tech role that I was privy to got 500 applicants in a single day.\n\nSo you have an existing problem of the no man's land between \"I have all my certs/degrees and some projects\" and \"I have senior level work experience\". This is massively exacerbated by current economic conditions, and a completely unnecessary amount of layoffs.\n\nI don't think it will last forever, and there's some things you can do in the meantime to better position yourself for when the industry bounces back, or if you land an interview in the near future.\n\n1. Try to find some ways to upskill without a job, and make sure these are documented publicly. You want some sort of portfolio you can attach to your application to show you have practical work experience, even if you've never actually formally worked in tech. \n\nA research blog, a github, social media posts, internships, help your friend or family's small business with some tech setup, genuinely anything and everything you can think of that fits a \"work experience\" shaped box. The more the better.\n\n2. Networking. When the industry gets tough, you basically have to know someone on the inside to have a good chance of even making it to the interview stage. And even then, right now, it's still not guaranteed.\n\nAnd by this I don't mean cold calling/DM'ing or aggressively persuing people, I mean just getting to know people normally like how you would as a friend. Interacting with people on Twitter, LinkedIn, and similar platforms is great for this.\n\nPosting research/projects online, even via social media, is a great way to get in front of the right people. There's a lot of tech leads who scout social media and random blogs for talent. They're a good way to bypass job-application hell. In many cases they can fast-track you straight to an interview, or even all the way to a formal job offer.\n\nThis is how I personally got my first 20 or so job offers. A combination of maintaining a public portfolio + just chatting with other tech people on Twitter. They weren't joke roles either. I was getting $100 - $120k  offers despite no degrees or certs at all ($143 - 170k adjusted for inflation).\n\n3. Don't over-emphasize certification or degrees. While people will swear up and down you need degree and certs, you absolutely don't, and putting too much emphasis on them can take away from showcasing your practical experience.\n\nI personally don't even read the qualifications section of candidates resumes. I go straight to trying to infer their real-world experience. Try experimenting with your resume. Make one tailored towards qualifications and another tailored towards projects/research, and see which one performs better.\n\nI actually got a formal job offer at GCHQ with a resume that was just links to blog posts I wrote, and a brief summary of each article and why they should care (though, bear in mind this was before the layoff apocalypse, the bar is a lot higher now, but showcasing practical experience really does work).\n\n4. Stay far away from the \"why are clueless people being hired and I'm not\" line of thinking. It'll send you into a tailspin and It's also a massive red flag to hiring managers. Focus on your strengths and upskilling, don't focus on other people's weakness (even if they 100% deserve it). That a late-career \"idgaf anymore\" move. Doing it early on in your career will hurt your prospect.\n\n5. Understand that really it is 90% the economy / industry being a dumpster fire right now, and not you. Things will get better, but you have to keep positive and keep trying. The more positive you are, even when everything sucks, the easier networking and portfolio building will be.\n\n7. If you can, take jobs that are adjacent to you area of interest, but still look like career experience on paper. Most employers can't tell the difference between actual experience and \"worked for friend's dad's law office fixing the printer\". Don't commit lie or commit fraud, but do use everything at your disposal.\n\nMost people embellish their career experience (some to the level of outright fraud), so you need to find the right balance between being competing with them, while also not lying, or ending up in an interview where the interviewer can see you're way out of your depth. \n\nBest of luck to everyone job hunting, and I hope the industry gets its act together soon.",
+    "urls": [
+     {
+      "u": "https://t.co/HxZxd6ygQ1",
+      "d": "x.com/DISSOLVED__GIR…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2134490040340295945",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-20T03:24:17.000Z",
+    "text": "I hate giving things promotions or shout outs, but I swear on my life this thing was badass and wasn't a bitch about goop. It was beautiful. It was like Jesus was bonking goop with me",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2134489855161770026",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-20T03:23:33.000Z",
+    "text": "Bro, my buddy hits me up and he tells me he's doing some kind of AI start up thingy for cybersecurity and goop and stuff.\n\nI don't understand any of it because I'm not an AI nerd, I'm just a malware guy.\n\nAnyway, he asks me to test out his AI thingie. I share my screen, show him how I use AI with IDA. His AI thingie was DeepSeek 12 something something abliterated and some other bullshit\n\nDawg, fuck OpenAI, fuck Anthropic, I don't know what the fuck my guy hooked me up with, but this was MEGA ULTRA FUCK OFF 9000 cooking.\n\nThis fucking thing was RIPPING. It wasn't super fast like Chatguy or Claude, but bro, this thing was so fucking badass. I was getting gassed up shadow boxing in my whitey tighties.\n\nI can also assert with HIGH confidence this thing wasn't wrong either. This thing knew exactly what the fuck it was talking about.\n\nI'm so gassed up bro, when I get a chance tomorrow or Monday I swear to God I'm using this shit\n\nI don't want to sound like a shill, I don't shill shit, but bro, if you're a nerd who needs AI that isn't a bitch, when or if my buddy launches this shit, you gotta try it bro, it was fucking badass.\n\nAnyway, I've never been so happy about an AI thingie. This thing was awesome bro.",
+    "urls": [
+     {
+      "u": "https://t.co/YLdvuc3id6",
+      "d": "pic.x.com/YLdvuc3id6"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2134468838397726972",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-20T02:00:02.000Z",
+    "text": "Russian Jailed in US for Role in #ICS Hacking Spree https://t.co/FO2RXekoY1",
+    "urls": [
+     {
+      "u": "https://t.co/FO2RXekoY1",
+      "d": "securityweek.com/russian-jailed…"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "ICS"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2134445385460703511",
     "uid": "1158139840866791424",
@@ -13166,324 +13213,28 @@
     "cves": [],
     "kev": [],
     "signals": []
-   },
-   {
-    "id": "2133467864833347699",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-17T07:42:31.000Z",
-    "text": "Anyone know what the insanely bright light hovering off the coast of LA is? It's visible on webcams from Redondo to Santa Monica. \n\nThe level of light it's giving off is insane. I've night surfed the beach in that last pic and the brightest full moon I've seen was 10% as bright https://t.co/5hvn6NVDDr",
-    "urls": [
-     {
-      "u": "https://t.co/5hvn6NVDDr",
-      "d": "pic.x.com/5hvn6NVDDr"
-     },
-     {
-      "u": "https://t.co/5hvn6NVDDr",
-      "d": "pic.x.com/5hvn6NVDDr"
-     },
-     {
-      "u": "https://t.co/5hvn6NVDDr",
-      "d": "pic.x.com/5hvn6NVDDr"
-     },
-     {
-      "u": "https://t.co/5hvn6NVDDr",
-      "d": "pic.x.com/5hvn6NVDDr"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133435660623393052",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-17T05:34:33.000Z",
-    "text": "Irregular Bags $200 Million at $1.5 Billion Valuation https://t.co/pOiB5XaD9C",
-    "urls": [
-     {
-      "u": "https://t.co/pOiB5XaD9C",
-      "d": "securityweek.com/irregular-bags…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133435303641948191",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-17T05:33:08.000Z",
-    "text": "🚨 Hackers are exploiting a critical Fortinet FortiWeb flaw (CVSS 9.8) to plant admin backdoors that survive security patches.\n\nAttackers have already stolen credentials and breached an internal application.\n\nPatching alone won't remove the backdoors.\n\nFull details ↓ https://t.co/ARJxpMhJ7a",
-    "urls": [
-     {
-      "u": "https://t.co/ARJxpMhJ7a",
-      "d": "thehackernews.com/2026/12/hacker…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2133419418986430658",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-17T04:30:01.000Z",
-    "text": "Trend Micro Hacked via NemesIIS Vulnerability https://t.co/eW3exts4vn",
-    "urls": [
-     {
-      "u": "https://t.co/eW3exts4vn",
-      "d": "securityweek.com/trend-micro-ha…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133419136130646486",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-17T04:28:53.000Z",
-    "text": "I phrased my question poorly. I didn't anticipate so many replies. I appreciate everyone's responses.\n\nMy question more or less was aimed toward asking about the quality of local AI models. My comparison to OpenAI and Anthropic is indicative of this, but I was sitting in my underwear eating left over pasta, I just kind of free flowed my thoughts into my phone.\n\nI have a small brain.\n\nTo answer some other observations people made: yes, I do use AI but I do not use it to fully automate things I'm doing... Because I enjoy what I'm doing.",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133411872028410035",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-17T04:00:01.000Z",
-    "text": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents https://t.co/UjOisBQCzb",
-    "urls": [
-     {
-      "u": "https://t.co/UjOisBQCzb",
-      "d": "securityweek.com/cyberattack-wa…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133401799449346166",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-17T03:20:00.000Z",
-    "text": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks https://t.co/O7oL9SXlsK",
-    "urls": [
-     {
-      "u": "https://t.co/O7oL9SXlsK",
-      "d": "securityweek.com/max-severity-s…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Exploited in the wild"
-    ]
-   },
-   {
-    "id": "2133395786247680228",
-    "uid": "6821102",
-    "cat": "Vulnerabilities",
-    "at": "2026-12-17T02:56:06.000Z",
-    "text": "Cisco ASA/FTD Exploited VPN RCE; BSI Keenadu Android Warnings; Oracle24Shell XDB RCE (Dec 17 2026)\n https://t.co/jRKBfDmbik https://t.co/cac9V5zcJ2",
-    "urls": [
-     {
-      "u": "https://t.co/jRKBfDmbik",
-      "d": "isc.sans.edu/podcastdetail/…"
-     },
-     {
-      "u": "https://t.co/cac9V5zcJ2",
-      "d": "pic.x.com/cac9V5zcJ2"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133392716755087822",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-17T02:43:54.000Z",
-    "text": "/me raises hand\n\nHi, hello. I have a really dumb nooby question.\n\nIs possible for me to make my own AI thingie without relying on Anthropic or OpenAI? Like, can I just get a good beep boop machine and download stuff and have my own thingie?\n\nAlso, how do people use AI stuff without burning tons of monies? Don't agent thingies require tons of monies?\n\nMy AI tool usage is literally just a shrimple chat and it's $20/month",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133377558976647623",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-17T01:43:40.000Z",
-    "text": "Koofr’s 1TB lifetime cloud plan drops to $149.99 with a code\nhttps://t.co/n7EwJ1w8a0\n\nhttps://t.co/n7EwJ1w8a0",
-    "urls": [
-     {
-      "u": "https://t.co/n7EwJ1w8a0",
-      "d": "bleepingcomputer.com/offer/deals/ko…"
-     },
-     {
-      "u": "https://t.co/n7EwJ1w8a0",
-      "d": "bleepingcomputer.com/offer/deals/ko…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133375342161051826",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-17T01:34:52.000Z",
-    "text": "US Justice Department confirms cyberattack amid AI hacking wave\nhttps://t.co/ewdXaQpk0e\n\nhttps://t.co/ewdXaQpk0e",
-    "urls": [
-     {
-      "u": "https://t.co/ewdXaQpk0e",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/ewdXaQpk0e",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133374368554340448",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-17T01:31:00.000Z",
-    "text": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day https://t.co/VK8TSrVeqw",
-    "urls": [
-     {
-      "u": "https://t.co/VK8TSrVeqw",
-      "d": "securityweek.com/cisa-urges-imm…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Zero-day"
-    ]
-   },
-   {
-    "id": "2133370342177407382",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-17T01:15:00.000Z",
-    "text": "The web browser has become a major attack surface, with threats like ClickFix, session hijacking, and OAuth abuse.\n\nJoin our webinar with Nord Security to learn what traditional security defenses are missing.\n\n📅 January 14 | 12 PM ET\n🎯 Register: https://t.co/SO6ppG0qQp\n#webinar #webbrowser #cybersecurity",
-    "urls": [
-     {
-      "u": "https://t.co/SO6ppG0qQp",
-      "d": "bleepingcomputer.com/rd/109/"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "cybersecurity",
-     "webbrowser",
-     "webinar"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133369869299220762",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-17T01:13:07.000Z",
-    "text": "Update: made it to stage two but ran into more issues. \n\nI calculated how much weight I'd need to counteract the maximum potential lift generated during a storm, if I installed the solar panels at the optimal angle.\n\nLooks like my optional are either laying them flat to avoid lifr, or just yolo'ing it and losing my deposit by bolting them into the wall.\n\nEither way, gonna figure out power redundancy some way or another.",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
    }
   ],
   "digest": {
-   "key": "v1|2134110022078796011,2134110431333753241,2134121668792733981,2134129097626235058,2134173321902030992,2134174088801464480,2134197041420988665,2134198671906312561,2134212139909083354,2134219691736601077,2134227246714179602,2134242350163714469,2134242352487080050,2134271260867609000,2134272551064895891,2134276364031136221,2134303521767870910,2134306511975301570,2134307317537509857,2134309479617376616,2134314061428826331,2134332936618979639,2134363133645103531,2134379310689767856,2134380868164817362,2134406390412120567,2134445385460703511",
-   "overview": "Exploited flaws in edge appliances, web platforms and a patched IIS component dominate, alongside several large breaches and new virtualization and AI-tooling risks.",
+   "key": "v1|2134197041420988665,2134198671906312561,2134212139909083354,2134219691736601077,2134227246714179602,2134242350163714469,2134242352487080050,2134271260867609000,2134272551064895891,2134276364031136221,2134303521767870910,2134306511975301570,2134307317537509857,2134309479617376616,2134314061428826331,2134332936618979639,2134363133645103531,2134379310689767856,2134380868164817362,2134406390412120567,2134445385460703511,2134468838397726972,2134489855161770026,2134490040340295945,2134520374411088304,2134526379383193709,2134527459882102789,2134551455483015211",
+   "overview": "Active exploitation of enterprise edge and web-app flaws leads, followed by a patched-but-still-compromised IIS backdoor, several breaches, and risks in virtualization and AI developer tooling.",
    "themes": [
     {
-     "title": "Exploited edge, SSO and backup appliance flaws",
-     "summary": "SecurityWeek reports attacks exploiting PingIDM vulnerabilities, a third exploited Barracuda ESG vulnerability since November, and a SonicWall SMA 1000 flaw fixed after suspected attacks. Together they point to continued targeting of internet-facing enterprise appliances and identity systems.",
+     "title": "Enterprise and web flaws under active exploitation",
+     "summary": "SecurityWeek reports that attacks are exploiting PingIDM flaws, Acronis cPanel backup plugin flaws, and a second Anthropic-found Drupal flaw. Barracuda warns of a third exploited ESG vulnerability since November. Several posts come from one outlet, so this is a single-source picture, but the cluster spans identity, backup, CMS, and email security products.",
      "posts": [
       "2134272551064895891",
-      "2134129097626235058",
-      "2134363133645103531"
+      "2134363133645103531",
+      "2134314061428826331",
+      "2134306511975301570"
      ],
      "cves": [],
      "level": "red",
      "sources": 1
     },
     {
-     "title": "Attacks on Drupal, cPanel plugin and hosting",
-     "summary": "A second Drupal flaw found by Anthropic is reported under attack, and SecurityWeek says flaws in the Acronis cPanel backup plugin are being exploited. BleepingComputer and The Hacker News report that French host alwaysdata confirmed an attack in which an intruder accessed all hosted data for over 30 hours, so customers should treat stored secrets as compromised.",
-     "posts": [
-      "2134306511975301570",
-      "2134314061428826331",
-      "2134227246714179602"
-     ],
-     "cves": [],
-     "level": "red",
-     "sources": 2
-    },
-    {
-     "title": "Patched IIS flaw may leave hidden backdoor",
-     "summary": "The Hacker News, citing ANY.RUN, describes EtherSnake, a backdoor with Ethereum-based C2 that can persist after CVE-2026-142748 is patched on IIS servers. The post advises hunting for compromise, not just patching.",
+     "title": "IIS backdoor survives patching of CVE-2026-142748",
+     "summary": "The Hacker News, citing ANY.RUN research, identifies EtherSnake, a backdoor using Ethereum-based C2 infrastructure. It can persist on IIS servers after CVE-2026-142748 is patched, so the post urges defenders to hunt for compromise rather than rely on patching alone.",
      "posts": [
       "2134197041420988665"
      ],
@@ -13494,9 +13245,10 @@
      "sources": 1
     },
     {
-     "title": "Large breaches and surge in breach reports",
-     "summary": "BleepingComputer reports the Konami breach affects up to 2.24 million accounts dating back to 2003. SecurityWeek says a fake job interview led to a 1Password data breach. The Hacker News reports Dutch regulator data showing 500+ breach reports in one week, which it links to AI-accelerated attacks.",
+     "title": "Breaches exposing credentials and customer data",
+     "summary": "French host alwaysdata confirms an attacker accessed all hosted data for over 30 hours, stealing passwords, API keys, and tokens, so customers should treat stored secrets as compromised. Konami reports a breach affecting up to 2.24 million accounts dating to 2003. 1Password was breached through a fake job interview. The Dutch privacy watchdog reports 500+ breach reports in one week, against about 2,500 for all of 202",
      "posts": [
+      "2134227246714179602",
       "2134307317537509857",
       "2134242352487080050",
       "2134212139909083354"
@@ -13506,8 +13258,8 @@
      "sources": 3
     },
     {
-     "title": "Virtualization escape and AI tooling risks",
-     "summary": "The Hacker News describes HostFall, a guest-to-host QEMU VM escape chaining three disclosed flaws, patched in QEMU 11.x. It also reports a CVSS 10.0 CI/CD flaw in vLLM's Intel GPU infrastructure that is fixed with no known exploitation. BleepingComputer reports GitHub comments in OpenAI Codex and Claude Code bug reports used to push malware.",
+     "title": "Virtualization and developer AI tooling risks",
+     "summary": "HostFall is a guest-to-host VM escape chain against QEMU 10.2.1 on Ubuntu 26.04.1 LTS. It chains three previously disclosed flaws and is patched upstream in QEMU 11.x. A critical CVSS 10.0 CI/CD flaw in vLLM's Intel GPU infrastructure is fixed, with no known exploitation. BleepingComputer reports that GitHub bug reports in OpenAI Codex and Claude Code were used to push malware.",
      "posts": [
       "2134219691736601077",
       "2134242350163714469",
@@ -13518,33 +13270,33 @@
      "sources": 2
     }
    ],
-   "based_on": 27,
-   "at": "2026-12-20T00:49:43Z",
+   "based_on": 28,
+   "at": "2026-12-20T07:56:11Z",
    "model": "claude-haiku-5-5"
   }
  },
  "brief": {
-  "key": "v3|2026-12-20|CVE-2026-142748,CVE-2025-29927,CVE-2022-0342,CVE-2026-142383,CVE-2026-123903,CVE-2025-4123",
+  "key": "v3|2026-12-20|CVE-2026-142748,CVE-2025-29927,CVE-2022-0342,CVE-2026-123903,CVE-2025-4123,CVE-2026-142383",
   "points": [
    {
     "title": "Microsoft .NET Framework code injection flaw",
-    "why": "Confirmed exploited and used in ransomware campaigns; near-certain exploitation expected within 30 days; added within two weeks.",
+    "why": "Confirmed exploited and used in ransomware campaigns; critical flaw added within the last two weeks.",
     "ref": "CVE-2026-142748",
     "find": "CVE-2026-142748",
     "level": "red"
    },
    {
     "title": "Zyxel firewall improper authentication flaw",
-    "why": "Confirmed exploited in the wild, near-certain to be exploited soon, critical, added within the last week.",
+    "why": "Confirmed exploited with near-certain exploitation in the next 30 days; critical, added within the last week.",
     "ref": "CVE-2022-0342",
     "find": "CVE-2022-0342",
     "level": "red"
    },
    {
-    "title": "Fortinet FortiWeb path traversal flaw",
-    "why": "Confirmed exploited, in the news this week, critical, and added within the last week.",
-    "ref": "CVE-2026-142383",
-    "find": "CVE-2026-142383",
+    "title": "VMware vCenter Server improper authentication flaw",
+    "why": "Confirmed exploited, critical, highly likely exploited within 30 days, and added within the last week.",
+    "ref": "CVE-2026-123903",
+    "find": "CVE-2026-123903",
     "level": "red"
    }
   ],
