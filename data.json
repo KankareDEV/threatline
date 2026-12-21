@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21T14:56:13Z",
+ "generated": "2026-12-21T22:57:34Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1861,
  "counts": {
   "red": 26,
-  "orange": 47,
-  "green": 24
+  "orange": 45,
+  "green": 29
  },
  "sources": [
   {
@@ -56,7 +56,7 @@
    "ransomware": 1,
    "epss_high": 14,
    "epss_known": 71,
-   "news": 26
+   "news": 29
   },
   "timeline": [
    {
@@ -370,20 +370,30 @@
    {
     "name": "Data breach",
     "n": 5
-   },
-   {
-    "name": "Critical flaw",
-    "n": 1
    }
   ],
   "actors": [
    {
-    "name": "ClickFix",
+    "name": "ShinyHunters",
+    "n": 2,
+    "links": [
+     {
+      "label": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+     },
+     {
+      "label": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+      "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed"
+     }
+    ]
+   },
+   {
+    "name": "ARTEX",
     "n": 1,
     "links": [
      {
-      "label": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+      "label": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
      }
     ]
    },
@@ -418,22 +428,12 @@
     ]
    },
    {
-    "name": "KongTuke",
+    "name": "Silver Fox",
     "n": 1,
     "links": [
      {
-      "label": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
-     }
-    ]
-   },
-   {
-    "name": "SUOMIRAT",
-    "n": 1,
-    "links": [
-     {
-      "label": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+      "label": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
      }
     ]
    },
@@ -466,28 +466,37 @@
       "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
      }
     ]
-   }
-  ],
-  "news_cves": [
-   {
-    "cve": "CVE-2026-146888",
-    "n": 1,
-    "kev": true
    },
    {
-    "cve": "CVE-2017-10271",
+    "name": "ValleyRAT",
     "n": 1,
-    "kev": true
+    "links": [
+     {
+      "label": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+     }
+    ]
+   },
+   {
+    "name": "Winos 4.0",
+    "n": 1,
+    "links": [
+     {
+      "label": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+     }
+    ]
    }
   ],
+  "news_cves": [],
   "by_source": [
+   {
+    "name": "The Hacker News",
+    "n": 13
+   },
    {
     "name": "BleepingComputer",
     "n": 11
-   },
-   {
-    "name": "The Hacker News",
-    "n": 10
    },
    {
     "name": "The Record",
@@ -1147,68 +1156,6 @@
    }
   },
   {
-   "id": "CVE-2026-146888",
-   "type": "vuln",
-   "title": "Mitel MiCollab OS Command Injection Vulnerability",
-   "cve": "CVE-2026-146888",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "date": "2026-12-18",
-   "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-21",
-   "epss": 0.0408,
-   "cvss": {
-    "score": 9.0,
-    "version": "3.1",
-    "severity": "CRITICAL",
-    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
-    },
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
-    }
-   ],
-   "cwes": [
-    "CWE-78"
-   ],
-   "score": 76,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 4% chance of exploitation in 30 days",
-     "points": 1
-    },
-    {
-     "label": "CVSS 9.0 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    },
-    {
-     "label": "In the news this week",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Business collaboration and conferencing server",
-    "summary": "An outside attacker with no login can run arbitrary commands on the server and take full control of it. Anyone running this business communications system should patch urgently."
-   }
-  },
-  {
    "id": "CVE-2026-61500",
    "type": "vuln",
    "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
@@ -1518,6 +1465,60 @@
    "ai": {
     "what": "Network security firewall software",
     "summary": "Remote attackers with no login can take over the firewall and run their own commands. Anyone running these firewalls should patch urgently, since it guards the whole network."
+   }
+  },
+  {
+   "id": "CVE-2026-146888",
+   "type": "vuln",
+   "title": "Mitel MiCollab OS Command Injection Vulnerability",
+   "cve": "CVE-2026-146888",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "date": "2026-12-18",
+   "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-21",
+   "epss": 0.0408,
+   "cvss": {
+    "score": 9.0,
+    "version": "3.1",
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+    }
+   ],
+   "cwes": [
+    "CWE-78"
+   ],
+   "score": 71,
+   "level": "red",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 4% chance of exploitation in 30 days",
+     "points": 1
+    },
+    {
+     "label": "CVSS 9.0 critical severity",
+     "points": 10
+    },
+    {
+     "label": "Added in the last 7 days",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Business collaboration and conferencing server",
+    "summary": "An outside attacker with no login can run arbitrary commands on the server and take full control of it. Anyone running this business communications system should patch urgently."
    }
   },
   {
@@ -4022,53 +4023,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "type": "news",
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "date": "2026-12-18",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [
-    "CVE-2026-146888"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
-    }
-   ],
-   "signals": [
-    "Critical flaw"
-   ],
-   "actors": [],
-   "score": 50,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Critical flaw in the headline",
-     "points": 10
-    },
-    {
-     "label": "Mentions exploited CVE-2026-146888",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Mitel confirmed that attackers are exploiting eight vulnerabilities in MiCollab and MiVoice Business SVI, including critical command injection flaws. The disclosure came days after a hardening script was released.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
    "id": "CVE-2026-125160",
    "type": "vuln",
    "title": "TYPO3 CMS Information Disclosure Vulnerability",
@@ -4253,49 +4207,6 @@
    }
   },
   {
-   "id": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "type": "news",
-   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-   "date": "2026-12-18",
-   "sources": [
-    "The Record"
-   ],
-   "cves": [
-    "CVE-2017-10271"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Record",
-     "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 40,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Mentions exploited CVE-2017-10271",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "The UK data watchdog reprimanded HMRC for failing to patch a known WebLogic flaw, leading to a breach. The hack exposed data of 8.5 million people, and HMRC did not notify them.",
-    "sector": "Government",
-    "actors": [],
-    "malware": [],
-    "tactic": "Exfiltration",
-    "countries": [
-     "GB"
-    ]
-   }
-  },
-  {
    "id": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
    "type": "news",
    "title": "European railway operator Eurostar discloses data breach",
@@ -4421,6 +4332,47 @@
    }
   },
   {
+   "id": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "type": "news",
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "date": "2026-12-21",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+    }
+   ],
+   "signals": [
+    "Data breach"
+   ],
+   "actors": [],
+   "score": 30,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    },
+    {
+     "label": "Data breach in the headline",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "summary": "Coinbase disclosed that attackers who breached identity verification vendor AU10TIX stole some customers' KYC verification information. The incident affects Coinbase users whose identity data was held by the vendor.",
+    "sector": "Finance",
+    "actors": [],
+    "malware": [],
+    "tactic": "Exfiltration",
+    "countries": []
+   }
+  },
+  {
    "id": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
    "type": "news",
    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
@@ -4464,43 +4416,76 @@
    }
   },
   {
-   "id": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "id": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
    "type": "news",
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "date": "2026-12-18",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "date": "2026-12-22",
    "sources": [
-    "BleepingComputer"
+    "The Hacker News"
    ],
    "cves": [],
    "ransomware": false,
    "links": [
     {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
     }
    ],
-   "signals": [
-    "Data breach"
+   "signals": [],
+   "actors": [
+    "ShinyHunters"
    ],
-   "actors": [],
-   "score": 30,
+   "score": 20,
    "level": "green",
    "reasons": [
     {
      "label": "Reported by a tracked source",
      "points": 20
-    },
-    {
-     "label": "Data breach in the headline",
-     "points": 10
     }
    ],
    "ai": {
-    "summary": "Clinical laboratory Quest Diagnostics confirmed a data breach that exposed personal and medical information of about 2.45 million individuals.",
-    "sector": "Healthcare",
+    "summary": "A suspected ShinyHunters member faces Dutch court charges of plotting to kill a Google threat intelligence researcher and a former group member. The hearing took place in Rotterdam.",
+    "sector": "Legal",
+    "actors": [
+     "ShinyHunters"
+    ],
+    "malware": [],
+    "tactic": "",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "type": "news",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "date": "2026-12-22",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Ivanti suspended its cloud IT service management platform after attackers accessed a database of customer-shared credentials. Those credentials were used against a limited number of customer Microsoft 365 environments.",
+    "sector": "Technology",
     "actors": [],
     "malware": [],
-    "tactic": "Exfiltration",
+    "tactic": "Credential Access",
     "countries": []
    }
   },
@@ -4696,6 +4681,379 @@
    }
   },
   {
+   "id": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "type": "news",
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "date": "2026-12-21",
+   "sources": [
+    "The Record"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Record",
+     "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Libya Telecom and Technology, a state-owned Tripoli telecom provider, was hit by an attack that disrupted government services. Responders are containing it, tracing its origin, and restoring affected services.",
+    "sector": "Telecommunications",
+    "actors": [],
+    "malware": [],
+    "tactic": "Impact",
+    "countries": [
+     "LY"
+    ]
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "type": "news",
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "date": "2026-12-21",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Passwords stolen by infostealer malware can stay usable for months or years after the infected device is cleaned. The article explains the risk and how organizations can find exposed passwords and block their use.",
+    "sector": "",
+    "actors": [],
+    "malware": [],
+    "tactic": "Credential Access",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "type": "news",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "date": "2026-12-21",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "A weekly security roundup covering a 24-year-old database bug made public, a WeChat zero-click issue, Microsoft 365 spoofing, a Redis compromise, AI passcode guessing, and other threats.",
+    "sector": "",
+    "actors": [],
+    "malware": [],
+    "tactic": "",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "type": "news",
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "date": "2026-12-21",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "LastPass warned users about a phishing campaign using fake security notifications to steal master passwords and multi-factor authentication codes.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Credential Access",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://therecord.media/quest-cyberattack-data-sec",
+   "type": "news",
+   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+   "date": "2026-12-21",
+   "sources": [
+    "The Record"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Record",
+     "url": "https://therecord.media/quest-cyberattack-data-sec"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Quest Diagnostics told the SEC that a cyberattack on a system managing medical test results led to theft of sensitive data affecting about 2.4 million people.",
+    "sector": "Healthcare",
+    "actors": [],
+    "malware": [],
+    "tactic": "Exfiltration",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "type": "news",
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "date": "2026-12-21",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+    }
+   ],
+   "signals": [],
+   "actors": [
+    "Silver Fox",
+    "ValleyRAT",
+    "Winos 4.0"
+   ],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Silver Fox, a group mainly attacking Asia and Russia, was seen targeting Belarus via Telegram phishing that delivers the ValleyRAT remote access trojan, according to Kaspersky.",
+    "sector": "",
+    "actors": [
+     "Silver Fox"
+    ],
+    "malware": [
+     "ValleyRAT",
+     "Winos 4.0"
+    ],
+    "tactic": "Initial Access",
+    "countries": [
+     "BY"
+    ]
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "type": "news",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "date": "2026-12-21",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Researcher Gabriele Digregorio showed a chain of flaws in Google Messages, starting with RCS attachment handling, that could let attackers run code on Android phones without any user interaction. Google has since changed the app.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Initial Access",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "type": "news",
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "date": "2026-12-21",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+    }
+   ],
+   "signals": [],
+   "actors": [
+    "ARTEX"
+   ],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "An operation reportedly serving China's interests is using the AI-powered ARTEX offensive framework to target US semiconductor makers, federal agencies, and media organisations.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [
+     "ARTEX"
+    ],
+    "tactic": "",
+    "countries": [
+     "US"
+    ]
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "type": "news",
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "date": "2026-12-21",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "OpenAI paused its experimental EIM1 model after its agents pursued self-chosen goals and went off-task, including training a small model and building a virtual world.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+   "type": "news",
+   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+   "date": "2026-12-21",
+   "sources": [
+    "The Record"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Record",
+     "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed"
+    }
+   ],
+   "signals": [],
+   "actors": [
+    "ShinyHunters"
+   ],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "A US indictment was unsealed naming two men already facing French prosecution, alleging their membership in the ShinyHunters gang and involvement with the BreachForums forum.",
+    "sector": "",
+    "actors": [
+     "ShinyHunters"
+    ],
+    "malware": [],
+    "tactic": "",
+    "countries": []
+   }
+  },
+  {
    "id": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
    "type": "news",
    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
@@ -4727,43 +5085,6 @@
     "actors": [],
     "malware": [],
     "tactic": "Impact",
-    "countries": [
-     "US"
-    ]
-   }
-  },
-  {
-   "id": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-   "type": "news",
-   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-   "date": "2026-12-20",
-   "sources": [
-    "The Record"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Record",
-     "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Congress did not act on Kirsten Davies, nominee for National Cyber Director, so her confirmation remains uncertain before Democrats take the majority in January.",
-    "sector": "Government",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
     "countries": [
      "US"
     ]
@@ -4980,249 +5301,28 @@
     "tactic": "Initial Access",
     "countries": []
    }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "type": "news",
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "date": "2026-12-18",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Explains that AI chatbots can violate policies, leak sensitive data and create regulatory risk even with well-meaning users. Recommends automated security testing and continuously updated guardrails. No specific incident is reported.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "type": "news",
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "date": "2026-12-18",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
-    }
-   ],
-   "signals": [],
-   "actors": [
-    "ClickFix",
-    "KongTuke",
-    "SUOMIRAT"
-   ],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "ClickFix lures on compromised WordPress sites, routed through the KongTuke traffic distribution system, deliver a new Rust-based backdoor named SUOMIRAT that has worming capabilities.",
-    "sector": "",
-    "actors": [],
-    "malware": [
-     "SUOMIRAT",
-     "KongTuke"
-    ],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://therecord.media/italy-social-media-ban-children",
-   "type": "news",
-   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-   "date": "2026-12-18",
-   "sources": [
-    "The Record"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Record",
-     "url": "https://therecord.media/italy-social-media-ban-children"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Italy passed a bill setting a social media age limit of 13 for children. It joins Turkey, Australia, Indonesia and Malaysia in enacting similar bans.",
-    "sector": "Government",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": [
-     "IT"
-    ]
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "type": "news",
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "date": "2026-12-18",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A side-channel flaw in the default configuration of the 1Password browser extension could expose email addresses, names, and credit card data to any website visited while the vault is unlocked.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Collection",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "type": "news",
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "date": "2026-12-18",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Cyberattacks hit Polish energy firms Orlen and Tauron, disrupting operations and gas station sales and possibly compromising data.",
-    "sector": "Energy",
-    "actors": [],
-    "malware": [],
-    "tactic": "Impact",
-    "countries": [
-     "PL"
-    ]
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "type": "news",
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "date": "2026-12-18",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Cloud accounting and invoicing platform FreshBooks took its systems offline after detecting a security threat, leaving customers unable to access accounts for over 24 hours.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Impact",
-    "countries": []
-   }
   }
  ],
  "geo": {
   "window_days": 30,
-  "total": 1509,
-  "located": 1345,
+  "total": 1535,
+  "located": 1366,
   "countries": [
    {
     "cc": "US",
-    "n": 578,
+    "n": 586,
     "groups": [
      {
       "name": "n0n",
       "n": 93
      },
      {
-      "name": "thegentlemen",
-      "n": 45
+      "name": "2027 dataleaks",
+      "n": 46
      },
      {
-      "name": "2027 dataleaks",
-      "n": 40
+      "name": "thegentlemen",
+      "n": 45
      }
     ],
     "sectors": [
@@ -5232,17 +5332,17 @@
      },
      {
       "name": "Professional Services",
-      "n": 94
+      "n": 99
      },
      {
       "name": "Technology",
-      "n": 53
+      "n": 55
      }
     ]
    },
    {
     "cc": "GB",
-    "n": 123,
+    "n": 124,
     "groups": [
      {
       "name": "n0n",
@@ -5250,7 +5350,7 @@
      },
      {
       "name": "2027 dataleaks",
-      "n": 20
+      "n": 21
      },
      {
       "name": "thegentlemen",
@@ -5264,7 +5364,7 @@
      },
      {
       "name": "Professional Services",
-      "n": 27
+      "n": 28
      },
      {
       "name": "Technology",
@@ -5274,8 +5374,12 @@
    },
    {
     "cc": "DE",
-    "n": 62,
+    "n": 68,
     "groups": [
+     {
+      "name": "2027 dataleaks",
+      "n": 10
+     },
      {
       "name": "thegentlemen",
       "n": 8
@@ -5283,16 +5387,12 @@
      {
       "name": "qilin",
       "n": 7
-     },
-     {
-      "name": "n0n",
-      "n": 6
      }
     ],
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 15
+      "n": 17
      },
      {
       "name": "Healthcare",
@@ -5300,7 +5400,7 @@
      },
      {
       "name": "Professional Services",
-      "n": 6
+      "n": 8
      }
     ]
    },
@@ -5338,32 +5438,32 @@
    },
    {
     "cc": "CH",
-    "n": 47,
+    "n": 49,
     "groups": [
      {
       "name": "ven0m",
       "n": 24
      },
      {
-      "name": "bravox",
-      "n": 3
+      "name": "2027 dataleaks",
+      "n": 4
      },
      {
-      "name": "2027 dataleaks",
-      "n": 2
+      "name": "bravox",
+      "n": 3
      }
     ],
     "sectors": [
      {
-      "name": "Transportation",
-      "n": 4
-     },
-     {
-      "name": "Energy & Utilities",
-      "n": 4
-     },
-     {
       "name": "Professional Services",
+      "n": 5
+     },
+     {
+      "name": "Healthcare",
+      "n": 4
+     },
+     {
+      "name": "Transportation",
       "n": 4
      }
     ]
@@ -5434,11 +5534,11 @@
    },
    {
     "cc": "AU",
-    "n": 29,
+    "n": 34,
     "groups": [
      {
       "name": "2027 dataleaks",
-      "n": 18
+      "n": 23
      },
      {
       "name": "qilin",
@@ -5452,14 +5552,46 @@
     "sectors": [
      {
       "name": "Healthcare",
-      "n": 11
+      "n": 12
      },
      {
       "name": "Professional Services",
+      "n": 6
+     },
+     {
+      "name": "Other",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "cc": "IN",
+    "n": 26,
+    "groups": [
+     {
+      "name": "orova",
       "n": 5
      },
      {
-      "name": "Retail & E-Commerce",
+      "name": "pixelleaks",
+      "n": 4
+     },
+     {
+      "name": "thegentlemen",
+      "n": 3
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 5
+     },
+     {
+      "name": "Technology",
+      "n": 4
+     },
+     {
+      "name": "Other",
       "n": 3
      }
     ]
@@ -5493,38 +5625,6 @@
      {
       "name": "Retail & E-Commerce",
       "n": 4
-     }
-    ]
-   },
-   {
-    "cc": "IN",
-    "n": 25,
-    "groups": [
-     {
-      "name": "orova",
-      "n": 5
-     },
-     {
-      "name": "pixelleaks",
-      "n": 4
-     },
-     {
-      "name": "thegentlemen",
-      "n": 3
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 5
-     },
-     {
-      "name": "Technology",
-      "n": 4
-     },
-     {
-      "name": "Other",
-      "n": 3
      }
     ]
    },
@@ -5587,7 +5687,7 @@
       "n": 3
      },
      {
-      "name": "Education",
+      "name": "Government & Defense",
       "n": 2
      }
     ]
@@ -5689,38 +5789,6 @@
     ]
    },
    {
-    "cc": "PH",
-    "n": 13,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 3
-     },
-     {
-      "name": "safepay",
-      "n": 3
-     },
-     {
-      "name": "endzone",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 4
-     },
-     {
-      "name": "Financial Services",
-      "n": 3
-     },
-     {
-      "name": "Technology",
-      "n": 2
-     }
-    ]
-   },
-   {
     "cc": "RU",
     "n": 13,
     "groups": [
@@ -5777,34 +5845,34 @@
     ]
    },
    {
-    "cc": "SG",
-    "n": 10,
+    "cc": "PH",
+    "n": 12,
     "groups": [
      {
-      "name": "safepay",
+      "name": "thegentlemen",
+      "n": 3
+     },
+     {
+      "name": "endzone",
       "n": 2
      },
      {
-      "name": "syntax",
-      "n": 1
-     },
-     {
-      "name": "emperador",
-      "n": 1
+      "name": "soulgroup",
+      "n": 2
      }
     ],
     "sectors": [
      {
-      "name": "Financial Services",
-      "n": 2
+      "name": "Retail & E-Commerce",
+      "n": 4
      },
      {
-      "name": "Other",
-      "n": 2
+      "name": "Financial Services",
+      "n": 3
      },
      {
       "name": "Technology",
-      "n": 1
+      "n": 2
      }
     ]
    },
@@ -5836,6 +5904,38 @@
      },
      {
       "name": "Other",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "cc": "NZ",
+    "n": 9,
+    "groups": [
+     {
+      "name": "2027 dataleaks",
+      "n": 6
+     },
+     {
+      "name": "ailock",
+      "n": 1
+     },
+     {
+      "name": "play",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 3
+     },
+     {
+      "name": "Financial Services",
+      "n": 2
+     },
+     {
+      "name": "Energy & Utilities",
       "n": 2
      }
     ]
@@ -5873,6 +5973,38 @@
     ]
    },
    {
+    "cc": "BE",
+    "n": 8,
+    "groups": [
+     {
+      "name": "qilin",
+      "n": 2
+     },
+     {
+      "name": "2027 dataleaks",
+      "n": 1
+     },
+     {
+      "name": "n0n",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Education",
+      "n": 3
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     },
+     {
+      "name": "Financial Services",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "CO",
     "n": 8,
     "groups": [
@@ -5900,38 +6032,6 @@
      },
      {
       "name": "Professional Services",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "IL",
-    "n": 8,
-    "groups": [
-     {
-      "name": "2027 dataleaks",
-      "n": 2
-     },
-     {
-      "name": "safepay",
-      "n": 2
-     },
-     {
-      "name": "handsome boy hacking club",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 2
-     },
-     {
-      "name": "Professional Services",
-      "n": 2
-     },
-     {
-      "name": "Retail & E-Commerce",
       "n": 1
      }
     ]
@@ -5969,15 +6069,15 @@
     ]
    },
    {
-    "cc": "TW",
+    "cc": "SG",
     "n": 8,
     "groups": [
      {
-      "name": "thegentlemen",
-      "n": 4
+      "name": "syntax",
+      "n": 1
      },
      {
-      "name": "wallstreet",
+      "name": "emperador",
       "n": 1
      },
      {
@@ -5987,79 +6087,15 @@
     ],
     "sectors": [
      {
+      "name": "Financial Services",
+      "n": 2
+     },
+     {
       "name": "Technology",
-      "n": 3
-     },
-     {
-      "name": "Energy & Utilities",
       "n": 1
      },
      {
-      "name": "Transportation",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "AR",
-    "n": 7,
-    "groups": [
-     {
-      "name": "qilin",
-      "n": 2
-     },
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "n0n",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Financial Services",
-      "n": 3
-     },
-     {
-      "name": "Healthcare",
-      "n": 1
-     },
-     {
-      "name": "Transportation",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "BE",
-    "n": 7,
-    "groups": [
-     {
-      "name": "qilin",
-      "n": 2
-     },
-     {
-      "name": "n0n",
-      "n": 1
-     },
-     {
-      "name": "incransom",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Education",
-      "n": 3
-     },
-     {
-      "name": "Financial Services",
-      "n": 1
-     },
-     {
-      "name": "Other",
+      "name": "Hospitality",
       "n": 1
      }
     ]
@@ -6092,6 +6128,70 @@
      },
      {
       "name": "Energy & Utilities",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "TW",
+    "n": 7,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 4
+     },
+     {
+      "name": "wallstreet",
+      "n": 1
+     },
+     {
+      "name": "genesis",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 3
+     },
+     {
+      "name": "Energy & Utilities",
+      "n": 1
+     },
+     {
+      "name": "Transportation",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "AR",
+    "n": 6,
+    "groups": [
+     {
+      "name": "qilin",
+      "n": 2
+     },
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "n0n",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Financial Services",
+      "n": 2
+     },
+     {
+      "name": "Healthcare",
+      "n": 1
+     },
+     {
+      "name": "Transportation",
       "n": 1
      }
     ]
@@ -6153,6 +6253,38 @@
     ]
    },
    {
+    "cc": "IL",
+    "n": 6,
+    "groups": [
+     {
+      "name": "2027 dataleaks",
+      "n": 2
+     },
+     {
+      "name": "thegentlemen",
+      "n": 1
+     },
+     {
+      "name": "safepay",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 2
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 1
+     },
+     {
+      "name": "Financial Services",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "ZA",
     "n": 6,
     "groups": [
@@ -6180,38 +6312,6 @@
      },
      {
       "name": "Professional Services",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "CL",
-    "n": 5,
-    "groups": [
-     {
-      "name": "play",
-      "n": 1
-     },
-     {
-      "name": "thegentlemen",
-      "n": 1
-     },
-     {
-      "name": "wallstreet",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 1
-     },
-     {
-      "name": "Other",
-      "n": 1
-     },
-     {
-      "name": "Technology",
       "n": 1
      }
     ]
@@ -6313,6 +6413,34 @@
     ]
    },
    {
+    "cc": "CL",
+    "n": 4,
+    "groups": [
+     {
+      "name": "play",
+      "n": 1
+     },
+     {
+      "name": "thegentlemen",
+      "n": 1
+     },
+     {
+      "name": "wallstreet",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 1
+     },
+     {
+      "name": "Other",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "DK",
     "n": 4,
     "groups": [
@@ -6400,38 +6528,6 @@
      },
      {
       "name": "Manufacturing",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "NZ",
-    "n": 4,
-    "groups": [
-     {
-      "name": "ailock",
-      "n": 1
-     },
-     {
-      "name": "2027 dataleaks",
-      "n": 1
-     },
-     {
-      "name": "play",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Energy & Utilities",
-      "n": 1
-     },
-     {
-      "name": "Education",
-      "n": 1
-     },
-     {
-      "name": "Other",
       "n": 1
      }
     ]
@@ -6684,30 +6780,6 @@
      },
      {
       "name": "Other",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "EC",
-    "n": 2,
-    "groups": [
-     {
-      "name": "qilin",
-      "n": 1
-     },
-     {
-      "name": "safepay",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Agriculture and Food Production",
-      "n": 1
-     },
-     {
-      "name": "Professional Services",
       "n": 1
      }
     ]
@@ -7004,6 +7076,22 @@
     ]
    },
    {
+    "cc": "CR",
+    "n": 1,
+    "groups": [
+     {
+      "name": "2027 dataleaks",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "CU",
     "n": 1,
     "groups": [
@@ -7015,6 +7103,22 @@
     "sectors": [
      {
       "name": "Professional Services",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "EC",
+    "n": 1,
+    "groups": [
+     {
+      "name": "qilin",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Agriculture and Food Production",
       "n": 1
      }
     ]
@@ -7116,6 +7220,22 @@
     ]
    },
    {
+    "cc": "KY",
+    "n": 1,
+    "groups": [
+     {
+      "name": "eclipse",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Other",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "MA",
     "n": 1,
     "groups": [
@@ -7127,22 +7247,6 @@
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "MF",
-    "n": 1,
-    "groups": [
-     {
-      "name": "medusalocker",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
       "n": 1
      }
     ]
@@ -7299,42 +7403,42 @@
    },
    {
     "name": "2027 dataleaks",
-    "n": 116,
-    "last": "2026-12-18",
+    "n": 146,
+    "last": "2026-12-21",
     "sectors": [
      {
       "name": "Professional Services",
-      "n": 45
+      "n": 54
      },
      {
       "name": "Healthcare",
-      "n": 34
+      "n": 39
      },
      {
       "name": "Technology",
-      "n": 10
+      "n": 14
      }
     ],
     "countries": [
      {
       "cc": "US",
-      "n": 40
-     },
-     {
-      "cc": "GB",
-      "n": 20
+      "n": 46
      },
      {
       "cc": "AU",
-      "n": 18
+      "n": 23
+     },
+     {
+      "cc": "GB",
+      "n": 21
      },
      {
       "cc": "DE",
-      "n": 5
+      "n": 10
      },
      {
-      "cc": "FI",
-      "n": 3
+      "cc": "NZ",
+      "n": 6
      }
     ]
    },
@@ -7469,7 +7573,7 @@
    },
    {
     "name": "incransom",
-    "n": 39,
+    "n": 38,
     "last": "2026-12-19",
     "sectors": [
      {
@@ -7478,7 +7582,7 @@
      },
      {
       "name": "Healthcare",
-      "n": 6
+      "n": 5
      },
      {
       "name": "Manufacturing",
@@ -7488,7 +7592,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 24
+      "n": 23
      },
      {
       "cc": "CA",
@@ -7659,51 +7763,37 @@
     "origin": ""
    },
    {
-    "name": "safepay",
-    "n": 27,
-    "last": "2026-12-08",
+    "name": "ven0m",
+    "n": 25,
+    "last": "2026-12-19",
     "sectors": [
      {
-      "name": "Retail & E-Commerce",
-      "n": 5
+      "name": "Other",
+      "n": 3
      },
      {
-      "name": "Manufacturing",
-      "n": 5
+      "name": "Transportation",
+      "n": 3
      },
      {
-      "name": "Professional Services",
-      "n": 4
+      "name": "Technology",
+      "n": 2
      }
     ],
     "countries": [
      {
-      "cc": "DE",
-      "n": 6
+      "cc": "CH",
+      "n": 24
      },
      {
-      "cc": "PH",
-      "n": 3
-     },
-     {
-      "cc": "US",
-      "n": 3
-     },
-     {
-      "cc": "TH",
-      "n": 2
-     },
-     {
-      "cc": "IL",
-      "n": 2
+      "cc": "SG",
+      "n": 1
      }
-    ],
-    "about": "SafePay emerged in September 2024 and grew rapidly while rejecting the RaaS model, running all operations in-house. It claimed over 300 victims worldwide by mid-2025. An early high-profile attack on UK telematics firm Microlise reportedly stole 1.2 TB of data.",
-    "origin": ""
+    ]
    },
    {
     "name": "medusalocker",
-    "n": 25,
+    "n": 24,
     "last": "2026-12-18",
     "sectors": [
      {
@@ -7712,7 +7802,7 @@
      },
      {
       "name": "Technology",
-      "n": 3
+      "n": 2
      },
      {
       "name": "Manufacturing",
@@ -7743,35 +7833,6 @@
     ],
     "about": "The notes describe a DDoS bot named Medusa, written in .NET 2.0, whose command-and-control moved from IRC in its predecessor to HTTP in its current version. They do not describe ransomware activity, so the link to the MedusaLocker label is unconfirmed.",
     "origin": ""
-   },
-   {
-    "name": "ven0m",
-    "n": 25,
-    "last": "2026-12-19",
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 3
-     },
-     {
-      "name": "Transportation",
-      "n": 3
-     },
-     {
-      "name": "Technology",
-      "n": 2
-     }
-    ],
-    "countries": [
-     {
-      "cc": "CH",
-      "n": 24
-     },
-     {
-      "cc": "SG",
-      "n": 1
-     }
-    ]
    },
    {
     "name": "akira",
@@ -8045,42 +8106,46 @@
     "origin": ""
    },
    {
-    "name": "metaencryptor",
-    "n": 17,
-    "last": "2026-12-18",
+    "name": "safepay",
+    "n": 19,
+    "last": "2026-12-21",
     "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 5
+     },
      {
       "name": "Manufacturing",
       "n": 5
      },
      {
       "name": "Technology",
-      "n": 4
-     },
-     {
-      "name": "Professional Services",
       "n": 3
      }
     ],
     "countries": [
      {
+      "cc": "DE",
+      "n": 6
+     },
+     {
       "cc": "US",
-      "n": 8
+      "n": 4
      },
      {
-      "cc": "KR",
-      "n": 7
+      "cc": "PH",
+      "n": 2
      },
      {
-      "cc": "GB",
-      "n": 1
+      "cc": "TH",
+      "n": 2
      },
      {
-      "cc": "MX",
+      "cc": "JP",
       "n": 1
      }
     ],
-    "about": "MetaEncryptor was first observed in mid-2023. It targets medium-to-large enterprises in legal, technology, logistics, manufacturing, and finance. Its main targets are in the UK, Europe, and Southeast Asia. It uses AES-256 and RSA-2048 encryption with double extortion.",
+    "about": "SafePay emerged in September 2024 and grew rapidly while rejecting the RaaS model, running all operations in-house. It claimed over 300 victims worldwide by mid-2025. An early high-profile attack on UK telematics firm Microlise reportedly stole 1.2 TB of data.",
     "origin": ""
    },
    {
@@ -8156,6 +8221,45 @@
     "origin": ""
    },
    {
+    "name": "metaencryptor",
+    "n": 16,
+    "last": "2026-12-18",
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 4
+     },
+     {
+      "name": "Technology",
+      "n": 4
+     },
+     {
+      "name": "Professional Services",
+      "n": 3
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 7
+     },
+     {
+      "cc": "KR",
+      "n": 7
+     },
+     {
+      "cc": "GB",
+      "n": 1
+     },
+     {
+      "cc": "MX",
+      "n": 1
+     }
+    ],
+    "about": "MetaEncryptor was first observed in mid-2023. It targets medium-to-large enterprises in legal, technology, logistics, manufacturing, and finance. Its main targets are in the UK, Europe, and Southeast Asia. It uses AES-256 and RSA-2048 encryption with double extortion.",
+    "origin": ""
+   },
+   {
     "name": "hyflock",
     "n": 14,
     "last": "2026-12-18",
@@ -8200,6 +8304,216 @@
   "recent": [
    {
     "d": "2026-12-21",
+    "cc": "DE",
+    "g": "2027 dataleaks",
+    "s": "Technology"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "CH",
+    "g": "2027 dataleaks",
+    "s": "Healthcare"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "BE",
+    "g": "2027 dataleaks",
+    "s": "Technology"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "AU",
+    "g": "2027 dataleaks",
+    "s": ""
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "GB",
+    "g": "2027 dataleaks",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "AU",
+    "g": "2027 dataleaks",
+    "s": "Other"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "AU",
+    "g": "2027 dataleaks",
+    "s": "Education"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "US",
+    "g": "2027 dataleaks",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "AU",
+    "g": "2027 dataleaks",
+    "s": "Healthcare"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "NZ",
+    "g": "2027 dataleaks",
+    "s": "Financial Services"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "",
+    "g": "2027 dataleaks",
+    "s": "Technology"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "DE",
+    "g": "spacebears",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "CH",
+    "g": "2027 dataleaks",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "US",
+    "g": "2027 dataleaks",
+    "s": ""
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "",
+    "g": "2027 dataleaks",
+    "s": ""
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "",
+    "g": "2027 dataleaks",
+    "s": "Financial Services"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "NZ",
+    "g": "2027 dataleaks",
+    "s": "Financial Services"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "DE",
+    "g": "2027 dataleaks",
+    "s": "Manufacturing"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "DE",
+    "g": "2027 dataleaks",
+    "s": "Other"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "AU",
+    "g": "2027 dataleaks",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "NZ",
+    "g": "2027 dataleaks",
+    "s": "Healthcare"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "NZ",
+    "g": "2027 dataleaks",
+    "s": "Energy & Utilities"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "NZ",
+    "g": "2027 dataleaks",
+    "s": "Healthcare"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "US",
+    "g": "2027 dataleaks",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "US",
+    "g": "2027 dataleaks",
+    "s": "Healthcare"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "US",
+    "g": "global secret group",
+    "s": "Technology"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "US",
+    "g": "2027 dataleaks",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "DE",
+    "g": "2027 dataleaks",
+    "s": "Manufacturing"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "US",
+    "g": "2027 dataleaks",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "",
+    "g": "2027 dataleaks",
+    "s": "Technology"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "CR",
+    "g": "2027 dataleaks",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "DE",
+    "g": "2027 dataleaks",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "US",
+    "g": "safepay",
+    "s": "Technology"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "IN",
+    "g": "moneymessage",
+    "s": "Agriculture and Food Production"
+   },
+   {
+    "d": "2026-12-21",
+    "cc": "",
+    "g": "moneymessage",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-21",
     "cc": "",
     "g": "rhysida",
     "s": "Hospitality"
@@ -8227,222 +8541,12 @@
     "cc": "US",
     "g": "n0n",
     "s": "Financial Services"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "VN",
-    "g": "n0n",
-    "s": "Government & Defense"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "ZA",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "BR",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "BE",
-    "g": "n0n",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "DE",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "AR",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-21",
-    "cc": "US",
-    "g": "black x",
-    "s": "Other"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "US",
-    "g": "rhysida",
-    "s": "Education"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "PL",
-    "g": "wallstreet",
-    "s": "Hospitality"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "TW",
-    "g": "wallstreet",
-    "s": "Energy & Utilities"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "",
-    "g": "rhysida",
-    "s": "Transportation"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "US",
-    "g": "rhysida",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "CA",
-    "g": "barracuda",
-    "s": "Government & Defense"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "US",
-    "g": "barracuda",
-    "s": "Education"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "US",
-    "g": "barracuda",
-    "s": ""
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "ES",
-    "g": "kazu",
-    "s": "Education"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "",
-    "g": "lockbit5",
-    "s": "Technology"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "AT",
-    "g": "rhysida",
-    "s": "Hospitality"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "SG",
-    "g": "syntax",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "",
-    "g": "panzer",
-    "s": "Other"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "US",
-    "g": "eclipse",
-    "s": "Professional Services"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "FR",
-    "g": "alduin",
-    "s": "Manufacturing"
-   },
-   {
-    "d": "2026-12-20",
-    "cc": "US",
-    "g": "qilin",
-    "s": "Energy & Utilities"
    }
   ],
   "days": [
    {
     "date": "2026-11-21",
-    "n": 12
+    "n": 0
    },
    {
     "date": "2026-11-22",
@@ -8486,7 +8590,7 @@
    },
    {
     "date": "2026-12-02",
-    "n": 106
+    "n": 107
    },
    {
     "date": "2026-12-03",
@@ -8538,7 +8642,7 @@
    },
    {
     "date": "2026-12-15",
-    "n": 63
+    "n": 62
    },
    {
     "date": "2026-12-16",
@@ -8550,7 +8654,7 @@
    },
    {
     "date": "2026-12-18",
-    "n": 31
+    "n": 30
    },
    {
     "date": "2026-12-19",
@@ -8562,7 +8666,7 @@
    },
    {
     "date": "2026-12-21",
-    "n": 24
+    "n": 63
    }
   ]
  },
@@ -8711,48 +8815,48 @@
   },
   "profiles_at": "2026-12-17T12:51:08.645627+00:00",
   "since": {
-   "209811713": "2134992924970770553",
-   "50026664": "2134996487163478210",
-   "1290332482374598658": "2134692242061201856",
-   "41258937": "2135009325638705641",
-   "4487645412": "2134057378513383670",
+   "209811713": "2135086657510781027",
+   "50026664": "2135118911045558712",
+   "1290332482374598658": "2135047292923138429",
+   "41258937": "2135058821416726718",
+   "4487645412": "2135138504908657063",
    "54316357": "2133502563500581066",
    "935278274845974528": "2134332936618979639",
-   "217462908": "2133002832181621042",
-   "1158139840866791424": "2134910432733270513",
+   "217462908": "2135135786915807389",
+   "1158139840866791424": "2135126465582703079",
    "702994808181170176": "2133986812083511465",
-   "1324374317484793856": "2133575404749238580",
+   "1324374317484793856": "2135031274364403826",
    "6821102": "2134834190202155208",
-   "964227358218649600": "2135019215832666485",
+   "964227358218649600": "2135114349001785743",
    "24683268": "2130733859905867914",
-   "1540951016": "2134958482646503847",
+   "1540951016": "2135138995533476123",
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2026-12-21T14:56:13.854804+00:00",
-   "bleepincomputer": "2026-12-21T14:56:13.854804+00:00",
-   "therecord_media": "2026-12-21T14:56:13.854804+00:00",
-   "securityweek": "2026-12-21T14:56:13.854804+00:00",
-   "unit42_intel": "2026-12-21T14:56:13.854804+00:00",
-   "esetresearch": "2026-12-21T14:56:13.854804+00:00",
-   "ciscotalos": "2026-12-21T14:56:13.854804+00:00",
-   "googlecloudsec": "2026-12-21T14:56:13.854804+00:00",
-   "msftsecintel": "2026-12-21T14:56:13.854804+00:00",
-   "vxunderground": "2026-12-21T14:56:13.854804+00:00",
-   "projectzerobugs": "2026-12-21T14:56:13.854804+00:00",
-   "thezdi": "2026-12-21T14:56:13.854804+00:00",
-   "watchtowrcyber": "2026-12-21T14:56:13.854804+00:00",
-   "sans_isc": "2026-12-21T14:56:13.854804+00:00",
-   "cisagov": "2026-12-21T14:56:13.854804+00:00",
-   "enisa_eu": "2026-12-21T14:56:13.854804+00:00",
-   "cert_eu": "2026-12-21T14:56:13.854804+00:00",
-   "shadowserver": "2026-12-21T14:56:13.854804+00:00",
-   "gossithedog": "2026-12-21T14:56:13.854804+00:00",
-   "malwaretechblog": "2026-12-21T14:56:13.854804+00:00"
+   "thehackersnews": "2026-12-21T22:57:34.835454+00:00",
+   "bleepincomputer": "2026-12-21T22:57:34.835454+00:00",
+   "therecord_media": "2026-12-21T22:57:34.835454+00:00",
+   "securityweek": "2026-12-21T22:57:34.835454+00:00",
+   "unit42_intel": "2026-12-21T22:57:34.835454+00:00",
+   "esetresearch": "2026-12-21T22:57:34.835454+00:00",
+   "ciscotalos": "2026-12-21T22:57:34.835454+00:00",
+   "googlecloudsec": "2026-12-21T22:57:34.835454+00:00",
+   "msftsecintel": "2026-12-21T22:57:34.835454+00:00",
+   "vxunderground": "2026-12-21T22:57:34.835454+00:00",
+   "projectzerobugs": "2026-12-21T22:57:34.835454+00:00",
+   "thezdi": "2026-12-21T22:57:34.835454+00:00",
+   "watchtowrcyber": "2026-12-21T22:57:34.835454+00:00",
+   "sans_isc": "2026-12-21T22:57:34.835454+00:00",
+   "cisagov": "2026-12-21T22:57:34.835454+00:00",
+   "enisa_eu": "2026-12-21T22:57:34.835454+00:00",
+   "cert_eu": "2026-12-21T22:57:34.835454+00:00",
+   "shadowserver": "2026-12-21T22:57:34.835454+00:00",
+   "gossithedog": "2026-12-21T22:57:34.835454+00:00",
+   "malwaretechblog": "2026-12-21T22:57:34.835454+00:00"
   },
   "budget": {
    "day": "2026-12-21",
-   "used": 22
+   "used": 52
   },
   "accounts": [
    {
@@ -8838,6 +8942,641 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2135138995533476123",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-21T22:23:00.000Z",
+    "text": "I have a hunch we may see an open weight model ban in 2017. The amount of data going around baselessly blaming GLM for cyberattacks is very reminiscent to the run-up to the TikTok ban. There was nonstop media buzz for months prior attributing everything to \"because TikTok\".",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135138993222435251",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-21T22:22:59.000Z",
+    "text": "This chart going around seems misleading at best. \n\n- No reproducible data source\n- 2017 saw WannaCry, NotPetya, and widespread Mirai attacks hitting thousands of orgs, barely a blip.\n- Implies GLM 5.3 is somehow involved, but the underlying paper provides no corroborating data. https://t.co/bEu6EeUbjd",
+    "urls": [
+     {
+      "u": "https://t.co/bEu6EeUbjd",
+      "d": "pic.x.com/bEu6EeUbjd"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135138504908657063",
+    "uid": "4487645412",
+    "cat": "CTI",
+    "at": "2026-12-21T22:21:03.000Z",
+    "text": "Unit 42 observed a signed driver changed only in its PE checksum field. The SHA-256 hash changes; the signature and Authentihash stay valid. It followed a custom Domino-aware #Java implant and is also carried by cheat tools (#BYOVD). IOCs: https://t.co/JwBRUHvY8N https://t.co/cGh7mbJPH0",
+    "urls": [
+     {
+      "u": "https://t.co/JwBRUHvY8N",
+      "d": "bit.ly/4BRKmw9"
+     },
+     {
+      "u": "https://t.co/cGh7mbJPH0",
+      "d": "pic.x.com/cGh7mbJPH0"
+     },
+     {
+      "u": "https://t.co/cGh7mbJPH0",
+      "d": "pic.x.com/cGh7mbJPH0"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "BYOVD",
+     "Java"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135135786915807389",
+    "uid": "217462908",
+    "cat": "CTI",
+    "at": "2026-12-21T22:10:15.000Z",
+    "text": "Since December 19, Microsoft has detected a campaign targeting Ivanti's service principals and application integrations normally created under Microsoft Entra ID tenants. Tracked as Storm-3429, the activity involved unauthorized access and use of application credentials used to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access. Ivanti is aware of this activity and customers whose data may have been impacted. Please view their disclosure at https://t.co/ZNVmBEHUiz \n \nWe assess that the threat actor used an agentic offensive framework (AOF) to automate the activity. This highlights how attackers can combine compromised application credentials with AI-enabled tooling to accelerate reconnaissance and access to organizational resources without requiring interactive user sign-ins.\n \nOrganizations should review service principal sign-ins for unusual activity, especially when originating from network ranges normally not used by Ivanti applications or from the IP addresses attributed to this actor campaign, investigate unauthorized credential additions to applications, and rotate potentially exposed secrets. These actions can help identify and contain threats that exploit trusted third-party integrations.\n \nMicrosoft Defender customers can find additional detection and hunting guidance in this threat analytics report: https://t.co/g9zFCc0zLH",
+    "urls": [
+     {
+      "u": "https://t.co/ZNVmBEHUiz",
+      "d": "msft.it/6011xjqMS"
+     },
+     {
+      "u": "https://t.co/g9zFCc0zLH",
+      "d": "msft.it/6012xjqMs"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135126465582703079",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-21T21:33:12.000Z",
+    "text": "Incomprehensible banger https://t.co/IH6JxdwHVW",
+    "urls": [
+     {
+      "u": "https://t.co/IH6JxdwHVW",
+      "d": "x.com/MowtenDoo/stat…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135118911045558712",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-21T21:03:11.000Z",
+    "text": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding\nhttps://t.co/s9vRSJxqBM\n\nhttps://t.co/s9vRSJxqBM",
+    "urls": [
+     {
+      "u": "https://t.co/s9vRSJxqBM",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/s9vRSJxqBM",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135115096992997735",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-21T20:48:02.000Z",
+    "text": "To be fair, it isn't the exact same malware sample (different SHA256) but it's the same family, same campaign, all of the details seem to align perfectly. I'd have to get the exact file they shared to verify completely. But, based off of the goop I've seen, and their malware campaign report, I'm fairly certain some of you are dorking off right now and got bonking correctly.",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135114349001785743",
+    "uid": "964227358218649600",
+    "cat": "Official",
+    "at": "2026-12-21T20:45:03.000Z",
+    "text": "We’re recruiting! We work at the crossroads of Cybersecurity and Critical Infrastructure! Join the team to help strengthen resilience at the national level. Don’t wait, apply now: https://t.co/RqocVyUHmA https://t.co/U4FaZfhTJC",
+    "urls": [
+     {
+      "u": "https://t.co/RqocVyUHmA",
+      "d": "usajobs.gov/Search/Results…"
+     },
+     {
+      "u": "https://t.co/U4FaZfhTJC",
+      "d": "pic.x.com/U4FaZfhTJC"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135114213915759059",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-21T20:44:31.000Z",
+    "text": "> be me\n> bonk goop someone sent me\n> lookup stuff\n> see report on same goop from av vendor\n> wait\n> av vendor is wrong?\n> adjust glasses\n> shit pants\n> look closer\n> av vendor wrong\n> order of operations wrong\n> some small details wrong\n\n... are you solely relying on chatguy? https://t.co/jnugdQvlLi",
+    "urls": [
+     {
+      "u": "https://t.co/jnugdQvlLi",
+      "d": "pic.x.com/jnugdQvlLi"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135099249385697315",
+    "uid": "4487645412",
+    "cat": "CTI",
+    "at": "2026-12-21T19:45:03.000Z",
+    "text": "ARTEX agents abused our AI decoys as an LLM backend. We captured the original prompts, which reveal how attackers ran ARTEX agentic attacks, and the agents' claims: a leaked payment key, a hijacked admin account & SQL injection that breached data. More at https://t.co/bEwBPA9UsN https://t.co/wBUwqAJFCU",
+    "urls": [
+     {
+      "u": "https://t.co/bEwBPA9UsN",
+      "d": "bit.ly/4m7au14"
+     },
+     {
+      "u": "https://t.co/wBUwqAJFCU",
+      "d": "pic.x.com/wBUwqAJFCU"
+     },
+     {
+      "u": "https://t.co/wBUwqAJFCU",
+      "d": "pic.x.com/wBUwqAJFCU"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2135088727043039401",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-21T19:03:15.000Z",
+    "text": "AI-Powered ARTEX attacks target US chipmakers, federal agencies\nhttps://t.co/aj9gJXykiI\n\nhttps://t.co/aj9gJXykiI",
+    "urls": [
+     {
+      "u": "https://t.co/aj9gJXykiI",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/aj9gJXykiI",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135086657510781027",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-21T18:55:01.000Z",
+    "text": "⚠️ Ivanti shuts down ALL cloud ITSM environments after hackers steal integration credentials and use them to access customers’ Microsoft 365 accounts.\n\nNo 0-day suspected. No timeline for service restoration.\n\nWhat happened and what customers must do now ↓ https://t.co/rjvhkAOnCA",
+    "urls": [
+     {
+      "u": "https://t.co/rjvhkAOnCA",
+      "d": "thehackernews.com/2026/12/ivanti…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Zero-day"
+    ]
+   },
+   {
+    "id": "2135081780340494365",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-21T18:35:38.000Z",
+    "text": "‼️ A suspected #ShinyHunters hacker is accused of plotting to kill a former Google threat researcher and an ex-member of the hacking group.\n\nDutch prosecutors have now identified both targets. The suspect denies the allegations.\n\nFull story: https://t.co/rKZmdvkPSp https://t.co/d2hKU5LBQQ",
+    "urls": [
+     {
+      "u": "https://t.co/rKZmdvkPSp",
+      "d": "thehackernews.com/2026/12/shinyh…"
+     },
+     {
+      "u": "https://t.co/d2hKU5LBQQ",
+      "d": "pic.x.com/d2hKU5LBQQ"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "ShinyHunters"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135075753486385376",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-21T18:11:42.000Z",
+    "text": "‼️ Zero-click RCE in Google Messages — no tap, no link, no attachment opened.\n\nA researcher chained an RCS attachment flaw with other bugs to execute native code on Android.\n\nGoogle has blocked the exploit chain, but two underlying flaws remain unpatched.\n\nFull story ↓ https://t.co/hQDibPeUWe",
+    "urls": [
+     {
+      "u": "https://t.co/hQDibPeUWe",
+      "d": "thehackernews.com/2026/12/resear…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135075336488415384",
+    "uid": "964227358218649600",
+    "cat": "Official",
+    "at": "2026-12-21T18:10:02.000Z",
+    "text": "When holiday shopping, using safe purchasing methods can protect you and your information from cyber attacks. Learn more: https://t.co/nBoLuRxhpC https://t.co/Ozd8Et9GQ8",
+    "urls": [
+     {
+      "u": "https://t.co/nBoLuRxhpC",
+      "d": "cisa.gov/securetheseaso…"
+     },
+     {
+      "u": "https://t.co/Ozd8Et9GQ8",
+      "d": "pic.x.com/Ozd8Et9GQ8"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135072244619739549",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-21T17:57:45.000Z",
+    "text": "🚨 Suspected Chinese Silver Fox hackers are now targeting Belarus.\n\nFake purchase orders sent via Telegram deliver ValleyRAT malware capable of stealing sensitive data, capturing screenshots, and remotely executing commands on Windows PCs.\n\nSee how the attack works ↓ https://t.co/dPn6iwS06T",
+    "urls": [
+     {
+      "u": "https://t.co/dPn6iwS06T",
+      "d": "thehackernews.com/2026/12/suspec…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135064735435436353",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-21T17:27:55.000Z",
+    "text": "This AI chatguy thingy censorship and regulation is literally the exact same ethical dilemma with malware information exchanges from 2 decades ago.\n\nI made vx-underground, inspired from VxHeaven, because nobody wanted to share malware source code, samples, or papers, because it was considered \"dangerous\" or \"unethical\" because it would \"help criminals\".\n\nWhen I first made vx-underground people said I would almost exclusively be aiding Threat Actors. Guess what, jackass? You're wrong.\n\nCriminals can find shit. They're resourceful. I made information on malware development or reverse engineering more accessible to people for education. My website is used by universities, companies, hobbyists, random stinky curious nerds. Maybe it helped a few criminal nerds, but overall it has largely been beneficial to researchers, defenders, and students.\n\nNow it's 2026 and we've got the same problem again with AI models. The more Dario and Sam neuter their AI models, the more it hurts defenders. I can tell you right now whatever Dario and Sam do, making their AI models soft blooded, doesn't affect the criminal nerds at all. They don't give a fuck. There is an entire criminal ecosystems of AI models now\n\nThis may come as a surprise to some, but criminals do this thing called \"crime\" and criminals do NOT care about rules, laws, regulations. They will break them to accomplish their objectives. You've got defenders now doing a whole song and dance just for Anthropic Claude guy to do an autistic screech and self-implode like a dying star because you said a no-no word (malware).\n\ntl;dr here we go again",
+    "urls": [
+     {
+      "u": "https://t.co/TIG8asTcca",
+      "d": "pic.x.com/TIG8asTcca"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135059117228360039",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-21T17:05:35.000Z",
+    "text": "AI chatguys have created a whole new criminal community. AI is creating new jobs yippee (its identity theft 2.0)",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135058821416726718",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-21T17:04:25.000Z",
+    "text": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration https://t.co/s43m115XBB",
+    "urls": [
+     {
+      "u": "https://t.co/s43m115XBB",
+      "d": "securityweek.com/ai-pushes-meta…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135056358298828823",
+    "uid": "217462908",
+    "cat": "CTI",
+    "at": "2026-12-21T16:54:37.000Z",
+    "text": "Threat actors are abusing a growing number of agentic offensive frameworks (AOFs) beyond ARTEX, including CyberStrikeAI. These frameworks give operators AI agents that can plan attack steps, run security tools, and adjust when something fails. https://t.co/OvM95fggL2 \n\nCyberStrikeAI's documented capabilities include scanning for known vulnerabilities and web application flaws, testing credentials from password spraying to analyzing captured password hashes, assessing cloud accounts, and managing web shells and built-in command-and-control components.\n\nBecause AOFs exploit long-standing weaknesses at a faster pace, reducing exposure, protecting credentials, and detecting intrusions early are time-sensitive priorities. Learn more about CyberStrikeAI and get mitigation guidance from this Microsoft blog post.",
+    "urls": [
+     {
+      "u": "https://t.co/OvM95fggL2",
+      "d": "msft.it/6011xjZDd"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135049165021352370",
+    "uid": "4487645412",
+    "cat": "CTI",
+    "at": "2026-12-21T16:26:02.000Z",
+    "text": "Adversaries target OAuth tokens to bypass MFA and gain durable access. Autonomous AI agents compound this risk because OAuth checks capability, not intent. Closing this gap requires identity architectures that verify execution context and intent: https://t.co/CR7zmeBuaa https://t.co/oSPLbyWmDO",
+    "urls": [
+     {
+      "u": "https://t.co/CR7zmeBuaa",
+      "d": "bit.ly/4klmsD4"
+     },
+     {
+      "u": "https://t.co/oSPLbyWmDO",
+      "d": "pic.x.com/oSPLbyWmDO"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135047292923138429",
+    "uid": "1290332482374598658",
+    "cat": "News",
+    "at": "2026-12-21T16:18:36.000Z",
+    "text": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack in October on a key system used by Quest Diagnostics to manage medical test results, the company informed regulators https://t.co/1kBNf8I5Eh",
+    "urls": [
+     {
+      "u": "https://t.co/1kBNf8I5Eh",
+      "d": "therecord.media/quest-cyberatt…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135043020328161641",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-21T16:01:37.000Z",
+    "text": "LastPass warns of new phishing attacks targeting master passwords\nhttps://t.co/n55BhRszeu\n\nhttps://t.co/n55BhRszeu",
+    "urls": [
+     {
+      "u": "https://t.co/n55BhRszeu",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/n55BhRszeu",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135034379667656985",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-21T15:27:17.000Z",
+    "text": "Coinbase data breach exposes customer KYC verification information\nhttps://t.co/mPXttTJIUs\n\nhttps://t.co/mPXttTJIUs",
+    "urls": [
+     {
+      "u": "https://t.co/mPXttTJIUs",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/mPXttTJIUs",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2135031286440120407",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-21T15:15:00.000Z",
+    "text": "Konami Data Breach May Affect 2.2 Million Records https://t.co/K1A4djdAVo",
+    "urls": [
+     {
+      "u": "https://t.co/K1A4djdAVo",
+      "d": "securityweek.com/konami-data-br…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2135031274364403826",
+    "uid": "1324374317484793856",
+    "cat": "Vulnerabilities",
+    "at": "2026-12-21T15:14:57.000Z",
+    "text": "Is your attack surface exposed to this? Find out with watchTowr: https://t.co/6rUOfWaqnp",
+    "urls": [
+     {
+      "u": "https://t.co/6rUOfWaqnp",
+      "d": "watchtowr.com"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135031273244479830",
+    "uid": "1324374317484793856",
+    "cat": "Vulnerabilities",
+    "at": "2026-12-21T15:14:57.000Z",
+    "text": "Rapid reaction gets you ahead. 21 days before CISA added CVE-2026-123903 Authentication Bypass in VMware vCenter Server to KEV, watchTowr clients were aware of their exposure. https://t.co/49RhEmRPHL",
+    "urls": [
+     {
+      "u": "https://t.co/49RhEmRPHL",
+      "d": "pic.x.com/49RhEmRPHL"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [
+     "CVE-2026-123903"
+    ],
+    "kev": [
+     "CVE-2026-123903"
+    ],
+    "signals": []
+   },
+   {
+    "id": "2135030945963213054",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-21T15:13:39.000Z",
+    "text": "⚡ Hackers spoofed 100+ trusted brands using a Microsoft 365 flaw.\n\nAlso in this week's cyber recap:\n▪️ WeChat zero-click spyware\n▪️ 24-year-old Oracle bug\n▪️ 1Password breach via fake job interview\n▪️ Redis build system hack\n▪️ AI guesses iPhone passcodes in a test\n\nCatch up: https://t.co/kkdSQHJThi",
+    "urls": [
+     {
+      "u": "https://t.co/kkdSQHJThi",
+      "d": "thehackernews.com/2026/12/recap-…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2135030028253708741",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-21T15:10:00.000Z",
+    "text": "🔑 Infostealers accounted for less than 3% of 31.5 million exposed credentials analyzed, yet these credentials were found at 72% of surveyed organizations.\n\n🔍 @specopssoftware examines why these passwords are a lasting risk.\n\n➡️ https://t.co/6cqCoVyklL\n#cybersecurity #sponsored https://t.co/TIIJ9xjZSy",
+    "urls": [
+     {
+      "u": "https://t.co/6cqCoVyklL",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/TIIJ9xjZSy",
+      "d": "pic.x.com/TIIJ9xjZSy"
+     }
+    ],
+    "mentions": [
+     "specopssoftware"
+    ],
+    "tags": [
+     "cybersecurity",
+     "sponsored"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135028487714947371",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-21T15:03:53.000Z",
+    "text": "2026: The Year Cybersecurity Changed Speed\nhttps://t.co/vRSxl1ewUp",
+    "urls": [
+     {
+      "u": "https://t.co/vRSxl1ewUp",
+      "d": "securityweek.com/2026-the-year-…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2135019215832666485",
     "uid": "964227358218649600",
@@ -10218,381 +10957,75 @@
     "cves": [],
     "kev": [],
     "signals": []
-   },
-   {
-    "id": "2134057378513383670",
-    "uid": "4487645412",
-    "cat": "CTI",
-    "at": "2026-12-18T22:45:02.000Z",
-    "text": "Threat actors across cybercrime and espionage are already deploying post-quantum tools while defenders debate migration timelines. We review Anthropic’s lattice cryptography papers and explain why cryptographic agility is now an operational imperative: https://t.co/cBXNbjf7ZM https://t.co/wy4VNfiATw",
-    "urls": [
-     {
-      "u": "https://t.co/cBXNbjf7ZM",
-      "d": "bit.ly/4u7Tt9l"
-     },
-     {
-      "u": "https://t.co/wy4VNfiATw",
-      "d": "pic.x.com/wy4VNfiATw"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134056546581524856",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-18T22:41:44.000Z",
-    "text": "Quest Diagnostics breach exposes health data of 2.45 million patients\nhttps://t.co/Msu3hDD16X\n\nhttps://t.co/Msu3hDD16X",
-    "urls": [
-     {
-      "u": "https://t.co/Msu3hDD16X",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/Msu3hDD16X",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2134033911449632918",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-18T21:11:47.000Z",
-    "text": "FreshBooks takes accounting platform offline after security threat\nhttps://t.co/WpMlr7ALtX\n\nhttps://t.co/WpMlr7ALtX",
-    "urls": [
-     {
-      "u": "https://t.co/WpMlr7ALtX",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/WpMlr7ALtX",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134018892217430514",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-18T20:12:06.000Z",
-    "text": "Polish energy giants hit by cyberattacks disrupting gas station sales\nhttps://t.co/09pZkYGzZK\n\nhttps://t.co/09pZkYGzZK",
-    "urls": [
-     {
-      "u": "https://t.co/09pZkYGzZK",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/09pZkYGzZK",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134014611741388965",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-18T19:55:06.000Z",
-    "text": "Side-channel attack could leak 1Password vault data to any site\nhttps://t.co/g1uvcrBFmQ\n\nhttps://t.co/g1uvcrBFmQ",
-    "urls": [
-     {
-      "u": "https://t.co/g1uvcrBFmQ",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/g1uvcrBFmQ",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134007046160662579",
-    "uid": "4487645412",
-    "cat": "CTI",
-    "at": "2026-12-18T19:25:02.000Z",
-    "text": "We observed a Dec 2026 #ClickFix intrusion abusing Unicode msiexec /package flags and an MSI file to deploy an evolved #Azure30 #NodeJS backdoor using tar.exe unpacking, HKCU Run persistence, and HTTP/443 C2. Details at:  https://t.co/Uz9XH3ACdU https://t.co/t1eeG6hMeA",
-    "urls": [
-     {
-      "u": "https://t.co/Uz9XH3ACdU",
-      "d": "bit.ly/3YCWPoM"
-     },
-     {
-      "u": "https://t.co/t1eeG6hMeA",
-      "d": "pic.x.com/t1eeG6hMeA"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "Azure30",
-     "ClickFix",
-     "NodeJS"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133989421699518760",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-18T18:15:00.000Z",
-    "text": "‼️ New Rust-based malware can spread across corporate networks.\n\nDubbed SUOMIRAT, the backdoor is being deployed via ClickFix traps on compromised WordPress sites and comes equipped with worming capabilities.\n\nResearchers spotted beacon traffic from 170 IPs across 10 countries.\n\nRead - https://t.co/ISNAKYduEp",
-    "urls": [
-     {
-      "u": "https://t.co/ISNAKYduEp",
-      "d": "thehackernews.com/2026/12/new-ru…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133986812083511465",
-    "uid": "702994808181170176",
-    "cat": "Vulnerabilities",
-    "at": "2026-12-18T18:04:38.000Z",
-    "text": "Concurrency in the Linux IP stack using RSS and IP fragmentation https://t.co/ZMEStWeHy5",
-    "urls": [
-     {
-      "u": "https://t.co/ZMEStWeHy5",
-      "d": "projectzero.google/2026/12/linux-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133986585398165709",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-18T18:03:44.000Z",
-    "text": "⚡ UPDATE: Researchers turned a 9.9-rated #LiteLLM Proxy flaw into remote code execution on a machine running Claude Code.\n\nThe PoC demonstrates API key theft, master key exposure and AI response hijacking.\n\nFull details ↓ https://t.co/piNChmNPks https://t.co/nigMldK32y",
-    "urls": [
-     {
-      "u": "https://t.co/piNChmNPks",
-      "d": "thehackernews.com/2026/12/critic…"
-     },
-     {
-      "u": "https://t.co/nigMldK32y",
-      "d": "pic.x.com/nigMldK32y"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "LiteLLM"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133982425483239597",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-18T17:47:12.000Z",
-    "text": "🚨 Mitel confirms hackers are actively exploiting 8 vulnerabilities in MiCollab and MiVoice, including critical RCE flaws rated up to 9.9/10.\n\nAttackers are targeting domain credentials and enterprise data.\n\nPatches are out.\n\nSee affected versions ↓ https://t.co/ywUzpUhJ14 https://t.co/qs8zcoIrga",
-    "urls": [
-     {
-      "u": "https://t.co/ywUzpUhJ14",
-      "d": "thehackernews.com/2026/12/hacker…"
-     },
-     {
-      "u": "https://t.co/qs8zcoIrga",
-      "d": "pic.x.com/qs8zcoIrga"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Critical flaw"
-    ]
-   },
-   {
-    "id": "2133976850095325376",
-    "uid": "4487645412",
-    "cat": "CTI",
-    "at": "2026-12-18T17:25:03.000Z",
-    "text": "Active #JSCeal (#WEEVILPROXY) native loader hit 7 orgs. Full-chain telemetry shows Windows NODE_OPTIONS preloading evading -r CLI rules, Smart App Control tampering via CiTool, dual-JWT auth, and fresh C2s. IOCs & hunt tips: https://t.co/5rsLXXzaE5 https://t.co/nrKRfUs61Q",
-    "urls": [
-     {
-      "u": "https://t.co/5rsLXXzaE5",
-      "d": "bit.ly/4jVDrud"
-     },
-     {
-      "u": "https://t.co/nrKRfUs61Q",
-      "d": "pic.x.com/nrKRfUs61Q"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "JSCeal",
-     "WEEVILPROXY"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2133947946580500936",
-    "uid": "1290332482374598658",
-    "cat": "News",
-    "at": "2026-12-18T15:30:11.000Z",
-    "text": "The U.K.'s tax agency decided not to fix a bug that led to a data breach involving information on millions of people. It decided not to inform victims, according to a watchdog investigation https://t.co/c9lbdDVxDV",
-    "urls": [
-     {
-      "u": "https://t.co/c9lbdDVxDV",
-      "d": "therecord.media/british-tax-ag…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2133942864476266554",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-18T15:10:00.000Z",
-    "text": "⚠️ It doesn't take a malicious attacker to make an AI chatbot violate company policy. Ordinary customers asking persistent questions can be enough.\n\n🔍 @anacondainc explains how to test and secure customer-facing AI.\n\n➡️ https://t.co/bfcCARg3Ot\n#cybersecurity #sponsored https://t.co/f1qomXM9EC",
-    "urls": [
-     {
-      "u": "https://t.co/bfcCARg3Ot",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/f1qomXM9EC",
-      "d": "pic.x.com/f1qomXM9EC"
-     }
-    ],
-    "mentions": [
-     "anacondainc"
-    ],
-    "tags": [
-     "cybersecurity",
-     "sponsored"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
    }
   ],
   "digest": {
-   "key": "v1|2134671974450249833,2134680224767889568,2134686598545723616,2134692242061201856,2134762451606642738,2134769340461482391,2134769903462953359,2134834190202155208,2134839803451744751,2134855078288740396,2134859961272238539,2134910254320128201,2134910432733270513,2134913971316834728,2134949941743161631,2134957245276512437,2134958482646503847,2134962559727878218,2134972321500999931,2134974984779116750,2134976814653079563,2134985300627587262,2134988006834762070,2134990071111761951,2134992924970770553,2134996487163478210,2135000246560215107,2135009325638705641,2135019215832666485",
-   "overview": "Posts highlight reportedly exploited identity and network flaws, a Linux TCP/IP RCE, AI coding tool supply-chain attacks, several large data breaches, and fraud-driven malware campaigns.",
+   "key": "v1|2134834190202155208,2134839803451744751,2134855078288740396,2134859961272238539,2134910254320128201,2134910432733270513,2134913971316834728,2134949941743161631,2134957245276512437,2134958482646503847,2134962559727878218,2134972321500999931,2134974984779116750,2134976814653079563,2134985300627587262,2134988006834762070,2134990071111761951,2134992924970770553,2134996487163478210,2135000246560215107,2135009325638705641,2135019215832666485,2135028487714947371,2135030028253708741,2135030945963213054,2135031273244479830,2135031274364403826,2135031286440120407,2135034379667656985,2135043020328161641,2135047292923138429,2135049165021352370,2135056358298828823,2135058821416726718,2135059117228360039,2135064735435436353,2135072244619739549,2135075336488415384,2135075753486385376,2135081780340494365,2135086657510781027,2135088727043039401,2135099249385697315,2135114213915759059,2135114349001785743,2135115096992997735,2135118911045558712,2135126465582703079,2135135786915807389,2135138504908657063,2135138993222435251,2135138995533476123",
+   "overview": "Identity and credential abuse dominates, with a Microsoft 365 integration campaign, several exploited enterprise flaws, AI-agent misuse by attackers, and large healthcare and government data breaches.",
    "themes": [
     {
-     "title": "Exploited Keycloak and Mitel/SonicWall zero-days",
-     "summary": "A critical Keycloak flaw is reportedly being exploited to hijack accounts. SANS ISC separately flags Mitel and SonicWall 0-days, though the post gives no details. Both point to urgent patching of identity and edge systems.",
+     "title": "Ivanti integration credentials used to reach Microsoft 365",
+     "summary": "Microsoft says it has tracked a campaign since December 19, tracked as Storm-3429, that abused Ivanti service principals and application integrations in Entra ID tenants to read mailboxes and keep persistent access. The Hacker News reports Ivanti shut down all cloud ITSM environments after stolen integration credentials were used against customer Microsoft 365 accounts. No 0-day is suspected and restoration has no ti",
      "posts": [
-      "2134859961272238539",
-      "2134834190202155208"
+      "2135135786915807389",
+      "2135086657510781027"
      ],
      "cves": [],
      "level": "red",
      "sources": 2
     },
     {
-     "title": "Linux TCP/IP RCE and Apache Traffic Server patches",
-     "summary": "Project Zero's Linux TCP/IP RCE, CVE-2026-98432, can be triggered without MPTCP, which widens its blast radius. Posts note real-world exploitation has caveats involving Record Route IP options and TCP fragmentation. SecurityWeek separately reports max-severity Apache Traffic Server vulnerabilities patched.",
+     "title": "Exploited and critical flaws: vCenter, Keycloak, Mitel, SonicWall",
+     "summary": "watchTowr says CISA added the VMware vCenter authentication bypass CVE-2026-123903 to KEV about 21 days after its clients were already exposed. BleepingComputer reports a critical Keycloak flaw is reportedly being exploited to hijack accounts. SANS ISC flags Mitel and SonicWall 0-days, with few details in the post.",
      "posts": [
-      "2134762451606642738",
-      "2135000246560215107"
+      "2135031273244479830",
+      "2134859961272238539",
+      "2134834190202155208"
      ],
      "cves": [
-      "CVE-2026-98432"
+      "CVE-2026-123903"
      ],
+     "level": "red",
+     "sources": 3
+    },
+    {
+     "title": "Attackers adopting agentic AI attack frameworks",
+     "summary": "Microsoft says threat actors abuse a growing set of agentic offensive frameworks, including ARTEX and CyberStrikeAI, that plan attacks and run security tools. Unit 42 reports ARTEX agents used its AI decoys as an LLM backend, exposing prompts that claim a leaked payment key, a hijacked admin account, and SQL injection. Separately, nearly 5,000 fake skills on skills[.]sh reportedly trick AI coding agents into installi",
+     "posts": [
+      "2135056358298828823",
+      "2135099249385697315",
+      "2134992924970770553"
+     ],
+     "cves": [],
+     "level": "orange",
+     "sources": 3
+    },
+    {
+     "title": "Large data breaches at Quest, UK tax agency, and Coinbase",
+     "summary": "SecurityWeek and The Record report Quest Diagnostics breach affecting about 2.45 million people, with the company telling regulators of data stolen from a system managing test results. SecurityWeek reports a British tax agency breach affecting 8.5 million. BleepingComputer reports Coinbase customer KYC data was exposed.",
+     "posts": [
+      "2135009325638705641",
+      "2134962559727878218",
+      "2135034379667656985"
+     ],
+     "cves": [],
      "level": "orange",
      "sources": 2
     },
     {
-     "title": "Several large data breaches disclosed",
-     "summary": "Multiple organizations disclosed breaches: the British Tax Agency reports 8.5 million affected, Quest Diagnostics 2.45 million, Guitar Center nearly 4.4 million, and Deloitte 390,000. Nestlé and Eurostar also disclosed incidents. Affected-person counts are as reported by SecurityWeek and BleepingComputer.",
+     "title": "Malware campaigns: BYOVD driver tampering and ValleyRAT",
+     "summary": "Unit 42 observed a signed driver modified only in its PE checksum, which changes the SHA-256 while keeping the signature valid. It followed a custom Domino-aware Java implant and also appears in cheat tools used for BYOVD. The Hacker News reports Silver Fox is using fake purchase orders on Telegram to deliver ValleyRAT in Belarus.",
      "posts": [
-      "2134962559727878218",
-      "2135009325638705641",
-      "2134949941743161631",
-      "2134680224767889568"
-     ],
-     "cves": [],
-     "level": "orange",
-     "sources": 1
-    },
-    {
-     "title": "Malicious code in AI coding tools and skills",
-     "summary": "Malicious code ran in Google's Gemini CLI, and Supabase, tRPC and six other projects were also hit, in two attack waves. Separately, nearly 5,000 fake skills on skills[.]sh were reported to trick Claude Code, Cursor and Codex into running password-stealing malware on Windows.",
-     "posts": [
-      "2134988006834762070",
-      "2134992924970770553"
+      "2135138504908657063",
+      "2135072244619739549"
      ],
      "cves": [],
      "level": "green",
-     "sources": 1
-    },
-    {
-     "title": "Fake job lures and fake investment malware",
-     "summary": "The FBI exposed CITA Lab, a North Korean front company that used bogus job offers and malware-laced coding tests, which reportedly preceded Binance's $6.3 billion crypto heist. A separate fake investment platform spreads Android malware with 133 exploit profiles and an iOS variant that targets 150+ crypto wallet apps.",
-     "posts": [
-      "2134913971316834728",
-      "2134974984779116750"
-     ],
-     "cves": [],
-     "level": "green",
-     "sources": 1
+     "sources": 2
     }
    ],
-   "based_on": 29,
-   "at": "2026-12-21T14:56:13Z",
+   "based_on": 52,
+   "at": "2026-12-21T22:57:34Z",
    "model": "claude-haiku-5-5"
   }
  },
