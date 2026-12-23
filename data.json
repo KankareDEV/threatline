@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T02:09:41Z",
+ "generated": "2026-12-23T11:22:20Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1863,
  "counts": {
-  "red": 30,
+  "red": 31,
   "orange": 46,
-  "green": 38
+  "green": 40
  },
  "sources": [
   {
@@ -56,7 +56,7 @@
    "ransomware": 1,
    "epss_high": 15,
    "epss_known": 73,
-   "news": 41
+   "news": 44
   },
   "timeline": [
    {
@@ -364,15 +364,15 @@
   "signals": [
    {
     "name": "Zero-day",
-    "n": 2
+    "n": 3
    },
    {
     "name": "Exploited in the wild",
-    "n": 1
+    "n": 2
    },
    {
     "name": "Data breach",
-    "n": 7
+    "n": 8
    }
   ],
   "actors": [
@@ -520,7 +520,7 @@
   "by_source": [
    {
     "name": "The Hacker News",
-    "n": 20
+    "n": 23
    },
    {
     "name": "BleepingComputer",
@@ -3625,6 +3625,52 @@
    }
   },
   {
+   "id": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "type": "news",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "date": "2026-12-23",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+    }
+   ],
+   "signals": [
+    "Zero-day",
+    "Exploited in the wild"
+   ],
+   "actors": [],
+   "score": 60,
+   "level": "red",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    },
+    {
+     "label": "Zero-day in the headline",
+     "points": 20
+    },
+    {
+     "label": "Exploited in the wild in the headline",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "ServiceNow urged customers to patch a critical zero-day flaw in its AI Platform that threat actors are exploiting in the wild.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Initial Access",
+    "countries": []
+   }
+  },
+  {
    "id": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
    "type": "news",
    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -4498,6 +4544,90 @@
    }
   },
   {
+   "id": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "type": "news",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "date": "2026-12-23",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+    }
+   ],
+   "signals": [
+    "Data breach"
+   ],
+   "actors": [],
+   "score": 30,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    },
+    {
+     "label": "Data breach in the headline",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "summary": "Attackers used credentials stolen from Ivanti's cloud service desk to access customers' Microsoft environments. They created their own app secrets, so replacing the stolen credentials alone may not remove their access.",
+    "sector": "",
+    "actors": [],
+    "malware": [],
+    "tactic": "Persistence",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "type": "news",
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "date": "2026-12-23",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+    }
+   ],
+   "signals": [
+    "Data breach"
+   ],
+   "actors": [],
+   "score": 30,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    },
+    {
+     "label": "Data breach in the headline",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "summary": "Voya Financial disclosed a breach in which attackers accessed its online portals and stole personal information of thousands of financial advisors.",
+    "sector": "Finance",
+    "actors": [],
+    "malware": [],
+    "tactic": "Exfiltration",
+    "countries": [
+     "US"
+    ]
+   }
+  },
+  {
    "id": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
    "type": "news",
    "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
@@ -4713,47 +4843,6 @@
    }
   },
   {
-   "id": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-   "type": "news",
-   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-   "date": "2026-12-21",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
-    }
-   ],
-   "signals": [
-    "Data breach"
-   ],
-   "actors": [],
-   "score": 30,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Data breach in the headline",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "summary": "Coinbase disclosed that attackers who breached identity verification vendor AU10TIX stole some customers' KYC verification information. The incident affects Coinbase users whose identity data was held by the vendor.",
-    "sector": "Finance",
-    "actors": [],
-    "malware": [],
-    "tactic": "Exfiltration",
-    "countries": []
-   }
-  },
-  {
    "id": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
    "type": "news",
    "title": "Yazio data breach exposes personal data of 26.5 million users",
@@ -4791,6 +4880,111 @@
     "actors": [],
     "malware": [],
     "tactic": "Exfiltration",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "type": "news",
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "date": "2026-12-23",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Meta says WhatsApp has started adding hybrid post-quantum protection to end-to-end encryption for one-on-one chats on mobile and web, guarding against future decryption of recorded chats.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "type": "news",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "date": "2026-12-23",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "A dual Israeli-Russian citizen pleaded guilty to laundering nearly $3 million stolen in the 2022 Nomad Bridge cryptocurrency heist, a major DeFi hack.",
+    "sector": "Finance",
+    "actors": [],
+    "malware": [],
+    "tactic": "Impact",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "type": "news",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "date": "2026-12-23",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "An attacker who breached ScyllaDB's cloud database service regained access using stolen credentials that had been deleted from its Jenkins build server, because the issuing services still accepted them.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Persistence",
     "countries": []
    }
   },
@@ -5685,41 +5879,6 @@
    }
   },
   {
-   "id": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-   "type": "news",
-   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-   "date": "2026-12-21",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Passwords stolen by infostealer malware can stay usable for months or years after the infected device is cleaned. The article explains the risk and how organizations can find exposed passwords and block their use.",
-    "sector": "",
-    "actors": [],
-    "malware": [],
-    "tactic": "Credential Access",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
    "type": "news",
    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
@@ -5751,41 +5910,6 @@
     "actors": [],
     "malware": [],
     "tactic": "",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-   "type": "news",
-   "title": "LastPass warns of new phishing attacks targeting master passwords",
-   "date": "2026-12-21",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "LastPass warned users about a phishing campaign using fake security notifications to steal master passwords and multi-factor authentication codes.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Credential Access",
     "countries": []
    }
   },
@@ -5949,16 +6073,16 @@
  ],
  "geo": {
   "window_days": 30,
-  "total": 1573,
-  "located": 1405,
+  "total": 1533,
+  "located": 1366,
   "countries": [
    {
     "cc": "US",
-    "n": 618,
+    "n": 601,
     "groups": [
      {
       "name": "n0n",
-      "n": 91
+      "n": 77
      },
      {
       "name": "2027 dataleaks",
@@ -5972,25 +6096,25 @@
     "sectors": [
      {
       "name": "Healthcare",
-      "n": 134
+      "n": 129
      },
      {
       "name": "Professional Services",
-      "n": 102
+      "n": 101
      },
      {
       "name": "Technology",
-      "n": 54
+      "n": 52
      }
     ]
    },
    {
     "cc": "GB",
-    "n": 126,
+    "n": 122,
     "groups": [
      {
       "name": "n0n",
-      "n": 57
+      "n": 54
      },
      {
       "name": "2027 dataleaks",
@@ -6004,21 +6128,21 @@
     "sectors": [
      {
       "name": "Retail & E-Commerce",
-      "n": 38
+      "n": 37
      },
      {
       "name": "Professional Services",
-      "n": 29
+      "n": 28
      },
      {
       "name": "Technology",
-      "n": 11
+      "n": 10
      }
     ]
    },
    {
     "cc": "DE",
-    "n": 70,
+    "n": 66,
     "groups": [
      {
       "name": "2027 dataleaks",
@@ -6036,25 +6160,25 @@
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 18
+      "n": 17
      },
      {
       "name": "Healthcare",
-      "n": 12
+      "n": 11
      },
      {
       "name": "Professional Services",
-      "n": 8
+      "n": 7
      }
     ]
    },
    {
     "cc": "CA",
-    "n": 53,
+    "n": 50,
     "groups": [
      {
       "name": "n0n",
-      "n": 18
+      "n": 15
      },
      {
       "name": "braincipher",
@@ -6071,12 +6195,12 @@
       "n": 7
      },
      {
-      "name": "Professional Services",
+      "name": "Retail & E-Commerce",
       "n": 6
      },
      {
-      "name": "Retail & E-Commerce",
-      "n": 6
+      "name": "Professional Services",
+      "n": 5
      }
     ]
    },
@@ -6146,7 +6270,7 @@
    },
    {
     "cc": "BR",
-    "n": 38,
+    "n": 37,
     "groups": [
      {
       "name": "thegentlemen",
@@ -6163,22 +6287,22 @@
     ],
     "sectors": [
      {
-      "name": "Professional Services",
-      "n": 6
-     },
-     {
       "name": "Technology",
       "n": 6
      },
      {
       "name": "Healthcare",
       "n": 5
+     },
+     {
+      "name": "Professional Services",
+      "n": 5
      }
     ]
    },
    {
     "cc": "AU",
-    "n": 34,
+    "n": 33,
     "groups": [
      {
       "name": "2027 dataleaks",
@@ -6200,7 +6324,7 @@
      },
      {
       "name": "Professional Services",
-      "n": 6
+      "n": 5
      },
      {
       "name": "Other",
@@ -6273,38 +6397,6 @@
     ]
    },
    {
-    "cc": "FR",
-    "n": 23,
-    "groups": [
-     {
-      "name": "alduin",
-      "n": 7
-     },
-     {
-      "name": "n0n",
-      "n": 3
-     },
-     {
-      "name": "qilin",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 4
-     },
-     {
-      "name": "Manufacturing",
-      "n": 4
-     },
-     {
-      "name": "Other",
-      "n": 4
-     }
-    ]
-   },
-   {
     "cc": "AE",
     "n": 21,
     "groups": [
@@ -6332,6 +6424,38 @@
      },
      {
       "name": "Professional Services",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "cc": "FR",
+    "n": 21,
+    "groups": [
+     {
+      "name": "alduin",
+      "n": 7
+     },
+     {
+      "name": "qilin",
+      "n": 2
+     },
+     {
+      "name": "n0n",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 4
+     },
+     {
+      "name": "Other",
+      "n": 4
+     },
+     {
+      "name": "Retail & E-Commerce",
       "n": 4
      }
     ]
@@ -6457,38 +6581,6 @@
     ]
    },
    {
-    "cc": "JP",
-    "n": 12,
-    "groups": [
-     {
-      "name": "incransom",
-      "n": 3
-     },
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "2027 dataleaks",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 5
-     },
-     {
-      "name": "Professional Services",
-      "n": 2
-     },
-     {
-      "name": "Technology",
-      "n": 2
-     }
-    ]
-   },
-   {
     "cc": "KR",
     "n": 12,
     "groups": [
@@ -6517,6 +6609,38 @@
      {
       "name": "Retail & E-Commerce",
       "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "JP",
+    "n": 11,
+    "groups": [
+     {
+      "name": "incransom",
+      "n": 3
+     },
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "2027 dataleaks",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 4
+     },
+     {
+      "name": "Professional Services",
+      "n": 2
+     },
+     {
+      "name": "Technology",
+      "n": 2
      }
     ]
    },
@@ -6585,38 +6709,6 @@
     ]
    },
    {
-    "cc": "NZ",
-    "n": 9,
-    "groups": [
-     {
-      "name": "2027 dataleaks",
-      "n": 6
-     },
-     {
-      "name": "ailock",
-      "n": 1
-     },
-     {
-      "name": "play",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 3
-     },
-     {
-      "name": "Financial Services",
-      "n": 2
-     },
-     {
-      "name": "Energy & Utilities",
-      "n": 2
-     }
-    ]
-   },
-   {
     "cc": "SG",
     "n": 9,
     "groups": [
@@ -6645,38 +6737,6 @@
      {
       "name": "Technology",
       "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "TH",
-    "n": 9,
-    "groups": [
-     {
-      "name": "lamashtu",
-      "n": 3
-     },
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "safepay",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 2
-     },
-     {
-      "name": "Agriculture and Food Production",
-      "n": 2
-     },
-     {
-      "name": "Manufacturing",
-      "n": 2
      }
     ]
    },
@@ -6745,33 +6805,65 @@
     ]
    },
    {
-    "cc": "IL",
-    "n": 7,
+    "cc": "NZ",
+    "n": 8,
     "groups": [
      {
       "name": "2027 dataleaks",
-      "n": 2
+      "n": 6
      },
      {
-      "name": "rhysida",
+      "name": "ailock",
       "n": 1
      },
      {
-      "name": "thegentlemen",
+      "name": "play",
       "n": 1
      }
     ],
     "sectors": [
      {
-      "name": "Manufacturing",
+      "name": "Financial Services",
       "n": 2
      },
      {
-      "name": "Professional Services",
+      "name": "Healthcare",
       "n": 2
      },
      {
-      "name": "Retail & E-Commerce",
+      "name": "Energy & Utilities",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "cc": "TH",
+    "n": 8,
+    "groups": [
+     {
+      "name": "lamashtu",
+      "n": 3
+     },
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "qilin",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Other",
+      "n": 2
+     },
+     {
+      "name": "Agriculture and Food Production",
+      "n": 2
+     },
+     {
+      "name": "Hospitality",
       "n": 1
      }
     ]
@@ -6933,6 +7025,38 @@
      {
       "name": "Government & Defense",
       "n": 2
+     }
+    ]
+   },
+   {
+    "cc": "IL",
+    "n": 6,
+    "groups": [
+     {
+      "name": "2027 dataleaks",
+      "n": 2
+     },
+     {
+      "name": "rhysida",
+      "n": 1
+     },
+     {
+      "name": "thegentlemen",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 2
+     },
+     {
+      "name": "Professional Services",
+      "n": 2
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 1
      }
     ]
    },
@@ -7121,70 +7245,6 @@
     ]
    },
    {
-    "cc": "DK",
-    "n": 4,
-    "groups": [
-     {
-      "name": "2027 dataleaks",
-      "n": 2
-     },
-     {
-      "name": "tempest",
-      "n": 1
-     },
-     {
-      "name": "n0n",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 1
-     },
-     {
-      "name": "Other",
-      "n": 1
-     },
-     {
-      "name": "Healthcare",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "IR",
-    "n": 4,
-    "groups": [
-     {
-      "name": "braincipher",
-      "n": 1
-     },
-     {
-      "name": "m3rx",
-      "n": 1
-     },
-     {
-      "name": "black x",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 1
-     },
-     {
-      "name": "Technology",
-      "n": 1
-     },
-     {
-      "name": "Manufacturing",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "PL",
     "n": 4,
     "groups": [
@@ -7273,6 +7333,34 @@
     ]
    },
    {
+    "cc": "DK",
+    "n": 3,
+    "groups": [
+     {
+      "name": "2027 dataleaks",
+      "n": 2
+     },
+     {
+      "name": "tempest",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 1
+     },
+     {
+      "name": "Other",
+      "n": 1
+     },
+     {
+      "name": "Healthcare",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "IE",
     "n": 3,
     "groups": [
@@ -7296,6 +7384,34 @@
      },
      {
       "name": "Professional Services",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "IR",
+    "n": 3,
+    "groups": [
+     {
+      "name": "braincipher",
+      "n": 1
+     },
+     {
+      "name": "m3rx",
+      "n": 1
+     },
+     {
+      "name": "black x",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Other",
+      "n": 1
+     },
+     {
+      "name": "Technology",
       "n": 1
      }
     ]
@@ -7669,17 +7785,6 @@
     ]
    },
    {
-    "cc": "BG",
-    "n": 1,
-    "groups": [
-     {
-      "name": "vexy ransomware",
-      "n": 1
-     }
-    ],
-    "sectors": []
-   },
-   {
     "cc": "BH",
     "n": 1,
     "groups": [
@@ -7971,42 +8076,42 @@
   "groups": [
    {
     "name": "n0n",
-    "n": 198,
+    "n": 173,
     "last": "2026-12-21",
     "sectors": [
      {
       "name": "Retail & E-Commerce",
-      "n": 53
+      "n": 48
      },
      {
       "name": "Healthcare",
-      "n": 31
+      "n": 26
      },
      {
       "name": "Financial Services",
-      "n": 15
+      "n": 14
      }
     ],
     "countries": [
      {
       "cc": "US",
-      "n": 91
+      "n": 77
      },
      {
       "cc": "GB",
-      "n": 57
+      "n": 54
      },
      {
       "cc": "CA",
-      "n": 18
+      "n": 15
      },
      {
       "cc": "DE",
-      "n": 6
+      "n": 5
      },
      {
-      "cc": "FR",
-      "n": 3
+      "cc": "IT",
+      "n": 2
      }
     ]
    },
@@ -8415,49 +8520,6 @@
     "origin": ""
    },
    {
-    "name": "safepay",
-    "n": 27,
-    "last": "2026-12-22",
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 6
-     },
-     {
-      "name": "Manufacturing",
-      "n": 6
-     },
-     {
-      "name": "Professional Services",
-      "n": 4
-     }
-    ],
-    "countries": [
-     {
-      "cc": "DE",
-      "n": 6
-     },
-     {
-      "cc": "US",
-      "n": 5
-     },
-     {
-      "cc": "ES",
-      "n": 2
-     },
-     {
-      "cc": "PH",
-      "n": 2
-     },
-     {
-      "cc": "TH",
-      "n": 2
-     }
-    ],
-    "about": "SafePay emerged in September 2024 and grew rapidly while rejecting the RaaS model, running all operations in-house. It claimed over 300 victims worldwide by mid-2025. An early high-profile attack on UK telematics firm Microlise reportedly stole 1.2 TB of data.",
-    "origin": ""
-   },
-   {
     "name": "ven0m",
     "n": 25,
     "last": "2026-12-19",
@@ -8603,6 +8665,49 @@
      }
     ],
     "about": "Play ransomware, first observed in June 2022, uses double extortion, stealing data before encryption. It has targeted numerous organizations in Latin America. Entry methods include phishing, exposed internet services and compromised valid accounts. In 2023 Symantec reported tools to enumerate and exfiltrate network data.",
+    "origin": ""
+   },
+   {
+    "name": "safepay",
+    "n": 22,
+    "last": "2026-12-22",
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 6
+     },
+     {
+      "name": "Manufacturing",
+      "n": 5
+     },
+     {
+      "name": "Technology",
+      "n": 3
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 4
+     },
+     {
+      "cc": "DE",
+      "n": 4
+     },
+     {
+      "cc": "ES",
+      "n": 2
+     },
+     {
+      "cc": "PH",
+      "n": 2
+     },
+     {
+      "cc": "SG",
+      "n": 1
+     }
+    ],
+    "about": "SafePay emerged in September 2024 and grew rapidly while rejecting the RaaS model, running all operations in-house. It claimed over 300 victims worldwide by mid-2025. An early high-profile attack on UK telematics firm Microlise reportedly stole 1.2 TB of data.",
     "origin": ""
    },
    {
@@ -8838,90 +8943,6 @@
     "origin": ""
    },
    {
-    "name": "spacebears",
-    "n": 18,
-    "last": "2026-12-22",
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 4
-     },
-     {
-      "name": "Healthcare",
-      "n": 3
-     },
-     {
-      "name": "Manufacturing",
-      "n": 3
-     }
-    ],
-    "countries": [
-     {
-      "cc": "GB",
-      "n": 3
-     },
-     {
-      "cc": "DE",
-      "n": 3
-     },
-     {
-      "cc": "BR",
-      "n": 2
-     },
-     {
-      "cc": "LK",
-      "n": 1
-     },
-     {
-      "cc": "EC",
-      "n": 1
-     }
-    ],
-    "about": "Space Bears is a double-extortion ransomware group that emerged in April 2024. It uses a polished, corporate-style leak site and leverages Phobos ransomware-as-a-service infrastructure. It targets small and medium organizations in manufacturing, technology, and healthcare across the US and Europe.",
-    "origin": ""
-   },
-   {
-    "name": "aoqin",
-    "n": 17,
-    "last": "2026-12-22",
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 4
-     },
-     {
-      "name": "Other",
-      "n": 2
-     },
-     {
-      "name": "Healthcare",
-      "n": 2
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 9
-     },
-     {
-      "cc": "CA",
-      "n": 3
-     },
-     {
-      "cc": "ES",
-      "n": 2
-     },
-     {
-      "cc": "VE",
-      "n": 1
-     },
-     {
-      "cc": "VN",
-      "n": 1
-     }
-    ]
-   },
-   {
     "name": "gorgona",
     "n": 16,
     "last": "2026-12-17",
@@ -8949,9 +8970,101 @@
       "n": 1
      }
     ]
+   },
+   {
+    "name": "metaencryptor",
+    "n": 16,
+    "last": "2026-12-18",
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 4
+     },
+     {
+      "name": "Technology",
+      "n": 4
+     },
+     {
+      "name": "Professional Services",
+      "n": 3
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 7
+     },
+     {
+      "cc": "KR",
+      "n": 7
+     },
+     {
+      "cc": "GB",
+      "n": 1
+     },
+     {
+      "cc": "MX",
+      "n": 1
+     }
+    ],
+    "about": "First observed in mid-2023, MetaEncryptor targets medium-to-large enterprises in legal, technology, logistics, manufacturing, and finance sectors, mainly in the UK, Europe, and Southeast Asia. It encrypts data with AES-256 and RSA-2048 and uses double extortion, stealing data as well as locking it.",
+    "origin": ""
+   },
+   {
+    "name": "aoqin",
+    "n": 15,
+    "last": "2026-12-22",
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 4
+     },
+     {
+      "name": "Other",
+      "n": 2
+     },
+     {
+      "name": "Education",
+      "n": 2
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 7
+     },
+     {
+      "cc": "CA",
+      "n": 3
+     },
+     {
+      "cc": "ES",
+      "n": 2
+     },
+     {
+      "cc": "VE",
+      "n": 1
+     },
+     {
+      "cc": "VN",
+      "n": 1
+     }
+    ]
    }
   ],
   "recent": [
+   {
+    "d": "2026-12-23",
+    "cc": "",
+    "g": "spirals",
+    "s": "Technology"
+   },
+   {
+    "d": "2026-12-23",
+    "cc": "US",
+    "g": "hyflock",
+    "s": "Financial Services"
+   },
    {
     "d": "2026-12-22",
     "cc": "US",
@@ -9179,24 +9292,12 @@
     "cc": "US",
     "g": "incransom",
     "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-22",
-    "cc": "US",
-    "g": "morpheus",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-22",
-    "cc": "US",
-    "g": "runsomewares",
-    "s": "Manufacturing"
    }
   ],
   "days": [
    {
     "date": "2026-11-23",
-    "n": 62
+    "n": 20
    },
    {
     "date": "2026-11-24",
@@ -9316,7 +9417,7 @@
    },
    {
     "date": "2026-12-23",
-    "n": 0
+    "n": 2
    }
   ]
  },
@@ -9465,48 +9566,48 @@
   },
   "profiles_at": "2026-12-17T12:51:08.645627+00:00",
   "since": {
-   "209811713": "2135431097999876389",
-   "50026664": "2135503734805262707",
+   "209811713": "2135677460004143548",
+   "50026664": "2135686949562179696",
    "1290332482374598658": "2135464687542112709",
-   "41258937": "2135556001919107194",
-   "4487645412": "2135533360420147383",
+   "41258937": "2135667526197776445",
+   "4487645412": "2135573117837652137",
    "54316357": "2133502563500581066",
    "935278274845974528": "2134332936618979639",
-   "217462908": "2135135786915807389",
-   "1158139840866791424": "2135506009833824670",
+   "217462908": "2135582499140927625",
+   "1158139840866791424": "2135688231555359046",
    "702994808181170176": "2133986812083511465",
    "1324374317484793856": "2135031274364403826",
-   "6821102": "2135556220765573587",
+   "6821102": "2135653324372492337",
    "964227358218649600": "2135474592470675861",
    "24683268": "2130733859905867914",
-   "1540951016": "2135436681667019094",
+   "1540951016": "2135608980164505796",
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2026-12-23T02:09:41.641742+00:00",
-   "bleepincomputer": "2026-12-23T02:09:41.641742+00:00",
-   "therecord_media": "2026-12-23T02:09:41.641742+00:00",
-   "securityweek": "2026-12-23T02:09:41.641742+00:00",
-   "unit42_intel": "2026-12-23T02:09:41.641742+00:00",
-   "esetresearch": "2026-12-23T02:09:41.641742+00:00",
-   "ciscotalos": "2026-12-23T02:09:41.641742+00:00",
-   "googlecloudsec": "2026-12-23T02:09:41.641742+00:00",
-   "msftsecintel": "2026-12-23T02:09:41.641742+00:00",
-   "vxunderground": "2026-12-23T02:09:41.641742+00:00",
-   "projectzerobugs": "2026-12-23T02:09:41.641742+00:00",
-   "thezdi": "2026-12-23T02:09:41.641742+00:00",
-   "watchtowrcyber": "2026-12-23T02:09:41.641742+00:00",
-   "sans_isc": "2026-12-23T02:09:41.641742+00:00",
-   "cisagov": "2026-12-23T02:09:41.641742+00:00",
-   "enisa_eu": "2026-12-23T02:09:41.641742+00:00",
-   "cert_eu": "2026-12-23T02:09:41.641742+00:00",
-   "shadowserver": "2026-12-23T02:09:41.641742+00:00",
-   "gossithedog": "2026-12-23T02:09:41.641742+00:00",
-   "malwaretechblog": "2026-12-23T02:09:41.641742+00:00"
+   "thehackersnews": "2026-12-23T11:22:20.518349+00:00",
+   "bleepincomputer": "2026-12-23T11:22:20.518349+00:00",
+   "therecord_media": "2026-12-23T11:22:20.518349+00:00",
+   "securityweek": "2026-12-23T11:22:20.518349+00:00",
+   "unit42_intel": "2026-12-23T11:22:20.518349+00:00",
+   "esetresearch": "2026-12-23T11:22:20.518349+00:00",
+   "ciscotalos": "2026-12-23T11:22:20.518349+00:00",
+   "googlecloudsec": "2026-12-23T11:22:20.518349+00:00",
+   "msftsecintel": "2026-12-23T11:22:20.518349+00:00",
+   "vxunderground": "2026-12-23T11:22:20.518349+00:00",
+   "projectzerobugs": "2026-12-23T11:22:20.518349+00:00",
+   "thezdi": "2026-12-23T11:22:20.518349+00:00",
+   "watchtowrcyber": "2026-12-23T11:22:20.518349+00:00",
+   "sans_isc": "2026-12-23T11:22:20.518349+00:00",
+   "cisagov": "2026-12-23T11:22:20.518349+00:00",
+   "enisa_eu": "2026-12-23T11:22:20.518349+00:00",
+   "cert_eu": "2026-12-23T11:22:20.518349+00:00",
+   "shadowserver": "2026-12-23T11:22:20.518349+00:00",
+   "gossithedog": "2026-12-23T11:22:20.518349+00:00",
+   "malwaretechblog": "2026-12-23T11:22:20.518349+00:00"
   },
   "budget": {
    "day": "2026-12-23",
-   "used": 7
+   "used": 30
   },
   "accounts": [
    {
@@ -9592,6 +9693,479 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2135688231555359046",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-23T10:45:28.000Z",
+    "text": "tl;dr I try my best to start off educational, positive, explain things, slowly devolve into anger and madness https://t.co/2Ng4lPSCCF",
+    "urls": [
+     {
+      "u": "https://t.co/2Ng4lPSCCF",
+      "d": "x.com/vxunderground/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135687625713316043",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-23T10:43:03.000Z",
+    "text": "This thing is literally all over the place. It has some cool concepts, but it's fundamentally broken and wildly inconsistent. I don't even know, bro. The more I wrote the more annoyed I got. I tried to be whimsical but it's so frustrating",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135686949562179696",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-23T10:40:22.000Z",
+    "text": "Financial services giant Voya discloses data breach affecting advisors\nhttps://t.co/KUKlIvykw2\n\nhttps://t.co/KUKlIvykw2",
+    "urls": [
+     {
+      "u": "https://t.co/KUKlIvykw2",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/KUKlIvykw2",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2135686715897413912",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-23T10:39:26.000Z",
+    "text": "Note: This is an incomplete write-up. As I kept writing I got more and more annoyed. This is incomplete. Maybe I'll finish it later.\n\nI'm actually going to do a write-up because I've seen A TON of fucking dog shit ass write-ups on \"MopsStealer\" and slop AI articles, but no one has taken the time to actually embrace the goop, so I'll do it.\n\nThe file distributed from Vimm's Lair is a stage 1 payload (as many have noted). It wild mildly interesting, but in summary the executable gives the facade of being intentionally inflated with junk characters. However, that is not the case. It does this by design to rustle your jimmies.\n\nNormally executable files have names like .text, or .data. but this malware stager had a section called \"svdehzsi\" (a totally not suspicious sounding name).\n\nsvdehzsi is filled with bullshit words, it looks like someone smashed their face on the keyboard, but between all the smashed keyboard text is XOR encrypted instructions. The stager sifts through all of the bullshit instructions and slowly, but surely, assembles a mini-loader from itself.\n\nThe mini-loader is position independent shellcode which the stage 1 loads into memory. Mini-loader then reads from a totally normal sounding section in the executable called \"pnkuabhk\". pnkuabhk is also filled with smashed-keyboard-face text. However, between these smashed-keyboard-face text is an operation flag and an instruction to decode.\n\nBasically, each part has a 0, 1, 2, 3, then a computer instruction. Operation flags for the mini-loader\n0 - AES\n1 - XOR with bullshit key\n2 - ChaCha20\n3 - XOR with bullshit key\n\nOnce it goes through pnkuabhk, finds the operation flag, decrypts the instruction, and assembles it all in-memory, it writes the actual malware payload to disk.\n\nThe actual malware written to disk is what people have labeled \"MopsStealer\", but this isn't a stealer. It is a RAT with some interesting functionality which I appreciate.\n\n\"MopsStealer\", which I'll just call Mop from now on, has what I think is a custom obfuscator? Maybe? It intentionally obfuscates itself and it is kind of annoying. It isn't like Themida or VMP. The payload has a ton of junk instructions and control-flow which goes nowhere. However, they are very silly and have clustered all the malware functionality together in the executable.\n\nI realized instead of trying to follow the malware flow, I could just look at the function offsets and work backward.\n\nReal malware code:\n0000000140001000 - 0000000140085F30\n\nJunk:\n0000000140086A70 - 0000000140087710\n\nEncryption and/or decryption code:\n0000000140087720 - 0000000140089FAC\n\nAnyway, Mop bro goes through a great deal of trouble to hide any strings it uses. I assume they're using some kind of compile-time macro. Each string has it's own unique function associated with decryption, and it is either DecryptStringA, for UTF8, or DecryptStringW for UTF-16. The DecryptString functionality is a simple XOR decryption mechanism. This introduces us to something really silly though.\n\nThroughout the payload is random variation between UTF-8 and UTF-16, wild inconsistencies, making me suspect this is partially vibe coded.\n\nSome parts of Mops manually transform UTF-8 to UTF-16, or backward from UTF-16 to UTF-8, but then sometimes it uses the Windows API to do it. They also have wrappers to the Windows API to do it ... and in other parts they don't. It makes absolutely no sense. They're not doing it to be evasive. It's dumb as hell.\n\nAt one point though instead of using their DecryptString functionality they use a hand-rolled AES encryption function to decrypt some strings. It makes absolutely no sense. It didn't hamper me in any capacity, so it can't be an anti-reverse engineering thing. If anything it made me say \"wtf is bro doing?\" because I could see the AES key and nonce clear as day.\n\nBut... they literally only use this AES segment once. What the fuck are you doing, bro?\n\nI also don't understand how wildly inconsistent the dynamic function imports are. I'll scream about that in a second too.\n\nWhen Mops starts it checks for every known VM known to man kind. It follows a very shrimple flow:\n\n1. Checks to see if it's a VM in the most retarded way possible: dynamically imports EnumDisplaySettingsW and checks to see if the refresh rate is below 50. If it's below 50, it self-implodes.\n\n2. Makes a catastrophic mistake and doesn't understand how drivers work: it checks for the presence of VM drivers by invoking GetModuleHandleA. The problem is that kernel mode drivers wouldn't be present in the user-mode process like this. You're supposed to do CreateFileW with the lpFileName parameter being something like L\"\\\\.\\VBoxMiniRdrDN\". Basically, this function will always \"pass\" because Mop is likely vibe coded slop.\n\nHere is what it checks for even though it will fail to find it literally every single time: VBoxMouse.sys, VBoxGuest.sys, VBoxSF.sys, VBoxVideo.sys, vmmouse.sys, vmhgfs.sys, vm3dmp.sys, vmci.sys, vmxnet.sys, qemupciserial.sys, qemupcivideo.sys, qemupci.sys, prl_boot.sys, prl_eth.sys, prl_fs.sys, prl_memdev.sys, prl_usb_mouse.sys, xen.sys, xenfilt.sys, xenvbd.sys, vboxdrv.sys\n\n3. Checks for device drivers... CORRECTLY. What the fuck are you doing? It calls CreateFileA on \\\\.\\VBoxMiniRdrDN, \\\\.\\HGFS, \\\\.\\prl_usb_mouse\n\nWHY DIDN'T YOU DO THAT IN PART TWO? WHAT THE FUCK ARE YOU DOING\n\n4. Does more retarded shit, tries to check if a hypervisor is present. It partially works, partially broken because it does an incorrect string comparison. I don't even feel like explaining. They're comparing the wrong strings. This will almost certainly always \"pass\".\n\n5. Checks GPU strings using the Windows COM (IDirect3D9 GetAdapterIdentifier). It looks for: Microsoft Basic Render Driver, VMware SVGA II, VMware SVGA 3D, VirtualBox Graphics Adapter, VirtualBox WDDM, QXL, Virtio GPU, Hyper-V Video, Parallels Display Adapter, Parallels Display Adapter (WDDM), Citrix Indirect Display Adapter, Standard VGA Graphics Adapter, anyrun GPU\n\nThis is fine, I guess.\n\n6. Does more dumbass shit I don't even feel like explaining. It's the same as #4.",
+    "urls": [
+     {
+      "u": "https://t.co/e1uoXwzoER",
+      "d": "x.com/ejaykayjay/sta…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135686111183663568",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-23T10:37:02.000Z",
+    "text": "ServiceNow warns of AI Platform zero-day exploited in attacks\nhttps://t.co/yBjIiOihpj\n\nhttps://t.co/yBjIiOihpj",
+    "urls": [
+     {
+      "u": "https://t.co/yBjIiOihpj",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/yBjIiOihpj",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Zero-day",
+     "Exploited in the wild"
+    ]
+   },
+   {
+    "id": "2135677460004143548",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-23T10:02:40.000Z",
+    "text": "‼️ Deleted but Not Revoked!\n\nAn attacker broke back into Scylla Cloud using stolen credentials ScyllaDB had removed from Jenkins. The issuing services still accepted them.\n\nThe attacker had already read 11 customers’ data during the initial breach.\n\nFull story → https://t.co/072wj8WlKH",
+    "urls": [
+     {
+      "u": "https://t.co/072wj8WlKH",
+      "d": "thehackernews.com/2026/12/scylla…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2135667526197776445",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-23T09:23:11.000Z",
+    "text": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day https://t.co/kI7gHOqKjG",
+    "urls": [
+     {
+      "u": "https://t.co/kI7gHOqKjG",
+      "d": "securityweek.com/cisa-calls-for…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Zero-day"
+    ]
+   },
+   {
+    "id": "2135665696512291173",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-23T09:15:55.000Z",
+    "text": "Voya Financial Discloses Data Breach Impacting Thousands https://t.co/z18TWK4B9L",
+    "urls": [
+     {
+      "u": "https://t.co/z18TWK4B9L",
+      "d": "securityweek.com/voya-financial…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2135654405416329474",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-23T08:31:03.000Z",
+    "text": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million stolen in the August 2022 Nomad Bridge crypto hack.\nhttps://t.co/0blZ0Slkuq",
+    "urls": [
+     {
+      "u": "https://t.co/0blZ0Slkuq",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135653324372492337",
+    "uid": "6821102",
+    "cat": "Vulnerabilities",
+    "at": "2026-12-23T08:26:45.000Z",
+    "text": "Wireshark's Process Metadata Capture https://t.co/I2t09FOoNx https://t.co/59s8QVnsvW",
+    "urls": [
+     {
+      "u": "https://t.co/I2t09FOoNx",
+      "d": "isc.sans.edu/diary/33650"
+     },
+     {
+      "u": "https://t.co/59s8QVnsvW",
+      "d": "pic.x.com/59s8QVnsvW"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135652335229825458",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-23T08:22:49.000Z",
+    "text": "🔐 WhatsApp is rolling out hybrid post-quantum #encryption for one-on-one chats on mobile and web.\n\nThe goal is to stop attackers from recording your encrypted messages today and decrypting them years later.\n\nDetails ↓ https://t.co/mvXloQTJX6",
+    "urls": [
+     {
+      "u": "https://t.co/mvXloQTJX6",
+      "d": "thehackernews.com/2026/12/whatsa…"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "encryption"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135648942109204589",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-23T08:09:20.000Z",
+    "text": "‼️ ALERT -- Rotating stolen #Ivanti credentials alone may not lock hackers out.\n\n#Microsoft confirms attackers created their own app secrets in customer tenants and used them to sign in.\n\nSome were set to expire in December 2028.\n\nWhat to check now → https://t.co/aarv86PHXd https://t.co/33wvKEZPnR",
+    "urls": [
+     {
+      "u": "https://t.co/aarv86PHXd",
+      "d": "thehackernews.com/2026/12/hacker…"
+     },
+     {
+      "u": "https://t.co/33wvKEZPnR",
+      "d": "pic.x.com/33wvKEZPnR"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "Ivanti",
+     "Microsoft"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135628740029784427",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-23T06:49:04.000Z",
+    "text": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks https://t.co/FU8Eb9nzpB",
+    "urls": [
+     {
+      "u": "https://t.co/FU8Eb9nzpB",
+      "d": "securityweek.com/critical-trell…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Zero-day"
+    ]
+   },
+   {
+    "id": "2135608980164505796",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-23T05:30:33.000Z",
+    "text": "I should probably add that I live in a high-rise. Exterior modifications are 100% off the table unless I want to throw hands with the HOA. \n\nWindow tint is another suggestion that doesn't work for me, because I like natural light and tint reduces inbound light by a fair amount too.",
+    "urls": [
+     {
+      "u": "https://t.co/G13Vw0MPPS",
+      "d": "x.com/MalwareTechBlo…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135602554952450512",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-23T05:05:01.000Z",
+    "text": "lmao @ people trying to claim I paid for a blue check.\n\nIt used to be a form of verification for those who met a (honestly, completely arbitrary) bar for \"notability\" in their field.\n\nThen a bunch of people started crying about \"the blue check elites\" and tried to turn it into populism. Full on \"us vs them\" nonsense. Honestly some of the most cringe shit I've ever seen.\n\nI got mine in 2017 because people kept trying to impersonate me and scam people by setting up crowd funding pages & begging for donations for \"stopping WannaCry\".\n\nThen when Elon bought Twitter, he fell for the whole \"we need to put an end to the blue checks and their reign of terror\" shtick, because he's too dense to read the room.\n\nSo he decided he was going to \"give power back to the people\" or whatever populist nonsense he said, then he removed all the existing blue checks and made it so anyone can buy one for $8/month. \n\nBut then he ran into the same problem every populist runs into. The majority of people don't actually want to remove the group they perceive to be \"the elites\", they really just want to be one of them.\n\nSo after blue checks got removed from the original holders, many of whom were actual celebrities, blue checks became no longer seen as a status symbol, thus undesirable to everyone. \n\nIn reality, the people whining about \"the blue check elite\" really just wanted to buy the perceived notoriety, not \"verification\". It was always a status symbol to them.\n\nSo they basically became unsellable, since horse-tranquilizer harry was too socially inept to read between the lines, and blue checks offered no other benefit (at the time). You just got to pay $8/month for a blue icon lmao.\n\nWhen he realized his mistake, he did a U-turn and forcibly re-enabled all the blue checks for anyone who met some internal bar for what they consider \"notability\" or whatever.\n\nBut by this time, very few of the original blue check holders wanted them back, since it was basically now an implication that you're sad enough to pay $8/month for the perception of notoriety.\n\nAt the time, there was a method to permanently remove your own blue check using a bug/feature in the platform. So many of us, myself included, kept just removing our own blue checks to avoid being billboard's for yet another Elon grift.\n\nSo Twitter built some kind of script or something to just keep forcibly re-adding them to everyone's profile. I gave up after like the 5th time of removing it and it getting put back.\n\nFortunately, they've added some features to premium since then, so it's now just a giant flag that you're a massive loser, but it still does imply you paid Elon money, even though it's free for original holders.\n\nSo there's a bit of Twitter history for you. \n\nBut, no, I don't pay for a blue check, never have, don't even want one. But I am forced to don the badge of shame, because people wanted to do social media populism 💀\n\nEvery time I think I've seen the stupidest shit ever, someone with 12 PhDs in idiocy and tomfoolery manages to raise the bar beyond what was previously thought physically possible.",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135589967330148733",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-23T04:15:00.000Z",
+    "text": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners https://t.co/h6aDDjKesT",
+    "urls": [
+     {
+      "u": "https://t.co/h6aDDjKesT",
+      "d": "securityweek.com/cyberattack-di…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135582499140927625",
+    "uid": "217462908",
+    "cat": "CTI",
+    "at": "2026-12-23T03:45:19.000Z",
+    "text": "Storm-3429 used valid client secrets for organizations' Ivanti-linked applications to sign in to their Microsoft Entra ID tenants, map users, roles, and applications through Microsoft Graph, and search mailboxes for passwords and secrets. https://t.co/T9QwAoiCYn \n\nMicrosoft assesses that the threat actor used an agentic offensive framework (AOF) to automate the activity, which in some tenants included adding client secrets and certificates to other applications, later signing in with them, and retrieving Azure storage account keys and cluster credentials.\n\nBecause these applications are registered in each organization's own tenant, only that organization can rotate, restrict, or disable them. Get detections, hunting queries, indicators of compromise (IOCs), and investigation and mitigation guidance from this Microsoft Security blog post.",
+    "urls": [
+     {
+      "u": "https://t.co/T9QwAoiCYn",
+      "d": "msft.it/6014xdlgj"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135580967657979919",
+    "uid": "217462908",
+    "cat": "CTI",
+    "at": "2026-12-23T03:39:14.000Z",
+    "text": "Microsoft has now published its full analysis of Storm-3429's campaign involving Ivanti-linked application credentials, including hunting queries, indicators of compromise, and public guidance for investigating, containing, and mitigating the activity: https://t.co/HgvSURpXL4",
+    "urls": [
+     {
+      "u": "https://t.co/HgvSURpXL4",
+      "d": "msft.it/6017xdljJ"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135578504783921302",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-23T03:29:27.000Z",
+    "text": "I was surprised how cheap it is to buy people's support & morals. If it wasn't for all the campaign financing laws that prevent immigrants from buying political support, I'd buy my way to mayor of a small town and replace the entire police department with geese. https://t.co/EyzeuL3pZB",
+    "urls": [
+     {
+      "u": "https://t.co/EyzeuL3pZB",
+      "d": "x.com/Christina__aa/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135576254552395896",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-23T03:20:30.000Z",
+    "text": "Damn, got like 1 account that wasn't an obvious bot. I guess the bait needs to be more subtle. let me try again.\n\nI think the Trump Savings account is a grift and if you're in tech making $300k/year and need 2 SpaceX shares that badly, I'll donate them to you.",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135573117837652137",
+    "uid": "4487645412",
+    "cat": "CTI",
+    "at": "2026-12-23T03:08:02.000Z",
+    "text": "Unit 42 tracked 516 automated #ClickFix replies across 386 public code repos (85 accounts, 48s median) delivering #RemusStealer behind server-side decoy swapping, plus a 1-minute webmail-stealing browser extension. Details at: https://t.co/1mpnyAVrQq https://t.co/4XmfzK9MIH",
+    "urls": [
+     {
+      "u": "https://t.co/1mpnyAVrQq",
+      "d": "bit.ly/4Dwfzqi"
+     },
+     {
+      "u": "https://t.co/4XmfzK9MIH",
+      "d": "pic.x.com/4XmfzK9MIH"
+     },
+     {
+      "u": "https://t.co/4XmfzK9MIH",
+      "d": "pic.x.com/4XmfzK9MIH"
+     },
+     {
+      "u": "https://t.co/4XmfzK9MIH",
+      "d": "pic.x.com/4XmfzK9MIH"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "ClickFix",
+     "RemusStealer"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135568840683646999",
+    "uid": "217462908",
+    "cat": "CTI",
+    "at": "2026-12-23T02:51:03.000Z",
+    "text": "CVE-2026-143945, a critical memory corruption vulnerability in the JSON.parse() function in Node.js 26, allows unauthenticated threat actors to crash affected applications and, under specific conditions, execute code on the server. https://t.co/DASHbIZ7mS \n\nMicrosoft has not observed exploitation, but public proof-of-concept code shows that a single request can crash a vulnerable application. Because the demonstrated remote code execution exploit has more restrictive requirements, denial of service is likely the more immediate threat if exploited.\n\nOrganizations should prioritize internet-facing Node.js applications that accept JSON from unauthenticated users, upgrade to Node.js 26.15.1 or later, and restart every Node.js process. Get detections, hunting queries, and mitigation guidance from this Microsoft Security blog post.",
+    "urls": [
+     {
+      "u": "https://t.co/DASHbIZ7mS",
+      "d": "msft.it/6012xdYL8"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [
+     "CVE-2026-143945"
+    ],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2135559768362082483",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-23T02:15:00.000Z",
+    "text": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks https://t.co/yRjb4ZGnHc",
+    "urls": [
+     {
+      "u": "https://t.co/yRjb4ZGnHc",
+      "d": "securityweek.com/australia-says…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2135556220765573587",
     "uid": "6821102",
@@ -12313,180 +12887,78 @@
     "cves": [],
     "kev": [],
     "signals": []
-   },
-   {
-    "id": "2134551455483015211",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-20T07:28:19.000Z",
-    "text": "You may have lost money in the stock market, but have you ever been so underwater on your investments that you log on to LinkedIn to endorse zoophilia? https://t.co/PnaqFoHY37",
-    "urls": [
-     {
-      "u": "https://t.co/PnaqFoHY37",
-      "d": "pic.x.com/PnaqFoHY37"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134527459882102789",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-20T05:52:58.000Z",
-    "text": "It's actually cringe I wrote all of this on the malware Twitter thing. I know 99% of you don't give a fuck about what I have to say about having children.\n\nBut ... I don't know, bro. I gotta say it. It's been such an incredible experience.\n\nOkay bye bye I love you",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134526379383193709",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-20T05:48:41.000Z",
-    "text": "Long night time schizo rant while I'm next to my sleep toddler. I don't expect anyone to read it all, or care, but I want to say it.\n\nHaving children is a very silly experience. It makes your brain feel funny things and it illustrates how whimsical human emotions are.\n\nI miss my child free life. It was easy. My wife and I could do whatever we wanted. We had nfinite free time. It was calm. It was awesome.\n\nHowever, I do not regret my son at all. It is possible for silly human brain to simultaneously mourn loss of something but want something else.\n\nThe love I feel for my son is incomprehensible. It cannot be described.\n\nIf there were ever a scenario where I had to choose either my life, or my sons, I would sacrifice myself immediately with zero hesitation. His life is infinitely more important and valuable than mine.\n\nIf my son was in a dire situation and needed money, I would gladly give him every penny I had. My sons happiness, security, and livelihood is infinitely more important than mine.\n\nWhenever he cries, or feels hurt, I wish there was a way I could absorb the pain from his body into mine. I would gladly endure any pain, heartache, or suffering, on behalf of my son so he could live life comfortably and care free.\n\nI have never in my entire existence felt this way about anyone or anything else.\n\nThere is something you cannot experience until you've had a child. Having a child, and bonding with it, rewires your brain and you will begin to feel things you didn't even know you could feel. Having a child is like being able to see a color someone else cannot. How could you even possibly fathom a color your brain is fundamentally incapable of understanding?\n\nIf you don't want kids, that's fine. People will say \"oHH wHAt aBoUt wHeN yoUrE oLdEr\", but if you don't want children, and you're okay accepting the possibility of dying alone (that's not me dissing people who don't want kids) then that is fine. Live your life how you want.\n\nBut I would highly recommend having a child. It will be extraordinary difficult. It will test your patience. You will be tired. You will spend a ton of money. You will constantly be worried about their safety or health. But, the love you will feel, the compassion you will experience, the joy you will experience when they experience joy, will make everything else feel microscopic.\n\nHaving a child puts a lot into perspective. You became aware of the fragility of life and your own mortality. They begin experiencing things you remember experiencing and you are suddenly teleported back to your child hood. In an odd way, it is rejuvenating. Things seem magical again.\n\nMy wife and I didn't give a fuck about Christmas, but now we spend a considerable amount of time, energy, and money, ensuring our son can have a truly special Christmas. His happiness from a Christmas tree, or something as simple as blocks he can stack up, makes you feel so fulfilled. This tiny little human being feels joy, safety, love, comfort, and he doesn't have a care in the world because we can provide this to him, our beautiful baby boy.\n\nI could rant about this for forever.\n\nHim rolling over for the first time, him crawling for the first time, him walking for the first time.\n\nThe first time he saw a tree. The first time he saw rain. The first time he saw snow. The first time he had candy. The first time he went trick or treating. The first time he saw fireworks. The first time he recognized his reflection in a mirror. The first time he touched a bunny rabbit. The first time he spoke his first words. The first time he touched grass. The first time he played in the dirt. The first time he played in the pool. The first time he played with a balloon. The first time he heard thunder. The first time he had soda.\n\nImagine not ever experiencing these things. My wife and I had the opportunity and privilege to allow someone else to experience them. It allows us to re experience joy over simple things.\n\nI don't know, dawg. It's so fucking cool and badass.",
-    "urls": [
-     {
-      "u": "https://t.co/Wwgvtr5hcB",
-      "d": "x.com/favwontmiss/st…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134520374411088304",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-20T05:24:49.000Z",
-    "text": "Some insights and advice that hopefully will help people looking to break into the tech industry.\n\nFor as long as I've been in tech (over a decade), the industry has had a huge 'no man's land' that exists between the most proficient you can get with degrees/certs, and the lowest level companies are willing to hire up.\n\nTypically, the norm sits around mid-senior level, which means you end up in a catch-22 of you need a job to reach mid-senior level, but no company is willing to hire below mid-senior level, so you can't get a job.\n\nThere are a couple of roles here and there. Unpaid internships, etc. But honestly, for as long as I've known, the tech industry has been absolutely bleak for anyone starting out. \n\nThe best I ever saw it be was the covid over-hiring frenzy, but then they just laid everyone off a couple months/years later. It's very unfortunate. Most companies would rather just hire seniors than spend the money to train juniors, which will come back to bite them sooner or later.\n\nAnother major issue is the tech economy is highly sensitive to economic conditions, especially high interest rates. Right now it's the worst I've personally seen. We're on like year 4 of mass layoffs.\n\nRight now, there's thousands of tech people out of work and desperately seeking roles. Which mean the few companies that are hiring can just take a senior or even principal level candidates, and offer them well below market pay, because they'd rather than than be unemployed.\n\nSo you're basically competing with senior and principal level engineers willing to take mid-level pay. The last job posting for a tech role that I was privy to got 500 applicants in a single day.\n\nSo you have an existing problem of the no man's land between \"I have all my certs/degrees and some projects\" and \"I have senior level work experience\". This is massively exacerbated by current economic conditions, and a completely unnecessary amount of layoffs.\n\nI don't think it will last forever, and there's some things you can do in the meantime to better position yourself for when the industry bounces back, or if you land an interview in the near future.\n\n1. Try to find some ways to upskill without a job, and make sure these are documented publicly. You want some sort of portfolio you can attach to your application to show you have practical work experience, even if you've never actually formally worked in tech. \n\nA research blog, a github, social media posts, internships, help your friend or family's small business with some tech setup, genuinely anything and everything you can think of that fits a \"work experience\" shaped box. The more the better.\n\n2. Networking. When the industry gets tough, you basically have to know someone on the inside to have a good chance of even making it to the interview stage. And even then, right now, it's still not guaranteed.\n\nAnd by this I don't mean cold calling/DM'ing or aggressively persuing people, I mean just getting to know people normally like how you would as a friend. Interacting with people on Twitter, LinkedIn, and similar platforms is great for this.\n\nPosting research/projects online, even via social media, is a great way to get in front of the right people. There's a lot of tech leads who scout social media and random blogs for talent. They're a good way to bypass job-application hell. In many cases they can fast-track you straight to an interview, or even all the way to a formal job offer.\n\nThis is how I personally got my first 20 or so job offers. A combination of maintaining a public portfolio + just chatting with other tech people on Twitter. They weren't joke roles either. I was getting $100 - $120k  offers despite no degrees or certs at all ($143 - 170k adjusted for inflation).\n\n3. Don't over-emphasize certification or degrees. While people will swear up and down you need degree and certs, you absolutely don't, and putting too much emphasis on them can take away from showcasing your practical experience.\n\nI personally don't even read the qualifications section of candidates resumes. I go straight to trying to infer their real-world experience. Try experimenting with your resume. Make one tailored towards qualifications and another tailored towards projects/research, and see which one performs better.\n\nI actually got a formal job offer at GCHQ with a resume that was just links to blog posts I wrote, and a brief summary of each article and why they should care (though, bear in mind this was before the layoff apocalypse, the bar is a lot higher now, but showcasing practical experience really does work).\n\n4. Stay far away from the \"why are clueless people being hired and I'm not\" line of thinking. It'll send you into a tailspin and It's also a massive red flag to hiring managers. Focus on your strengths and upskilling, don't focus on other people's weakness (even if they 100% deserve it). That a late-career \"idgaf anymore\" move. Doing it early on in your career will hurt your prospect.\n\n5. Understand that really it is 90% the economy / industry being a dumpster fire right now, and not you. Things will get better, but you have to keep positive and keep trying. The more positive you are, even when everything sucks, the easier networking and portfolio building will be.\n\n7. If you can, take jobs that are adjacent to you area of interest, but still look like career experience on paper. Most employers can't tell the difference between actual experience and \"worked for friend's dad's law office fixing the printer\". Don't commit lie or commit fraud, but do use everything at your disposal.\n\nMost people embellish their career experience (some to the level of outright fraud), so you need to find the right balance between being competing with them, while also not lying, or ending up in an interview where the interviewer can see you're way out of your depth. \n\nBest of luck to everyone job hunting, and I hope the industry gets its act together soon.",
-    "urls": [
-     {
-      "u": "https://t.co/HxZxd6ygQ1",
-      "d": "x.com/DISSOLVED__GIR…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134490040340295945",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-20T03:24:17.000Z",
-    "text": "I hate giving things promotions or shout outs, but I swear on my life this thing was badass and wasn't a bitch about goop. It was beautiful. It was like Jesus was bonking goop with me",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134489855161770026",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-20T03:23:33.000Z",
-    "text": "Bro, my buddy hits me up and he tells me he's doing some kind of AI start up thingy for cybersecurity and goop and stuff.\n\nI don't understand any of it because I'm not an AI nerd, I'm just a malware guy.\n\nAnyway, he asks me to test out his AI thingie. I share my screen, show him how I use AI with IDA. His AI thingie was DeepSeek 12 something something abliterated and some other bullshit\n\nDawg, fuck OpenAI, fuck Anthropic, I don't know what the fuck my guy hooked me up with, but this was MEGA ULTRA FUCK OFF 9000 cooking.\n\nThis fucking thing was RIPPING. It wasn't super fast like Chatguy or Claude, but bro, this thing was so fucking badass. I was getting gassed up shadow boxing in my whitey tighties.\n\nI can also assert with HIGH confidence this thing wasn't wrong either. This thing knew exactly what the fuck it was talking about.\n\nI'm so gassed up bro, when I get a chance tomorrow or Monday I swear to God I'm using this shit\n\nI don't want to sound like a shill, I don't shill shit, but bro, if you're a nerd who needs AI that isn't a bitch, when or if my buddy launches this shit, you gotta try it bro, it was fucking badass.\n\nAnyway, I've never been so happy about an AI thingie. This thing was awesome bro.",
-    "urls": [
-     {
-      "u": "https://t.co/YLdvuc3id6",
-      "d": "pic.x.com/YLdvuc3id6"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
    }
   ],
   "digest": {
-   "key": "v1|2135203837363531790,2135212481027211267,2135215185048834239,2135216260254154973,2135223813390713116,2135231355646558342,2135238904156651706,2135253059005735292,2135254015017410877,2135267064583700720,2135267797265772634,2135282112538517976,2135299256730689596,2135313808516116515,2135315968591098107,2135332467942801829,2135346920478384541,2135347345101590910,2135349183838146846,2135350706907275512,2135351016090648628,2135351122458214506,2135366998544576930,2135368388390146435,2135371994652983720,2135377829197992361,2135378576471969924,2135383399523369396,2135384120330961199,2135385242525421994,2135385923500364092,2135388765317378516,2135389424481628309,2135393394709180849,2135399254109597935,2135399800455704714,2135402794462908502,2135413150979596546,2135414142597046513,2135424134930911443,2135426331198525893,2135427566421069873,2135428373598044654,2135431097999876389,2135434681935872052,2135436681667019094,2135442748144767458,2135444298946490792,2135444517465497977,2135448106376351899,2135452616683336039,2135455207098331468,2135464687542112709,2135468184010453060,2135474592470675861,2135486903084343705,2135503734805262707,2135506009833824670,2135533360420147383,2135555993526583787,2135556001919107194,2135556220765573587",
-   "overview": "Attackers are actively exploiting several flaws, including a MirthConnect bug and Apple zero-days, while AI-linked intrusions, poisoned packages, phishing kits and large breaches continue.",
+   "key": "v1|2135346920478384541,2135347345101590910,2135349183838146846,2135350706907275512,2135351016090648628,2135351122458214506,2135366998544576930,2135368388390146435,2135371994652983720,2135377829197992361,2135378576471969924,2135383399523369396,2135384120330961199,2135385242525421994,2135385923500364092,2135388765317378516,2135389424481628309,2135393394709180849,2135399254109597935,2135399800455704714,2135402794462908502,2135413150979596546,2135414142597046513,2135424134930911443,2135426331198525893,2135427566421069873,2135428373598044654,2135431097999876389,2135434681935872052,2135436681667019094,2135442748144767458,2135444298946490792,2135444517465497977,2135448106376351899,2135452616683336039,2135455207098331468,2135464687542112709,2135468184010453060,2135474592470675861,2135486903084343705,2135503734805262707,2135506009833824670,2135533360420147383,2135555993526583787,2135556001919107194,2135556220765573587,2135559768362082483,2135568840683646999,2135573117837652137,2135576254552395896,2135578504783921302,2135580967657979919,2135582499140927625,2135589967330148733,2135602554952450512,2135608980164505796,2135628740029784427,2135648942109204589,2135652335229825458,2135653324372492337,2135654405416329474,2135665696512291173,2135667526197776445,2135677460004143548,2135686111183663568,2135686715897413912,2135686949562179696,2135687625713316043,2135688231555359046",
+   "overview": "Active exploitation of ServiceNow and MirthConnect flaws, Microsoft-tracked credential abuse of Ivanti-linked Entra apps, and malicious package campaigns dominate today's defender-relevant reporting.",
    "themes": [
     {
-     "title": "Actively exploited MirthConnect and Apple flaws",
-     "summary": "Unit42 reports in-the-wild exploitation of CVE-2026-128050 in MirthConnect less than 13 hours after publication, with RCE used to harvest cloud and AI API keys. Two posts describe Apple zero-days exploited in targeted attacks; one names CVE-2026-145459 and says it allows arbitrary code execution, with a fix in iOS 27.3.1.",
+     "title": "Zero-days exploited in ServiceNow, MirthConnect, Trellix",
+     "summary": "Several posts report in-the-wild exploitation of flaws. Unit 42 saw attackers exploit CVE-2026-128050 in MirthConnect less than 13 hours after publication, using RCE to harvest cloud and AI API keys, and published IOCs. BleepinComputer and SecurityWeek both report a ServiceNow AI Platform zero-day exploited in attacks, with CISA urging urgent patching. SecurityWeek also links critical Trellix vulnerabilities to zero-",
      "posts": [
       "2135434681935872052",
-      "2135203837363531790",
-      "2135315968591098107"
+      "2135686111183663568",
+      "2135667526197776445",
+      "2135628740029784427"
      ],
      "cves": [
-      "CVE-2026-128050",
-      "CVE-2026-145459"
+      "CVE-2026-128050"
      ],
      "level": "red",
      "sources": 3
     },
     {
-     "title": "Ivanti breach linked to AI-assisted Storm-3429",
-     "summary": "The Hacker News says Microsoft linked the Ivanti breach to Storm-3429, a suspected AI-assisted campaign that abused stolen app credentials to search Microsoft 365 mailboxes and maintain access. BleepinComputer and The Hacker News both report that Ivanti has taken its cloud ITSM service offline.",
+     "title": "Breaches exposing credentials and customer data",
+     "summary": "The W3C says an attacker exploited a critical HTML validator flaw (CVSS 9.8), spent 32 hours inside its network, stole password hashes, and reset all account passwords. ScyllaDB's Scylla Cloud was re-breached using credentials it had removed from Jenkins, because the issuing services still accepted them. Insurer Sompo warned of a breach exposing 27.6 million records.",
      "posts": [
-      "2135216260254154973",
-      "2135332467942801829"
+      "2135431097999876389",
+      "2135677460004143548",
+      "2135503734805262707"
      ],
      "cves": [],
      "level": "orange",
      "sources": 2
     },
     {
-     "title": "Large data breaches exposing millions of records",
-     "summary": "Several breaches disclosed in recent posts have large exposure counts: Sompo warns of 27.6 million records, Guitar Center's breach affects nearly 4.4 million people, and Quest Diagnostics' affects 2.45 million. The W3C was also breached after a critical HTML validator flaw was exploited, exposing password hashes, and the organization reset all account passwords.",
+     "title": "Storm-3429 abuses Ivanti-linked app credentials in Entra ID",
+     "summary": "Microsoft Security Intelligence and The Hacker News both describe Storm-3429 using valid client secrets tied to Ivanti-linked applications to sign into Entra ID tenants, enumerate users and roles via Microsoft Graph, and search mailboxes for secrets. Microsoft assesses the activity was automated with an agentic offensive framework. Attackers created their own app secrets, some expiring December 2028, so rotating stol",
      "posts": [
-      "2135503734805262707",
-      "2135431097999876389",
-      "2135212481027211267",
-      "2135223813390713116"
-     ],
-     "cves": [],
-     "level": "orange",
-     "sources": 3
-    },
-    {
-     "title": "Malicious packages and AI skills poison developer supply chains",
-     "summary": "Hackers compromised the PyMilvus release pipeline to publish a malicious PyPI package aimed at cloud, GitHub and AI developer secrets, though a bug blocked data theft. Separately, a malware campaign grew to 9,100 malicious AI agent skills stealing Windows credentials, and Vercel has removed them, but malicious GitHub repositories keep appearing.",
-     "posts": [
-      "2135388765317378516",
-      "2135389424481628309"
+      "2135648942109204589",
+      "2135582499140927625",
+      "2135580967657979919"
      ],
      "cves": [],
      "level": "green",
-     "sources": 1
+     "sources": 2
     },
     {
-     "title": "Phishing kits bypass MFA and impersonate tax agencies",
-     "summary": "The Hacker News describes a 'Demon Cookies' phishing kit that hijacks Microsoft 365 accounts even with MFA enabled, using fake Adobe Sign lures across 7 control panels in 7 countries. A Unit42 report describes a phishing campaign impersonating the Israel Tax Authority that silently installs an RMM tool, with three active C2 hosts.",
+     "title": "Malicious AI skills and PyPI package supply chain attacks",
+     "summary": "Reports describe supply chain abuse targeting developers. The skills[.]sh campaign has grown to 9,100 malicious AI agent skills, and Vercel has removed them, though malicious GitHub repositories keep appearing and a variant harvests macOS and Linux machine details. Separately, attackers compromised the PyMilvus release pipeline to publish a malicious PyPI package aimed at cloud credentials, GitHub tokens and AI devel",
+     "posts": [
+      "2135389424481628309",
+      "2135388765317378516",
+      "2135413150979596546"
+     ],
+     "cves": [],
+     "level": "green",
+     "sources": 2
+    },
+    {
+     "title": "Phishing and infostealers bypass MFA and target users",
+     "summary": "Unit 42 reports 516 automated ClickFix replies across 386 public code repositories delivering RemusStealer, with a webmail-stealing browser extension. A separate Unit 42 post describes a phishing campaign impersonating the Israel Tax Authority that silently installs an RMM tool, with three active C2 hosts. The Hacker News reports the Demon Cookies kit hijacks Microsoft 365 accounts even when MFA is enabled, using fak",
      "posts": [
       "2135428373598044654",
-      "2135468184010453060"
+      "2135468184010453060",
+      "2135573117837652137"
      ],
      "cves": [],
      "level": "green",
      "sources": 2
     }
    ],
-   "based_on": 62,
-   "at": "2026-12-23T02:09:41Z",
+   "based_on": 69,
+   "at": "2026-12-23T11:22:20Z",
    "model": "claude-haiku-5-5"
   }
  },
