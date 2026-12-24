@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T08:42:49Z",
+ "generated": "2026-12-24T17:11:35Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1867,
  "counts": {
   "red": 28,
-  "orange": 51,
-  "green": 51
+  "orange": 52,
+  "green": 50
  },
  "sources": [
   {
@@ -54,7 +54,7 @@
   "totals": {
    "kev_window": 75,
    "ransomware": 1,
-   "epss_high": 14,
+   "epss_high": 15,
    "epss_known": 75,
    "news": 55
   },
@@ -213,7 +213,7 @@
    },
    {
     "name": "50 to 89%",
-    "n": 9
+    "n": 10
    },
    {
     "name": "10 to 49%",
@@ -221,7 +221,7 @@
    },
    {
     "name": "Under 10%",
-    "n": 44
+    "n": 43
    },
    {
     "name": "No score yet",
@@ -369,7 +369,7 @@
   "signals": [
    {
     "name": "Zero-day",
-    "n": 3
+    "n": 4
    },
    {
     "name": "Exploited in the wild",
@@ -381,7 +381,11 @@
    },
    {
     "name": "Data breach",
-    "n": 10
+    "n": 11
+   },
+   {
+    "name": "Critical flaw",
+    "n": 1
    }
   ],
   "actors": [
@@ -420,32 +424,12 @@
     ]
    },
    {
-    "name": "DarkSwordBroker",
-    "n": 1,
-    "links": [
-     {
-      "label": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
-     }
-    ]
-   },
-   {
     "name": "Demon Cookies",
     "n": 1,
     "links": [
      {
       "label": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
       "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
-     }
-    ]
-   },
-   {
-    "name": "GhostBroker",
-    "n": 1,
-    "links": [
-     {
-      "label": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
      }
     ]
    },
@@ -500,12 +484,32 @@
     ]
    },
    {
-    "name": "The Cabal",
+    "name": "ValleyRAT",
     "n": 1,
     "links": [
      {
-      "label": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+      "label": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+     }
+    ]
+   },
+   {
+    "name": "WA Sync",
+    "n": 1,
+    "links": [
+     {
+      "label": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+     }
+    ]
+   },
+   {
+    "name": "Winos 4.0",
+    "n": 1,
+    "links": [
+     {
+      "label": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
      }
     ]
    }
@@ -540,6 +544,11 @@
     "cve": "CVE-2026-156442",
     "n": 1,
     "kev": true
+   },
+   {
+    "cve": "CVE-2026-107101",
+    "n": 1,
+    "kev": false
    },
    {
     "cve": "CVE-2026-155101",
@@ -619,6 +628,68 @@
    "ai": {
     "what": "Software framework for Windows applications",
     "summary": "An outsider with no login can send a specially crafted web request that makes an affected ASP.NET application run their code. Anyone running such web applications should apply the Microsoft update."
+   }
+  },
+  {
+   "id": "CVE-2026-125615",
+   "type": "vuln",
+   "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "cve": "CVE-2026-125615",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "date": "2026-12-23",
+   "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-26",
+   "epss": 0.74634,
+   "cvss": {
+    "score": 9.3,
+    "version": "4.0",
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    },
+    {
+     "label": "CISA advisories",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "cwes": [
+    "CWE-78"
+   ],
+   "score": 94,
+   "level": "red",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 75% chance of exploitation in 30 days",
+     "points": 19
+    },
+    {
+     "label": "CVSS 9.3 critical severity",
+     "points": 10
+    },
+    {
+     "label": "Added in the last 7 days",
+     "points": 10
+    },
+    {
+     "label": "In the news this week",
+     "points": 5
+    }
+   ],
+   "ai": {
+    "what": "Blogging and website publishing software",
+    "summary": "Anyone online can run commands on the server without logging in, using a crafted request to the setup tool. Website owners running it should patch at once."
    }
   },
   {
@@ -740,7 +811,7 @@
    "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "due": "2026-12-18",
-   "epss": 0.86046,
+   "epss": 0.83586,
    "cvss": {
     "score": 9.8,
     "version": "3.1",
@@ -758,7 +829,7 @@
    "cwes": [
     "CWE-287"
    ],
-   "score": 87,
+   "score": 86,
    "level": "red",
    "reasons": [
     {
@@ -766,8 +837,8 @@
      "points": 50
     },
     {
-     "label": "EPSS 86% chance of exploitation in 30 days",
-     "points": 22
+     "label": "EPSS 84% chance of exploitation in 30 days",
+     "points": 21
     },
     {
      "label": "CVSS 9.8 critical severity",
@@ -903,7 +974,7 @@
    "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "due": "2026-12-19",
-   "epss": 0.75921,
+   "epss": 0.71915,
    "cvss": {
     "score": 9.8,
     "version": "3.1",
@@ -921,7 +992,7 @@
    "cwes": [
     "CWE-22"
    ],
-   "score": 84,
+   "score": 83,
    "level": "red",
    "reasons": [
     {
@@ -929,8 +1000,8 @@
      "points": 50
     },
     {
-     "label": "EPSS 76% chance of exploitation in 30 days",
-     "points": 19
+     "label": "EPSS 72% chance of exploitation in 30 days",
+     "points": 18
     },
     {
      "label": "CVSS 9.8 critical severity",
@@ -944,68 +1015,6 @@
    "ai": {
     "what": "Web application firewall appliance",
     "summary": "An unauthenticated attacker can use path traversal in the admin interface to bypass login and perform actions as an administrator. Anyone running this appliance should patch urgently."
-   }
-  },
-  {
-   "id": "CVE-2026-125615",
-   "type": "vuln",
-   "title": "Six Apart Movable Type OS Command Injection Vulnerability",
-   "cve": "CVE-2026-125615",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "date": "2026-12-23",
-   "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-26",
-   "epss": 0.26413,
-   "cvss": {
-    "score": 9.3,
-    "version": "4.0",
-    "severity": "CRITICAL",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
-    },
-    {
-     "label": "CISA advisories",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-    }
-   ],
-   "cwes": [
-    "CWE-78"
-   ],
-   "score": 82,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 26% chance of exploitation in 30 days",
-     "points": 7
-    },
-    {
-     "label": "CVSS 9.3 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    },
-    {
-     "label": "In the news this week",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Blogging and website publishing software",
-    "summary": "Anyone online can run commands on the server without logging in, using a crafted request to the setup tool. Website owners running it should patch at once."
    }
   },
   {
@@ -1243,7 +1252,7 @@
    "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "due": "2026-12-26",
-   "epss": 0.00817,
+   "epss": 0.01404,
    "cvss": {
     "score": 9.1,
     "version": "3.1",
@@ -1783,7 +1792,7 @@
    "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "due": "2026-12-26",
-   "epss": 0.00457,
+   "epss": 0.00868,
    "cvss": {
     "score": 7.7,
     "version": "3.1",
@@ -1813,7 +1822,7 @@
      "points": 50
     },
     {
-     "label": "EPSS 0% chance of exploitation in 30 days",
+     "label": "EPSS 1% chance of exploitation in 30 days",
      "points": 0
     },
     {
@@ -1845,7 +1854,7 @@
    "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "due": "2026-12-26",
-   "epss": 0.00759,
+   "epss": 0.01172,
    "cvss": {
     "score": 8.7,
     "version": "4.0",
@@ -2920,6 +2929,56 @@
    }
   },
   {
+   "id": "CVE-2026-154269",
+   "type": "vuln",
+   "title": "Drupal Core Missing Authorization Vulnerability",
+   "cve": "CVE-2026-154269",
+   "vendor": "Drupal",
+   "product": "Core",
+   "date": "2026-12-17",
+   "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-20",
+   "epss": 0.11303,
+   "cvss": {
+    "score": 5.3,
+    "version": "3.1",
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "by": "CISA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    }
+   ],
+   "cwes": [
+    "CWE-862"
+   ],
+   "score": 63,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 11% chance of exploitation in 30 days",
+     "points": 3
+    },
+    {
+     "label": "Added in the last 7 days",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Website content management system",
+    "summary": "Anyone on the internet, without logging in, can view information that should stay restricted on affected websites. Site owners and administrators should apply the update promptly."
+   }
+  },
+  {
    "id": "CVE-2026-145717",
    "type": "vuln",
    "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
@@ -3673,56 +3732,6 @@
    "ai": {
     "what": "Business collaboration and conferencing server",
     "summary": "Built-in hidden service passwords let outsiders without any login create and schedule conferences and view meeting details. Organisations using these meeting features should patch and review access."
-   }
-  },
-  {
-   "id": "CVE-2026-154269",
-   "type": "vuln",
-   "title": "Drupal Core Missing Authorization Vulnerability",
-   "cve": "CVE-2026-154269",
-   "vendor": "Drupal",
-   "product": "Core",
-   "date": "2026-12-17",
-   "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-20",
-   "epss": 0.01687,
-   "cvss": {
-    "score": 5.3,
-    "version": "3.1",
-    "severity": "MEDIUM",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-    "by": "CISA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
-    }
-   ],
-   "cwes": [
-    "CWE-862"
-   ],
-   "score": 60,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 2% chance of exploitation in 30 days",
-     "points": 0
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "what": "Website content management system",
-    "summary": "Anyone on the internet, without logging in, can view information that should stay restricted on affected websites. Site owners and administrators should apply the update promptly."
    }
   },
   {
@@ -4661,6 +4670,47 @@
    }
   },
   {
+   "id": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "type": "news",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "date": "2026-12-24",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    }
+   ],
+   "signals": [
+    "Zero-day"
+   ],
+   "actors": [],
+   "score": 40,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    },
+    {
+     "label": "Zero-day in the headline",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "PaperCut warned that hackers are using AI tools to chain vulnerabilities in internet-facing PaperCut NG and MF servers in zero-day attacks.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Initial Access",
+    "countries": []
+   }
+  },
+  {
    "id": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
    "type": "news",
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -4746,6 +4796,90 @@
     "tactic": "Impact",
     "countries": [
      "US"
+    ]
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "type": "news",
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "date": "2026-12-24",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+    }
+   ],
+   "signals": [
+    "Critical flaw"
+   ],
+   "actors": [],
+   "score": 30,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    },
+    {
+     "label": "Critical flaw in the headline",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "summary": "MongoDB warned of a critical Ops Manager flaw that lets attackers reset the Global Owner account password and gain full administrative privileges.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Privilege Escalation",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "type": "news",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "date": "2026-12-24",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+    }
+   ],
+   "signals": [
+    "Data breach"
+   ],
+   "actors": [],
+   "score": 30,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    },
+    {
+     "label": "Data breach in the headline",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "summary": "KFC Japan disclosed a breach of a third-party cloud analytics service exposing personal data of up to 17.45 million customers of its app.",
+    "sector": "Retail",
+    "actors": [],
+    "malware": [],
+    "tactic": "Exfiltration",
+    "countries": [
+     "JP"
     ]
    }
   },
@@ -5242,6 +5376,294 @@
    }
   },
   {
+   "id": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "type": "news",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "date": "2026-12-24",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [
+    "CVE-2026-107101"
+   ],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "European cybersecurity agencies warned that attackers are actively exploiting three critical Trellix HX appliance flaws, including an authentication bypass that can expose protected information.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Initial Access",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "type": "news",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "date": "2026-12-24",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "JFrog reported a coordinated campaign using more than 40 named Hugging Face repositories with malicious pickle payloads and crafted model files to probe AI model infrastructure.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Initial Access",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "type": "news",
+   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+   "date": "2026-12-24",
+   "sources": [
+    "The Record"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Record",
+     "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "SpaceX confirmed it imposed a speed limit that cut satellite internet to Ukrainian military drones in October, two months after Elon Musk said such decisions rested with the US government.",
+    "sector": "Defense",
+    "actors": [],
+    "malware": [],
+    "tactic": "",
+    "countries": [
+     "UA"
+    ]
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "type": "news",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "date": "2026-12-24",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Microsoft warned of an unpatched Windows SMB flaw letting attackers read, modify, or delete shared files without valid credentials, and shared mitigations for it.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Initial Access",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "type": "news",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "date": "2026-12-24",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "A weekly roundup covering a hijacked newsroom tip line, a malicious AI model repository, an 83-country botnet, and 17 other security stories.",
+    "sector": "",
+    "actors": [],
+    "malware": [],
+    "tactic": "",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "type": "news",
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "date": "2026-12-24",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Guardio Labs found a card-skimming operation on more than 300 payment pages in eight countries, including parking fine, utility, tax and social security portals, after a US newspaper breach.",
+    "sector": "Government",
+    "actors": [],
+    "malware": [],
+    "tactic": "Collection",
+    "countries": [
+     "US"
+    ]
+   }
+  },
+  {
+   "id": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+   "type": "news",
+   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+   "date": "2026-12-24",
+   "sources": [
+    "The Record"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Record",
+     "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "The Pentagon is turning to private-sector firms to strengthen its offensive cyber capabilities, a shift from the more restrained approach of earlier administrations.",
+    "sector": "Government",
+    "actors": [],
+    "malware": [],
+    "tactic": "",
+    "countries": [
+     "US"
+    ]
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "type": "news",
+   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "date": "2026-12-24",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "PaperCut warned that attackers are using AI tools to build multi-step attacks against internet-exposed PaperCut NG/MF servers, which are the affected systems in this targeted exploitation campaign.",
+    "sector": "",
+    "actors": [],
+    "malware": [],
+    "tactic": "Initial Access",
+    "countries": []
+   }
+  },
+  {
    "id": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
    "type": "news",
    "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
@@ -5504,43 +5926,6 @@
    }
   },
   {
-   "id": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-   "type": "news",
-   "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-   "date": "2026-12-23",
-   "sources": [
-    "The Record"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Record",
-     "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Cegid, a Lyon-based accounting and payroll software maker with 750,000 customers in 130 countries, is investigating a security problem affecting two services. Hackers are reportedly testing bank accounts.",
-    "sector": "Finance",
-    "actors": [],
-    "malware": [],
-    "tactic": "Impact",
-    "countries": [
-     "FR"
-    ]
-   }
-  },
-  {
    "id": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
    "type": "news",
    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -5572,41 +5957,6 @@
     "actors": [],
     "malware": [],
     "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-   "type": "news",
-   "title": "Suspected scam compound boss extradited to US from Japan",
-   "date": "2026-12-23",
-   "sources": [
-    "The Record"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Record",
-     "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Chinese national Su Yuanmiao, a suspected leader of Southeast Asian scam operations, was extradited from Japan and appeared in a U.S. federal court, the first such suspect brought to the U.S. on these charges.",
-    "sector": "Finance",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
     "countries": []
    }
   },
@@ -6162,41 +6512,6 @@
    }
   },
   {
-   "id": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-   "type": "news",
-   "title": "Archetyp dark web marketplace admin gets nine years in prison",
-   "date": "2026-12-22",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A German court sentenced the founder of Archetyp Market, a major dark web drug marketplace shut down in June 2025, to nine years in prison.",
-    "sector": "",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
    "type": "news",
    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
@@ -6228,82 +6543,6 @@
     "actors": [],
     "malware": [],
     "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-   "type": "news",
-   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-   "date": "2026-12-22",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
-    }
-   ],
-   "signals": [],
-   "actors": [
-    "The Cabal"
-   ],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "USPS confirmed a cybersecurity incident after the extortion group The Cabal claimed it stole customer, employee, and financial data from the agency.",
-    "sector": "Government",
-    "actors": [
-     "The Cabal"
-    ],
-    "malware": [],
-    "tactic": "Exfiltration",
-    "countries": [
-     "US"
-    ]
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "type": "news",
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "date": "2026-12-22",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Threat actors flooded Vercel's skills.sh rankings with thousands of malicious AI agent skills that deliver Windows malware. The malware steals browser data, crypto wallets, and Steam and Roblox sessions. Vercel removed about 9,100 of them.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Credential Access",
     "countries": []
    }
   },
@@ -6343,224 +6582,6 @@
      "Demon Cookies"
     ],
     "tactic": "Credential Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-   "type": "news",
-   "title": "German police investigate teen behind AI-built Prime Market drug platform",
-   "date": "2026-12-22",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "German authorities identified a teenager suspected of running the Prime Market darkweb drug platform, which was reportedly built using AI agents.",
-    "sector": "",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": [
-     "DE"
-    ]
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-   "type": "news",
-   "title": "Your Post-Quantum Migration Needs Five Deadlines",
-   "date": "2026-12-21",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Chrome has set a March 2027 post-quantum deadline and NIST plans an earlier date than 2030. Anthropic published a theoretical quantum attack on ML-KEM and ML-DSA, which does not break either standard.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-   "type": "news",
-   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-   "date": "2026-12-21",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
-    }
-   ],
-   "signals": [],
-   "actors": [
-    "DarkSwordBroker",
-    "GhostBroker"
-   ],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A fraudulent investment platform, AuroraEx, distributes Android and iOS malware to users, targeting over 150 crypto wallet apps, according to ESET.",
-    "sector": "Cryptocurrency",
-    "actors": [],
-    "malware": [
-     "GhostBroker",
-     "DarkSwordBroker"
-    ],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "type": "news",
-   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-   "date": "2026-12-21",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Attacker code ran in builds of Gemini CLI, Genesis, tRPC and other open-source projects via unmerged pull requests. An exposed API key used in Gemini CLI test jobs could be downloaded; no theft confirmed.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Execution",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "type": "news",
-   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-   "date": "2026-12-21",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Nearly 5,000 fake AI coding agent skills flooded the skills.sh directory, inflating rankings and tricking agents into installing a Windows information stealer, per JFrog.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "type": "news",
-   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "date": "2026-12-21",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A weekly security roundup covering a 24-year-old database bug made public, a WeChat zero-click issue, Microsoft 365 spoofing, a Redis compromise, AI passcode guessing, and other threats.",
-    "sector": "",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
     "countries": []
    }
   },
@@ -6648,12 +6669,12 @@
  ],
  "geo": {
   "window_days": 30,
-  "total": 1550,
-  "located": 1367,
+  "total": 1547,
+  "located": 1365,
   "countries": [
    {
     "cc": "US",
-    "n": 601,
+    "n": 599,
     "groups": [
      {
       "name": "n0n",
@@ -6675,7 +6696,7 @@
      },
      {
       "name": "Professional Services",
-      "n": 104
+      "n": 103
      },
      {
       "name": "Technology",
@@ -6844,38 +6865,6 @@
     ]
    },
    {
-    "cc": "IT",
-    "n": 35,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 6
-     },
-     {
-      "name": "emperador",
-      "n": 5
-     },
-     {
-      "name": "akira",
-      "n": 4
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 7
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 7
-     },
-     {
-      "name": "Other",
-      "n": 5
-     }
-    ]
-   },
-   {
     "cc": "AU",
     "n": 34,
     "groups": [
@@ -6904,6 +6893,38 @@
      {
       "name": "Other",
       "n": 4
+     }
+    ]
+   },
+   {
+    "cc": "IT",
+    "n": 34,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 6
+     },
+     {
+      "name": "emperador",
+      "n": 5
+     },
+     {
+      "name": "akira",
+      "n": 4
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 7
+     },
+     {
+      "name": "Manufacturing",
+      "n": 6
+     },
+     {
+      "name": "Other",
+      "n": 5
      }
     ]
    },
@@ -7096,6 +7117,38 @@
     ]
    },
    {
+    "cc": "KR",
+    "n": 13,
+    "groups": [
+     {
+      "name": "metaencryptor",
+      "n": 7
+     },
+     {
+      "name": "obsoft",
+      "n": 1
+     },
+     {
+      "name": "tempest",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 6
+     },
+     {
+      "name": "Technology",
+      "n": 4
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "TR",
     "n": 13,
     "groups": [
@@ -7124,38 +7177,6 @@
      {
       "name": "Transportation",
       "n": 3
-     }
-    ]
-   },
-   {
-    "cc": "KR",
-    "n": 12,
-    "groups": [
-     {
-      "name": "metaencryptor",
-      "n": 7
-     },
-     {
-      "name": "tempest",
-      "n": 1
-     },
-     {
-      "name": "thegentlemen",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 6
-     },
-     {
-      "name": "Technology",
-      "n": 4
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 1
      }
     ]
    },
@@ -8917,15 +8938,15 @@
    },
    {
     "name": "incransom",
-    "n": 40,
+    "n": 38,
     "last": "2026-12-22",
     "sectors": [
      {
-      "name": "Professional Services",
-      "n": 7
+      "name": "Healthcare",
+      "n": 6
      },
      {
-      "name": "Healthcare",
+      "name": "Professional Services",
       "n": 6
      },
      {
@@ -8936,7 +8957,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 24
+      "n": 22
      },
      {
       "cc": "CA",
@@ -9076,37 +9097,6 @@
     ]
    },
    {
-    "name": "silentransomgroup",
-    "n": 28,
-    "last": "2026-12-17",
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 11
-     },
-     {
-      "name": "Energy & Utilities",
-      "n": 1
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 7
-     },
-     {
-      "cc": "DE",
-      "n": 2
-     },
-     {
-      "cc": "GB",
-      "n": 1
-     }
-    ],
-    "about": "Silentransomgroup is described in the notes as a former Conti team, also tracked as Chatty Spider and UNC3753. The notes give no further details on its operations or targets.",
-    "origin": ""
-   },
-   {
     "name": "everest",
     "n": 27,
     "last": "2026-12-24",
@@ -9147,6 +9137,37 @@
      }
     ],
     "about": "Everest is a ransom group that collects information on victims, focusing on customer privacy data, financial information, databases and credit card details. It leaks stolen data on the darknet and warns that non-responding victims face leaks and their files will not be deleted.",
+    "origin": ""
+   },
+   {
+    "name": "silentransomgroup",
+    "n": 26,
+    "last": "2026-12-17",
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 11
+     },
+     {
+      "name": "Energy & Utilities",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 7
+     },
+     {
+      "cc": "DE",
+      "n": 2
+     },
+     {
+      "cc": "GB",
+      "n": 1
+     }
+    ],
+    "about": "Silentransomgroup is described in the notes as a former Conti team, also tracked as Chatty Spider and UNC3753. The notes give no further details on its operations or targets.",
     "origin": ""
    },
    {
@@ -9645,32 +9666,20 @@
    {
     "d": "2026-12-24",
     "cc": "",
-    "g": "everest",
-    "s": "Financial Services"
+    "g": "abyss",
+    "s": "Healthcare"
    },
    {
     "d": "2026-12-24",
-    "cc": "",
-    "g": "everest",
-    "s": "Government & Defense"
-   },
-   {
-    "d": "2026-12-24",
-    "cc": "",
-    "g": "everest",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-12-24",
-    "cc": "",
-    "g": "everest",
+    "cc": "KR",
+    "g": "obsoft",
     "s": ""
    },
    {
     "d": "2026-12-24",
-    "cc": "MY",
+    "cc": "",
     "g": "everest",
-    "s": "Other"
+    "s": "Financial Services"
    },
    {
     "d": "2026-12-24",
@@ -9737,6 +9746,30 @@
     "cc": "",
     "g": "everest",
     "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-24",
+    "cc": "",
+    "g": "everest",
+    "s": "Government & Defense"
+   },
+   {
+    "d": "2026-12-24",
+    "cc": "",
+    "g": "everest",
+    "s": "Financial Services"
+   },
+   {
+    "d": "2026-12-24",
+    "cc": "",
+    "g": "everest",
+    "s": ""
+   },
+   {
+    "d": "2026-12-24",
+    "cc": "MY",
+    "g": "everest",
+    "s": "Other"
    },
    {
     "d": "2026-12-23",
@@ -9869,28 +9902,16 @@
     "cc": "US",
     "g": "qilin",
     "s": "Manufacturing"
-   },
-   {
-    "d": "2026-12-23",
-    "cc": "US",
-    "g": "qilin",
-    "s": "Manufacturing"
-   },
-   {
-    "d": "2026-12-23",
-    "cc": "NL",
-    "g": "qilin",
-    "s": "Professional Services"
    }
   ],
   "days": [
    {
     "date": "2026-11-24",
-    "n": 21
+    "n": 16
    },
    {
     "date": "2026-11-25",
-    "n": 92
+    "n": 93
    },
    {
     "date": "2026-11-26",
@@ -9974,7 +9995,7 @@
    },
    {
     "date": "2026-12-16",
-    "n": 140
+    "n": 139
    },
    {
     "date": "2026-12-17",
@@ -10006,7 +10027,7 @@
    },
    {
     "date": "2026-12-24",
-    "n": 16
+    "n": 18
    }
   ]
  },
@@ -10153,50 +10174,50 @@
     "verified": false
    }
   },
-  "profiles_at": "2026-12-17T12:51:08.645627+00:00",
+  "profiles_at": "2026-12-24T17:11:35.751791+00:00",
   "since": {
-   "209811713": "2135987772083351690",
-   "50026664": "2135842060414353546",
-   "1290332482374598658": "2135833426834141563",
-   "41258937": "2135987078492049517",
+   "209811713": "2136130770343506032",
+   "50026664": "2136099832271954065",
+   "1290332482374598658": "2136115257143648496",
+   "41258937": "2136084492104167743",
    "4487645412": "2135873848562082252",
    "54316357": "2133502563500581066",
    "935278274845974528": "2135782487263441127",
    "217462908": "2135865580137726251",
-   "1158139840866791424": "2135892715204214886",
+   "1158139840866791424": "2136147680879382841",
    "702994808181170176": "2133986812083511465",
-   "1324374317484793856": "2135031274364403826",
+   "1324374317484793856": "2136088304655220944",
    "6821102": "2135653324372492337",
    "964227358218649600": "2135864032582054109",
    "24683268": "2135698859703591300",
-   "1540951016": "2135994885354500558",
+   "1540951016": "2136123500339556771",
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2026-12-24T08:42:49.180579+00:00",
-   "bleepincomputer": "2026-12-24T08:42:49.180579+00:00",
-   "therecord_media": "2026-12-24T08:42:49.180579+00:00",
-   "securityweek": "2026-12-24T08:42:49.180579+00:00",
-   "unit42_intel": "2026-12-24T08:42:49.180579+00:00",
-   "esetresearch": "2026-12-24T08:42:49.180579+00:00",
-   "ciscotalos": "2026-12-24T08:42:49.180579+00:00",
-   "googlecloudsec": "2026-12-24T08:42:49.180579+00:00",
-   "msftsecintel": "2026-12-24T08:42:49.180579+00:00",
-   "vxunderground": "2026-12-24T08:42:49.180579+00:00",
-   "projectzerobugs": "2026-12-24T08:42:49.180579+00:00",
-   "thezdi": "2026-12-24T08:42:49.180579+00:00",
-   "watchtowrcyber": "2026-12-24T08:42:49.180579+00:00",
-   "sans_isc": "2026-12-24T08:42:49.180579+00:00",
-   "cisagov": "2026-12-24T08:42:49.180579+00:00",
-   "enisa_eu": "2026-12-24T08:42:49.180579+00:00",
-   "cert_eu": "2026-12-24T08:42:49.180579+00:00",
-   "shadowserver": "2026-12-24T08:42:49.180579+00:00",
-   "gossithedog": "2026-12-24T08:42:49.180579+00:00",
-   "malwaretechblog": "2026-12-24T08:42:49.180579+00:00"
+   "thehackersnews": "2026-12-24T17:11:35.751791+00:00",
+   "bleepincomputer": "2026-12-24T17:11:35.751791+00:00",
+   "therecord_media": "2026-12-24T17:11:35.751791+00:00",
+   "securityweek": "2026-12-24T17:11:35.751791+00:00",
+   "unit42_intel": "2026-12-24T17:11:35.751791+00:00",
+   "esetresearch": "2026-12-24T17:11:35.751791+00:00",
+   "ciscotalos": "2026-12-24T17:11:35.751791+00:00",
+   "googlecloudsec": "2026-12-24T17:11:35.751791+00:00",
+   "msftsecintel": "2026-12-24T17:11:35.751791+00:00",
+   "vxunderground": "2026-12-24T17:11:35.751791+00:00",
+   "projectzerobugs": "2026-12-24T17:11:35.751791+00:00",
+   "thezdi": "2026-12-24T17:11:35.751791+00:00",
+   "watchtowrcyber": "2026-12-24T17:11:35.751791+00:00",
+   "sans_isc": "2026-12-24T17:11:35.751791+00:00",
+   "cisagov": "2026-12-24T17:11:35.751791+00:00",
+   "enisa_eu": "2026-12-24T17:11:35.751791+00:00",
+   "cert_eu": "2026-12-24T17:11:35.751791+00:00",
+   "shadowserver": "2026-12-24T17:11:35.751791+00:00",
+   "gossithedog": "2026-12-24T17:11:35.751791+00:00",
+   "malwaretechblog": "2026-12-24T17:11:35.751791+00:00"
   },
   "budget": {
    "day": "2026-12-24",
-   "used": 20
+   "used": 39
   },
   "accounts": [
    {
@@ -10282,6 +10303,411 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2136147680879382841",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-24T17:11:09.000Z",
+    "text": "https://t.co/ONyajMsRgr https://t.co/IVZwDO7qPe",
+    "urls": [
+     {
+      "u": "https://t.co/ONyajMsRgr",
+      "d": "pic.x.com/ONyajMsRgr"
+     },
+     {
+      "u": "https://t.co/IVZwDO7qPe",
+      "d": "x.com/serenawilliams…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136130770343506032",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-24T16:03:57.000Z",
+    "text": "🚨 PaperCut warns hackers are already using AI-generated attacks against internet-facing NG/MF servers.\n\nPatches aren't expected until Dec. 28. PaperCut urges admins to consider taking exposed servers offline.\n\n8 signs of compromise to check now ↓ https://t.co/FamxQCzVaq https://t.co/9a6xA0oFOz",
+    "urls": [
+     {
+      "u": "https://t.co/FamxQCzVaq",
+      "d": "thehackernews.com/2026/12/paperc…"
+     },
+     {
+      "u": "https://t.co/9a6xA0oFOz",
+      "d": "pic.x.com/9a6xA0oFOz"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136123500339556771",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-24T15:35:04.000Z",
+    "text": "This is going to be an interesting one. Anthropic and OpenAI want to regulate open weight models out of existence in order to survive, but NVIDIA likely stands to profit more from open weight model proliferation. Nvidia also has real money to spend. https://t.co/qqTSnufExO",
+    "urls": [
+     {
+      "u": "https://t.co/qqTSnufExO",
+      "d": "x.com/liquidtrading/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136115257143648496",
+    "uid": "1290332482374598658",
+    "cat": "News",
+    "at": "2026-12-24T15:02:19.000Z",
+    "text": "A new cyber strategy released by the Pentagon on Thursday outlines how the Defense Department will define targets but use industry to execute offensive hacks https://t.co/ap3GH2nCf4",
+    "urls": [
+     {
+      "u": "https://t.co/ap3GH2nCf4",
+      "d": "therecord.media/pentagon-turns…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136102277316518348",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-24T14:10:44.000Z",
+    "text": "‼️ Hackers planted card-skimming code on 300+ payment pages across 8 countries, including tax and social security portals.\n\nOn some checkouts, just hovering over “Pay” is enough to steal your card details. No click needed.\n\nSee how it works ↓ https://t.co/8uwFOziITu",
+    "urls": [
+     {
+      "u": "https://t.co/8uwFOziITu",
+      "d": "thehackernews.com/2026/12/hacker…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136101325666689302",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-24T14:06:57.000Z",
+    "text": "⚡ This week’s #ThreatsDay Bulletin brings you 20 stories you might have missed.\n\n→ Signal tip line hijacked  \n→ AI model spreads malware  \n→ Botnet spans 83 countries  \n→ Claude saves passwords  \n→ Coinbase customer data exposed  \n→ Fake AI installers steal credentials  \n\nRead all 20 stories ↓ https://t.co/EcCv7aXIds",
+    "urls": [
+     {
+      "u": "https://t.co/EcCv7aXIds",
+      "d": "thehackernews.com/2026/12/threat…"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "ThreatsDay"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136099832271954065",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-24T14:01:01.000Z",
+    "text": "KFC Japan warns of data breach affecting up to 17.45 million customers\nhttps://t.co/viHj2Jf6J3\n\nhttps://t.co/viHj2Jf6J3",
+    "urls": [
+     {
+      "u": "https://t.co/viHj2Jf6J3",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/viHj2Jf6J3",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2136088304655220944",
+    "uid": "1324374317484793856",
+    "cat": "Vulnerabilities",
+    "at": "2026-12-24T13:15:13.000Z",
+    "text": "🎄 As we near Christmas, on behalf of the watchTowr team, we want to wish all of our friends, industry colleagues, clients, and partners a very happy Christmas! https://t.co/YTEbxVGyEt",
+    "urls": [
+     {
+      "u": "https://t.co/YTEbxVGyEt",
+      "d": "pic.x.com/YTEbxVGyEt"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136085254548992056",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-24T13:03:05.000Z",
+    "text": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks\nhttps://t.co/fmHiMZpgX1\n\nhttps://t.co/fmHiMZpgX1",
+    "urls": [
+     {
+      "u": "https://t.co/fmHiMZpgX1",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/fmHiMZpgX1",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Zero-day"
+    ]
+   },
+   {
+    "id": "2136084492104167743",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-24T13:00:04.000Z",
+    "text": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days https://t.co/K9yNU1K8lm",
+    "urls": [
+     {
+      "u": "https://t.co/K9yNU1K8lm",
+      "d": "securityweek.com/cisa-orders-ur…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Zero-day"
+    ]
+   },
+   {
+    "id": "2136076051088617965",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-24T12:26:31.000Z",
+    "text": "Three Movable Type Vulnerabilities Exploited in Attacks https://t.co/sjz4dNeU48",
+    "urls": [
+     {
+      "u": "https://t.co/sjz4dNeU48",
+      "d": "securityweek.com/three-movable-…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Exploited in the wild"
+    ]
+   },
+   {
+    "id": "2136074637465342251",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-24T12:20:54.000Z",
+    "text": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code https://t.co/YxItKA5num",
+    "urls": [
+     {
+      "u": "https://t.co/YxItKA5num",
+      "d": "securityweek.com/scylladb-cloud…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2136071695853056427",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-24T12:09:13.000Z",
+    "text": "Cancel your subscription and get this PDF editor for life for $80 (reg. $139.99)\nhttps://t.co/GhbOIJYZZe\n\nhttps://t.co/GhbOIJYZZe",
+    "urls": [
+     {
+      "u": "https://t.co/GhbOIJYZZe",
+      "d": "bleepingcomputer.com/offer/deals/ca…"
+     },
+     {
+      "u": "https://t.co/GhbOIJYZZe",
+      "d": "bleepingcomputer.com/offer/deals/ca…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136052956197953716",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-24T10:54:45.000Z",
+    "text": "Often I'll see people posting about enjoying being childfree, then their comment section will just be full of parents who clearly regret having kids coping & seething\n\nThey usually post some pretty whack shit, but this comment has to be the most whack shit I've ever seen https://t.co/eonNHzAASV",
+    "urls": [
+     {
+      "u": "https://t.co/eonNHzAASV",
+      "d": "pic.x.com/eonNHzAASV"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": true,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136052062999683284",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-24T10:51:12.000Z",
+    "text": "Microsoft shares mitigations for unpatched Windows SMB flaw\nhttps://t.co/3dwaETYOnm\n\nhttps://t.co/3dwaETYOnm",
+    "urls": [
+     {
+      "u": "https://t.co/3dwaETYOnm",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/3dwaETYOnm",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136041635473445103",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-24T10:09:46.000Z",
+    "text": "Based off of the literally hundreds of thousands of malware I see a day, here is what I've personally witnessed in the wild and my observations on how LLM's are writing goop (malware).\n\n1. I am now an expert at determining what is AI vibe coded malware what is (likely) not vibe coded malware. Vibe coded malware, every single FUCKING time, begins tripping and stumbling over itself in regards to UTF8 and UTF16 encoding. I have no idea why.\n\nAs an example, the goop will use something like CreateFileA (UTF8 file path), but then later on transform a string to UTF16 using WideCharToMultiByte and invoke CreateFileW. Subsequently, they'll use UTF8 functionality from the UTF16 transformed string, so they transform it back to UTF8 for literally no reason. It stumbles all over the place.\n\n2. AI malware will be partially smart, but overall ignorant. I've seen AI vibe coded malware use indirect SYSCALL invocations correct, which is very cool. However, the AI vibe code doesn't understand that not all SYSCALLs use NTDLL and so it fails with SYSCALLs to Win32u (it'll use User32 functions via GetProcAddress).\n\n3. AI malware almost never utilizes the Process Environment Block. I'll see it use the PEB for FLINKing the PEB_LDR_DATA list, and walking the EAT of NTDLL, but it won't use literally anything else in the PEB like traditional malware would, this includes simple things like IsDebuggerPresent flag and RTL_USER_PROCESS_PARAMETERS structure.\n\n4. AI malware is wildly inconsistent with it's usage of SYSCALLs and function invocations. For example, in MopsStealer they dynamically import functions from User32.dll (EnumDisplaySettingsW), but at the beginning of MopsStealer they invoke CreateMutexA.\n\nThroughout the code base they will either statically link against a DLL, or decide to dynamically import it, but it won't do either consistently. Furthermore, AI will use something like CreateMutexA, when the SYSCALL should be NtCreateMutant, but MopsStealer developers don't know this and their AI model likely doesn't know or have sufficient context to know to do this.\n\n5. If the malware isn't written in C, or C++, the malware, for whatever reason, will be in NodeJS or Python and be poorly obfuscated. I've seen a fucking TSUNAMI of dog shit Python malware. I see it literally every single day at this point. The AI vibe coded malware will leave notes in plain text on what the malware is doing and the malware authors will name the internals shit like \"malicious_injector.py\". I'm thinking to myself, what the fuck is this piece of shit?\n\n6. Despite the vibe coded malware being buggy, sloppy, inconsistent, it does largely function sort of correctly. Hence, despite it being certified slop it will have success in the wild.\n\npic unrelated",
+    "urls": [
+     {
+      "u": "https://t.co/oDTkn0CKt8",
+      "d": "pic.x.com/oDTkn0CKt8"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136036695900336371",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-24T09:50:08.000Z",
+    "text": "MongoDB warns of critical flaw enabling admin password resets\nhttps://t.co/L0FP2W1eaT\n\nhttps://t.co/L0FP2W1eaT",
+    "urls": [
+     {
+      "u": "https://t.co/L0FP2W1eaT",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/L0FP2W1eaT",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Critical flaw"
+    ]
+   },
+   {
+    "id": "2136035404012826638",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-24T09:45:00.000Z",
+    "text": "⚠️ Researchers have uncovered more than 40 malicious Hugging Face repositories linked to a suspected attack targeting AI cloud platform fal[.]ai.\n\nThe files were designed to execute malicious code, access cloud credentials and probe internal services.\n\nFull report: https://t.co/xautZha8Co",
+    "urls": [
+     {
+      "u": "https://t.co/xautZha8Co",
+      "d": "thehackernews.com/2026/12/resear…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136030559881322996",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-24T09:25:45.000Z",
+    "text": "🚨 Hackers are exploiting 3 critical flaws in Trellix HX, including a maximum-severity CVSS 10.0 vulnerability.\n\nAttackers can take control of internet-facing endpoint security appliances without authentication.\n\nPatch immediately. Check for compromise.\n\nDetails: https://t.co/VhM7Wp5qDI",
+    "urls": [
+     {
+      "u": "https://t.co/VhM7Wp5qDI",
+      "d": "thehackernews.com/2026/12/attack…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Critical flaw"
+    ]
+   },
    {
     "id": "2135994885354500558",
     "uid": "1540951016",
@@ -13429,700 +13855,90 @@
     "cves": [],
     "kev": [],
     "signals": []
-   },
-   {
-    "id": "2135059117228360039",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-21T17:05:35.000Z",
-    "text": "AI chatguys have created a whole new criminal community. AI is creating new jobs yippee (its identity theft 2.0)",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135058821416726718",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-21T17:04:25.000Z",
-    "text": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration https://t.co/s43m115XBB",
-    "urls": [
-     {
-      "u": "https://t.co/s43m115XBB",
-      "d": "securityweek.com/ai-pushes-meta…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135056358298828823",
-    "uid": "217462908",
-    "cat": "CTI",
-    "at": "2026-12-21T16:54:37.000Z",
-    "text": "Threat actors are abusing a growing number of agentic offensive frameworks (AOFs) beyond ARTEX, including CyberStrikeAI. These frameworks give operators AI agents that can plan attack steps, run security tools, and adjust when something fails. https://t.co/OvM95fggL2 \n\nCyberStrikeAI's documented capabilities include scanning for known vulnerabilities and web application flaws, testing credentials from password spraying to analyzing captured password hashes, assessing cloud accounts, and managing web shells and built-in command-and-control components.\n\nBecause AOFs exploit long-standing weaknesses at a faster pace, reducing exposure, protecting credentials, and detecting intrusions early are time-sensitive priorities. Learn more about CyberStrikeAI and get mitigation guidance from this Microsoft blog post.",
-    "urls": [
-     {
-      "u": "https://t.co/OvM95fggL2",
-      "d": "msft.it/6011xjZDd"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135049165021352370",
-    "uid": "4487645412",
-    "cat": "CTI",
-    "at": "2026-12-21T16:26:02.000Z",
-    "text": "Adversaries target OAuth tokens to bypass MFA and gain durable access. Autonomous AI agents compound this risk because OAuth checks capability, not intent. Closing this gap requires identity architectures that verify execution context and intent: https://t.co/CR7zmeBuaa https://t.co/oSPLbyWmDO",
-    "urls": [
-     {
-      "u": "https://t.co/CR7zmeBuaa",
-      "d": "bit.ly/4klmsD4"
-     },
-     {
-      "u": "https://t.co/oSPLbyWmDO",
-      "d": "pic.x.com/oSPLbyWmDO"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135047292923138429",
-    "uid": "1290332482374598658",
-    "cat": "News",
-    "at": "2026-12-21T16:18:36.000Z",
-    "text": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack in October on a key system used by Quest Diagnostics to manage medical test results, the company informed regulators https://t.co/1kBNf8I5Eh",
-    "urls": [
-     {
-      "u": "https://t.co/1kBNf8I5Eh",
-      "d": "therecord.media/quest-cyberatt…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135043020328161641",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-21T16:01:37.000Z",
-    "text": "LastPass warns of new phishing attacks targeting master passwords\nhttps://t.co/n55BhRszeu\n\nhttps://t.co/n55BhRszeu",
-    "urls": [
-     {
-      "u": "https://t.co/n55BhRszeu",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/n55BhRszeu",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135034379667656985",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-21T15:27:17.000Z",
-    "text": "Coinbase data breach exposes customer KYC verification information\nhttps://t.co/mPXttTJIUs\n\nhttps://t.co/mPXttTJIUs",
-    "urls": [
-     {
-      "u": "https://t.co/mPXttTJIUs",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/mPXttTJIUs",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2135031286440120407",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-21T15:15:00.000Z",
-    "text": "Konami Data Breach May Affect 2.2 Million Records https://t.co/K1A4djdAVo",
-    "urls": [
-     {
-      "u": "https://t.co/K1A4djdAVo",
-      "d": "securityweek.com/konami-data-br…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2135031274364403826",
-    "uid": "1324374317484793856",
-    "cat": "Vulnerabilities",
-    "at": "2026-12-21T15:14:57.000Z",
-    "text": "Is your attack surface exposed to this? Find out with watchTowr: https://t.co/6rUOfWaqnp",
-    "urls": [
-     {
-      "u": "https://t.co/6rUOfWaqnp",
-      "d": "watchtowr.com"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135031273244479830",
-    "uid": "1324374317484793856",
-    "cat": "Vulnerabilities",
-    "at": "2026-12-21T15:14:57.000Z",
-    "text": "Rapid reaction gets you ahead. 21 days before CISA added CVE-2026-123903 Authentication Bypass in VMware vCenter Server to KEV, watchTowr clients were aware of their exposure. https://t.co/49RhEmRPHL",
-    "urls": [
-     {
-      "u": "https://t.co/49RhEmRPHL",
-      "d": "pic.x.com/49RhEmRPHL"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [
-     "CVE-2026-123903"
-    ],
-    "kev": [
-     "CVE-2026-123903"
-    ],
-    "signals": []
-   },
-   {
-    "id": "2135030945963213054",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-21T15:13:39.000Z",
-    "text": "⚡ Hackers spoofed 100+ trusted brands using a Microsoft 365 flaw.\n\nAlso in this week's cyber recap:\n▪️ WeChat zero-click spyware\n▪️ 24-year-old Oracle bug\n▪️ 1Password breach via fake job interview\n▪️ Redis build system hack\n▪️ AI guesses iPhone passcodes in a test\n\nCatch up: https://t.co/kkdSQHJThi",
-    "urls": [
-     {
-      "u": "https://t.co/kkdSQHJThi",
-      "d": "thehackernews.com/2026/12/recap-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2135030028253708741",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-21T15:10:00.000Z",
-    "text": "🔑 Infostealers accounted for less than 3% of 31.5 million exposed credentials analyzed, yet these credentials were found at 72% of surveyed organizations.\n\n🔍 @specopssoftware examines why these passwords are a lasting risk.\n\n➡️ https://t.co/6cqCoVyklL\n#cybersecurity #sponsored https://t.co/TIIJ9xjZSy",
-    "urls": [
-     {
-      "u": "https://t.co/6cqCoVyklL",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/TIIJ9xjZSy",
-      "d": "pic.x.com/TIIJ9xjZSy"
-     }
-    ],
-    "mentions": [
-     "specopssoftware"
-    ],
-    "tags": [
-     "cybersecurity",
-     "sponsored"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135028487714947371",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-21T15:03:53.000Z",
-    "text": "2026: The Year Cybersecurity Changed Speed\nhttps://t.co/vRSxl1ewUp",
-    "urls": [
-     {
-      "u": "https://t.co/vRSxl1ewUp",
-      "d": "securityweek.com/2026-the-year-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135019215832666485",
-    "uid": "964227358218649600",
-    "cat": "Official",
-    "at": "2026-12-21T14:27:02.000Z",
-    "text": "The worst time to realize your backup comms are down is during a holiday emergency. ⚠️ Close out the year by reviewing your shared dependencies and exercising your PACE plan. Take the 2026 SAFECOM PACE Readiness Survey to get started: https://t.co/ZK9KXc1Ttb #RiskManagement https://t.co/ojMmAC3k2b",
-    "urls": [
-     {
-      "u": "https://t.co/ZK9KXc1Ttb",
-      "d": "CISA.gov/PACE"
-     },
-     {
-      "u": "https://t.co/ojMmAC3k2b",
-      "d": "pic.x.com/ojMmAC3k2b"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "RiskManagement"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135009325638705641",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-21T13:47:44.000Z",
-    "text": "Quest Diagnostics Data Breach Impacts 2.45 Million People https://t.co/QvmPYgYUzp",
-    "urls": [
-     {
-      "u": "https://t.co/QvmPYgYUzp",
-      "d": "securityweek.com/quest-diagnost…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2135000246560215107",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-21T13:11:39.000Z",
-    "text": "Max-Severity Vulnerabilities Patched in Apache Traffic Server https://t.co/LAOJZzFCMF",
-    "urls": [
-     {
-      "u": "https://t.co/LAOJZzFCMF",
-      "d": "securityweek.com/max-severity-v…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134996487163478210",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-21T12:56:43.000Z",
-    "text": "Nestlé data breach exposed information of 1 million accounts\nhttps://t.co/QRe96523KB\n\nhttps://t.co/QRe96523KB",
-    "urls": [
-     {
-      "u": "https://t.co/QRe96523KB",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/QRe96523KB",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2134992924970770553",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-21T12:42:34.000Z",
-    "text": "‼️ Hackers are turning AI coding agents into malware installers. \n\nNearly 5,000 fake skills have flooded skills[.]sh, with 101.4 million suspicious install counts.\n\nThey’re designed to trick Claude Code, Cursor and Codex into running password-stealing malware on Windows.\n\nHow the attack works ↓ https://t.co/Leeh9v4jRe",
-    "urls": [
-     {
-      "u": "https://t.co/Leeh9v4jRe",
-      "d": "thehackernews.com/2026/12/nearly…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134990071111761951",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-21T12:31:13.000Z",
-    "text": "⚠️ Waiting until 2030 for post-quantum migration could be too late.\n\nNIST is preparing an earlier phaseout timeline. Chrome plans to distrust public P-256 CA keys starting March 15, 2027.\n\n5 deadlines every enterprise security team should prepare for: https://t.co/kmyuI2TqCx https://t.co/dsxVxOGcTY",
-    "urls": [
-     {
-      "u": "https://t.co/kmyuI2TqCx",
-      "d": "thehackernews.com/2026/12/your-p…"
-     },
-     {
-      "u": "https://t.co/dsxVxOGcTY",
-      "d": "pic.x.com/dsxVxOGcTY"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134988006834762070",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-21T12:23:01.000Z",
-    "text": "‼️ Hackers ran malicious code in Google’s Gemini CLI without a single pull request being merged.\n\nSupabase, tRPC and 6 other projects were also hit. Gemini CLI’s test API key was captured in an encrypted public artifact.\n\nTwo attack waves.\n\nFull story ↓ https://t.co/Jcfr2NcVKS https://t.co/HGI9vYDBk4",
-    "urls": [
-     {
-      "u": "https://t.co/Jcfr2NcVKS",
-      "d": "thehackernews.com/2026/12/attack…"
-     },
-     {
-      "u": "https://t.co/HGI9vYDBk4",
-      "d": "pic.x.com/HGI9vYDBk4"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134985300627587262",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-21T12:12:16.000Z",
-    "text": "Normally $540, lifetime access to GPT, Claude, and more is $65 today\nhttps://t.co/o4xrp40Qsd\n\nhttps://t.co/o4xrp40Qsd",
-    "urls": [
-     {
-      "u": "https://t.co/o4xrp40Qsd",
-      "d": "bleepingcomputer.com/offer/deals/no…"
-     },
-     {
-      "u": "https://t.co/o4xrp40Qsd",
-      "d": "bleepingcomputer.com/offer/deals/no…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134976814653079563",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-21T11:38:33.000Z",
-    "text": "European railway operator Eurostar discloses data breach\nhttps://t.co/QJQmYIHAVx\n\nhttps://t.co/QJQmYIHAVx",
-    "urls": [
-     {
-      "u": "https://t.co/QJQmYIHAVx",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/QJQmYIHAVx",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2134974984779116750",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-21T11:31:16.000Z",
-    "text": "🚨 A fake investment platform is spreading malware that can hijack Android phones and target data from 150+ crypto wallet apps on iPhones.\n\nThe Android malware packs 133 exploit profiles, while its iOS counterpart poses as a free VPN.\n\nFull report ↓ https://t.co/g0bN82GpBw https://t.co/HmgU4QPgyK",
-    "urls": [
-     {
-      "u": "https://t.co/g0bN82GpBw",
-      "d": "thehackernews.com/2026/12/invest…"
-     },
-     {
-      "u": "https://t.co/HmgU4QPgyK",
-      "d": "pic.x.com/HmgU4QPgyK"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134972321500999931",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-21T11:20:41.000Z",
-    "text": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities https://t.co/bJ13YxlDBE",
-    "urls": [
-     {
-      "u": "https://t.co/bJ13YxlDBE",
-      "d": "securityweek.com/openai-agents-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134962559727878218",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-21T10:41:54.000Z",
-    "text": "British Tax Agency Data Breach Impacts 8.5 Million https://t.co/7fqaFsj0pq",
-    "urls": [
-     {
-      "u": "https://t.co/7fqaFsj0pq",
-      "d": "securityweek.com/british-tax-ag…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2134958482646503847",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-21T10:25:42.000Z",
-    "text": "IMO if you're building AI tooling in a way that doesn't allow you to easily swap out the underlying model, you're just asking to be scammed. \n\nAs soon as Anthropic is done kneecapping the competition, they're going to pull an Uber and 10x their prices. https://t.co/MmtzvPUwo8",
-    "urls": [
-     {
-      "u": "https://t.co/MmtzvPUwo8",
-      "d": "x.com/ZackKorman/sta…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134957245276512437",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-21T10:20:47.000Z",
-    "text": "Every time I talk about how to get into tech without a degree or certs, there's inevitably always that dude who shows up and insists you can't make it in tech without both.\n\nNot only is that just objectively wrong, but the person who couldn't make it without certs and a degree is the least qualified person to speak on the subject.",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2134949941743161631",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-21T09:51:46.000Z",
-    "text": "Guitar Center Data Breach Hits Nearly 4.4 Million People https://t.co/lwYSiMj6gY",
-    "urls": [
-     {
-      "u": "https://t.co/lwYSiMj6gY",
-      "d": "securityweek.com/guitar-center-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
    }
   ],
   "digest": {
-   "key": "v1|2135665696512291173,2135667526197776445,2135677460004143548,2135686111183663568,2135686715897413912,2135686949562179696,2135687625713316043,2135688231555359046,2135698859703591300,2135704664351936893,2135710062958055874,2135734884899389726,2135735913846034525,2135738189159576061,2135746212040970686,2135746402827337891,2135753108210778362,2135760124824469670,2135763639642784128,2135765561137373678,2135766544311558281,2135767905526813035,2135770180999643356,2135780520189657163,2135782487263441127,2135786261482787078,2135786803319939114,2135792819608367308,2135805927844675884,2135806008685367803,2135815004104319202,2135822171595571365,2135832723461648394,2135833426834141563,2135839616821252344,2135841075637940509,2135842060414353546,2135843268357190120,2135843802262720584,2135855726085968294,2135864032582054109,2135865580137726251,2135873848562082252,2135884343759323347,2135892715204214886,2135957966453084253,2135978699535372296,2135987078492049517,2135987772083351690,2135994885354500558",
-   "overview": "Actively exploited zero-days in enterprise and web platforms dominate, alongside unpatched critical flaws, malware campaigns, and a steady run of breaches, several involving AI-assisted attacks.",
+   "key": "v1|2135786261482787078,2135786803319939114,2135792819608367308,2135805927844675884,2135806008685367803,2135815004104319202,2135822171595571365,2135832723461648394,2135833426834141563,2135839616821252344,2135841075637940509,2135842060414353546,2135843268357190120,2135843802262720584,2135855726085968294,2135864032582054109,2135865580137726251,2135873848562082252,2135884343759323347,2135892715204214886,2135957966453084253,2135978699535372296,2135987078492049517,2135987772083351690,2135994885354500558,2136030559881322996,2136035404012826638,2136036695900336371,2136041635473445103,2136052062999683284,2136052956197953716,2136071695853056427,2136074637465342251,2136076051088617965,2136084492104167743,2136085254548992056,2136088304655220944,2136099832271954065,2136101325666689302,2136102277316518348,2136115257143648496,2136123500339556771,2136130770343506032,2136147680879382841",
+   "overview": "Active exploitation of enterprise and security appliances, an unpatched Windows SMB flaw, payment-skimming and breach disclosures, and malware campaigns dominate this batch of posts.",
    "themes": [
     {
-     "title": "Exploited zero-days in enterprise and web platforms",
-     "summary": "CISA urges urgent patching of a ServiceNow AI Platform zero-day that attackers are exploiting, reported by both BleepingComputer and SecurityWeek. Shadowserver reports over 400,000 exploitation attempts in 12 days against the unpatched NemesIIS flaw (CVE-2026-142748) in internet-facing IIS/ASP.NET servers and says to assume compromise.",
+     "title": "Zero-days actively exploited in enterprise software",
+     "summary": "Hackers are exploiting zero-days in PaperCut NG/MF servers, Quantum CatDV Server, and Trellix HX, the last including a CVSS 10.0 flaw that allows unauthenticated control of endpoint security appliances. PaperCut reports AI-generated attacks with no patch expected until Dec. 28. Quantum urges taking servers offline, and CISA ordered urgent fixes for the CatDV flaws. Movable Type vulnerabilities are also reported explo",
      "posts": [
-      "2135686111183663568",
-      "2135667526197776445",
-      "2135698859703591300"
-     ],
-     "cves": [
-      "CVE-2026-142748"
-     ],
-     "level": "red",
-     "sources": 3
-    },
-    {
-     "title": "Critical flaws in widely used software, few fixes yet",
-     "summary": "Quantum CatDV Server was hit by attackers exploiting two zero-days to create admin accounts, and Quantum urges customers to take servers offline until patched. A critical MongoDB Ops Manager flaw (CVSS 9.8) allows admin password resets with no confirmed patch. Microsoft warns of an unpatched SMB flaw with no Windows fix yet. A critical Grafana flaw allows code execution by read-only or anonymous users.",
-     "posts": [
+      "2136130770343506032",
+      "2136030559881322996",
       "2135978699535372296",
-      "2135770180999643356",
-      "2135987772083351690",
-      "2135763639642784128"
+      "2136076051088617965"
      ],
-     "cves": [
-      "CVE-2026-126983",
-      "CVE-2026-142621",
-      "CVE-2026-155101"
-     ],
+     "cves": [],
      "level": "red",
-     "sources": 1
+     "sources": 2
     },
     {
-     "title": "Data breaches and credential exposure",
-     "summary": "Several organizations disclosed breaches: Voya Financial, reported by SecurityWeek and BleepingComputer, affects advisors and thousands more. A vendor breach puts up to 27.57 million Sompo records at risk, and Casio says a Yotpo breach exposed 1.35 million records. Omaha confirmed extortion over data on nearly 500,000 residents. Scylla Cloud was re-breached with credentials ScyllaDB had removed from Jenkins, because ",
+     "title": "Unpatched Windows SMB flaw with mitigations",
+     "summary": "Microsoft warns of an unpatched SMB flaw affecting Windows 11 and Windows Server. Attackers who intercept AES-GMAC-signed traffic could read, modify, or delete files without a server account. No Windows patch exists yet, so Microsoft has published mitigations. TheHackersNews and BleepinComputer both report it.",
      "posts": [
-      "2135786261482787078",
-      "2135704664351936893",
+      "2135987772083351690",
+      "2136052062999683284"
+     ],
+     "cves": [
+      "CVE-2026-126983"
+     ],
+     "level": "orange",
+     "sources": 2
+    },
+    {
+     "title": "Card skimming and customer data breaches",
+     "summary": "Attackers planted card-skimming code on more than 300 payment pages across eight countries, including tax and social security portals, and some skimmers trigger when a user only hovers over the Pay button. Separate disclosures cover a KFC Japan breach affecting up to 17.45 million customers, a Casio breach via Yotpo exposing 1.35 million records, and extortion of Omaha, Nebraska, over stolen data on about 500,000 res",
+     "posts": [
+      "2136102277316518348",
+      "2136099832271954065",
       "2135842060414353546",
-      "2135677460004143548"
+      "2135833426834141563"
      ],
      "cves": [],
      "level": "orange",
      "sources": 3
     },
     {
-     "title": "Infostealer and malware distribution campaigns",
-     "summary": "Unit 42 reports a ClickFix wave using in-memory .NET loaders to inject Donut payloads that contact RemusStealer and Vidar-class C2 servers. Unit 42 also tracks 352 fake software repositories distributing SalatStealer and Remus. A new WA Sync malware hijacks WhatsApp Web sessions and sends fake invoices to contacts. An AI-assisted attacker swapped downloads on Vimm's Lair and five other sites for Windows malware.",
+     "title": "Malware campaigns and malicious AI repositories",
+     "summary": "Unit 42 tracked a ClickFix wave using in-memory .NET loaders that deliver RemusStealer and Vidar-class payloads. Unit 42 also found 352 coordinated fake software repositories swapping in infostealers. Researchers found over 40 malicious Hugging Face repositories aimed at the fal.ai AI cloud platform, which were designed to steal cloud credentials. Microsoft reports on attacker AI agent frameworks.",
      "posts": [
+      "2136035404012826638",
       "2135873848562082252",
       "2135855726085968294",
-      "2135780520189657163",
-      "2135760124824469670"
-     ],
-     "cves": [],
-     "level": "green",
-     "sources": 2
-    },
-    {
-     "title": "AI-enabled attacks and offensive tooling",
-     "summary": "Microsoft examined hundreds of exposed attacker-controlled servers hosting agentic offensive frameworks, finding operators delegating tasks to teams of AI agents. An AI-assisted campaign targets aerospace and defense firms in the US and Europe. Separately, an AI scanner flagged 21,337 open-source vulnerabilities, but nearly 8,000 high or critical findings remained unpatched as of Dec. 15.",
-     "posts": [
-      "2135865580137726251",
-      "2135734884899389726",
-      "2135822171595571365"
+      "2135865580137726251"
      ],
      "cves": [],
      "level": "green",
      "sources": 3
     }
    ],
-   "based_on": 50,
-   "at": "2026-12-24T08:42:49Z",
+   "based_on": 44,
+   "at": "2026-12-24T17:11:35Z",
    "model": "claude-haiku-5-5"
   }
  },
  "brief": {
-  "key": "v3|2026-12-24|CVE-2026-142748,CVE-2025-29927,CVE-2022-0342,CVE-2026-123903,CVE-2025-4123,CVE-2026-105519",
+  "key": "v3|2026-12-24|CVE-2026-142748,CVE-2026-125615,CVE-2025-29927,CVE-2022-0342,CVE-2026-123903,CVE-2025-4123",
   "points": [
    {
     "title": "Microsoft .NET Framework code injection flaw",
-    "why": "Confirmed exploited and used in ransomware campaigns; exploitation within 30 days is near-certain.",
+    "why": "Confirmed exploited and used in ransomware campaigns, with exploitation within 30 days near-certain.",
     "ref": "CVE-2026-142748",
     "find": "CVE-2026-142748",
     "level": "red"
    },
    {
-    "title": "Zyxel firewalls improper authentication flaw",
-    "why": "Confirmed exploited, added within 14 days; exploitation in the next 30 days is near-certain.",
-    "ref": "CVE-2022-0342",
-    "find": "CVE-2022-0342",
+    "title": "Movable Type OS command injection flaw",
+    "why": "Confirmed exploited, added to KEV within the last week, and in the news this week.",
+    "ref": "CVE-2026-125615",
+    "find": "CVE-2026-125615",
     "level": "red"
    },
    {
     "title": "Vercel Next.js improper authorization flaw",
-    "why": "Confirmed exploited and added within 14 days; exploitation in the next 30 days is near-certain.",
+    "why": "Confirmed exploited, added to KEV in the last 14 days, with critical severity and near-certain exploitation expected.",
     "ref": "CVE-2025-29927",
     "find": "CVE-2025-29927",
     "level": "red"
