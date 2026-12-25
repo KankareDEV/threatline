@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T22:45:31Z",
+ "generated": "2026-12-25T05:46:55Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1867,
  "counts": {
-  "red": 28,
+  "red": 24,
   "orange": 53,
-  "green": 45
+  "green": 43
  },
  "sources": [
   {
@@ -52,17 +52,13 @@
  ],
  "analytics": {
   "totals": {
-   "kev_window": 75,
+   "kev_window": 72,
    "ransomware": 1,
-   "epss_high": 14,
-   "epss_known": 75,
-   "news": 51
+   "epss_high": 13,
+   "epss_known": 72,
+   "news": 48
   },
   "timeline": [
-   {
-    "date": "2026-11-24",
-    "n": 3
-   },
    {
     "date": "2026-11-25",
     "n": 10
@@ -182,16 +178,20 @@
    {
     "date": "2026-12-24",
     "n": 0
+   },
+   {
+    "date": "2026-12-25",
+    "n": 0
    }
   ],
   "severity": [
    {
     "name": "Critical (9+)",
-    "n": 33
+    "n": 32
    },
    {
     "name": "High (7 to 8.9)",
-    "n": 28
+    "n": 26
    },
    {
     "name": "Medium (4 to 6.9)",
@@ -213,7 +213,7 @@
    },
    {
     "name": "50 to 89%",
-    "n": 9
+    "n": 8
    },
    {
     "name": "10 to 49%",
@@ -221,7 +221,7 @@
    },
    {
     "name": "Under 10%",
-    "n": 44
+    "n": 42
    },
    {
     "name": "No score yet",
@@ -236,10 +236,6 @@
    {
     "name": "Microsoft",
     "n": 5
-   },
-   {
-    "name": "Drupal",
-    "n": 3
    },
    {
     "name": "Apple",
@@ -260,6 +256,10 @@
    {
     "name": "Liferay",
     "n": 3
+   },
+   {
+    "name": "Fortinet",
+    "n": 2
    }
   ],
   "cwes": [
@@ -305,11 +305,6 @@
    }
   ],
   "deadlines": [
-   {
-    "cve": "CVE-2026-0342",
-    "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-    "due": "2026-12-24"
-   },
    {
     "cve": "CVE-2026-138442",
     "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
@@ -364,12 +359,17 @@
     "cve": "CVE-2026-152079",
     "title": "Acronis Backup OS Command Injection Vulnerability",
     "due": "2027-01-01"
+   },
+   {
+    "cve": "CVE-2026-152070",
+    "title": "Acronis Backup Improper Authorization Vulnerability",
+    "due": "2027-01-01"
    }
   ],
   "signals": [
    {
     "name": "Zero-day",
-    "n": 4
+    "n": 3
    },
    {
     "name": "Exploited in the wild",
@@ -460,16 +460,6 @@
     ]
    },
    {
-    "name": "Storm-3429",
-    "n": 1,
-    "links": [
-     {
-      "label": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
-     }
-    ]
-   },
-   {
     "name": "WA Sync",
     "n": 1,
     "links": [
@@ -487,11 +477,6 @@
     "kev": true
    },
    {
-    "cve": "CVE-2026-145459",
-    "n": 2,
-    "kev": true
-   },
-   {
     "cve": "CVE-2026-125615",
     "n": 1,
     "kev": true
@@ -503,6 +488,11 @@
    },
    {
     "cve": "CVE-2026-144980",
+    "n": 1,
+    "kev": true
+   },
+   {
+    "cve": "CVE-2026-145459",
     "n": 1,
     "kev": true
    },
@@ -525,7 +515,7 @@
   "by_source": [
    {
     "name": "The Hacker News",
-    "n": 30
+    "n": 27
    },
    {
     "name": "BleepingComputer",
@@ -814,60 +804,6 @@
    }
   },
   {
-   "id": "CVE-2026-105519",
-   "type": "vuln",
-   "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "cve": "CVE-2026-105519",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "date": "2026-12-10",
-   "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-13",
-   "epss": 0.9918,
-   "cvss": {
-    "score": 8.1,
-    "version": "3.1",
-    "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
-    }
-   ],
-   "cwes": [
-    "CWE-41"
-   ],
-   "score": 85,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 99% chance of exploitation in 30 days",
-     "points": 25
-    },
-    {
-     "label": "CVSS 8.1 high severity",
-     "points": 5
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Web server software",
-    "summary": "Attackers without a login may run code on servers that use form-based sign-in with access rules on certain pages. Web server admins should patch promptly."
-   }
-  },
-  {
    "id": "CVE-2026-142383",
    "type": "vuln",
    "title": "Fortinet FortiWeb Path Traversal Vulnerability",
@@ -984,60 +920,6 @@
    }
   },
   {
-   "id": "CVE-2026-136858",
-   "type": "vuln",
-   "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-   "cve": "CVE-2026-136858",
-   "vendor": "JetBrains",
-   "product": "TeamCity",
-   "date": "2026-12-10",
-   "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-13",
-   "epss": 0.685,
-   "cvss": {
-    "score": 9.1,
-    "version": "3.1",
-    "severity": "CRITICAL",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
-    }
-   ],
-   "cwes": [
-    "CWE-639"
-   ],
-   "score": 82,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 68% chance of exploitation in 30 days",
-     "points": 17
-    },
-    {
-     "label": "CVSS 9.1 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Build server for software teams",
-    "summary": "Attackers without a login can pose as a trusted build worker, then steal build secrets and tamper with the software your team produces. Build server owners should patch now."
-   }
-  },
-  {
    "id": "CVE-2026-145705",
    "type": "vuln",
    "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
@@ -1143,6 +1025,106 @@
    "ai": {
     "what": "Build tool for web developers",
     "summary": "Attackers on the network, without logging in, can inject code through crafted file names, letting them run commands on affected machines. Web developers using it should update promptly."
+   }
+  },
+  {
+   "id": "CVE-2026-105519",
+   "type": "vuln",
+   "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "cve": "CVE-2026-105519",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "date": "2026-12-10",
+   "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-13",
+   "epss": 0.9918,
+   "cvss": {
+    "score": 8.1,
+    "version": "3.1",
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+    }
+   ],
+   "cwes": [
+    "CWE-41"
+   ],
+   "score": 80,
+   "level": "red",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 99% chance of exploitation in 30 days",
+     "points": 25
+    },
+    {
+     "label": "CVSS 8.1 high severity",
+     "points": 5
+    }
+   ],
+   "ai": {
+    "what": "Web server software",
+    "summary": "Attackers without a login may run code on servers that use form-based sign-in with access rules on certain pages. Web server admins should patch promptly."
+   }
+  },
+  {
+   "id": "CVE-2026-136858",
+   "type": "vuln",
+   "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "cve": "CVE-2026-136858",
+   "vendor": "JetBrains",
+   "product": "TeamCity",
+   "date": "2026-12-10",
+   "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-13",
+   "epss": 0.685,
+   "cvss": {
+    "score": 9.1,
+    "version": "3.1",
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+    }
+   ],
+   "cwes": [
+    "CWE-639"
+   ],
+   "score": 77,
+   "level": "red",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 68% chance of exploitation in 30 days",
+     "points": 17
+    },
+    {
+     "label": "CVSS 9.1 critical severity",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Build server for software teams",
+    "summary": "Attackers without a login can pose as a trusted build worker, then steal build secrets and tamper with the software your team produces. Build server owners should patch now."
    }
   },
   {
@@ -1429,56 +1411,6 @@
    }
   },
   {
-   "id": "CVE-2026-132165",
-   "type": "vuln",
-   "title": "Drupal Core Remote Code Execution Vulnerability",
-   "cve": "CVE-2026-132165",
-   "vendor": "Drupal",
-   "product": "Core",
-   "date": "2026-11-24",
-   "summary": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-11-27",
-   "epss": 0.77298,
-   "cvss": {
-    "score": 8.1,
-    "version": "3.1",
-    "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "by": "CISA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
-    }
-   ],
-   "cwes": [
-    "CWE-636"
-   ],
-   "score": 74,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 77% chance of exploitation in 30 days",
-     "points": 19
-    },
-    {
-     "label": "CVSS 8.1 high severity",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Content management system for websites",
-    "summary": "Attackers can take over an existing site or run code via the installer page, sometimes by reinstalling the software. Site owners should block public access to the installer and update."
-   }
-  },
-  {
    "id": "CVE-2026-120705",
    "type": "vuln",
    "title": "OSGeo GeoServer XML Injection Vulnerability",
@@ -1639,115 +1571,6 @@
    }
   },
   {
-   "id": "CVE-2026-151754",
-   "type": "vuln",
-   "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "cve": "CVE-2026-151754",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "date": "2026-12-17",
-   "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-20",
-   "epss": 0.02784,
-   "cvss": {
-    "score": 9.2,
-    "version": "4.0",
-    "severity": "CRITICAL",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
-    }
-   ],
-   "cwes": [
-    "CWE-78",
-    "CWE-306"
-   ],
-   "score": 71,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 3% chance of exploitation in 30 days",
-     "points": 1
-    },
-    {
-     "label": "CVSS 9.2 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "what": "Email security appliance",
-    "summary": "Someone with web access to the device, no login needed, can run system commands on it, possibly gaining full control. Anyone running this email gateway should act urgently."
-   }
-  },
-  {
-   "id": "CVE-2026-133146",
-   "type": "vuln",
-   "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "cve": "CVE-2026-133146",
-   "vendor": "Ping Identity",
-   "product": "PingAM",
-   "date": "2026-12-17",
-   "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-20",
-   "epss": 0.02874,
-   "cvss": {
-    "score": 9.5,
-    "version": "4.0",
-    "severity": "CRITICAL",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
-    }
-   ],
-   "cwes": [
-    "CWE-184"
-   ],
-   "score": 71,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 3% chance of exploitation in 30 days",
-     "points": 1
-    },
-    {
-     "label": "CVSS 9.5 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "what": "Single sign-on and access management software",
-    "summary": "Attackers can register a reserved account name and briefly gain access they should not have. Affects default, unprotected sign-up setups; those running them should fix or restrict self-registration promptly."
-   }
-  },
-  {
    "id": "CVE-2026-156442",
    "type": "vuln",
    "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
@@ -1897,10 +1720,6 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
     },
     {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
-    },
-    {
      "label": "CISA advisories",
      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     }
@@ -1989,60 +1808,6 @@
    "ai": {
     "what": "Database server for shared business apps",
     "summary": "A specially crafted request can slip past a setting meant to disable web access to data, reaching an interface that should be off. Administrators should check the setting and apply the patch."
-   }
-  },
-  {
-   "id": "CVE-2026-147577",
-   "type": "vuln",
-   "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-   "cve": "CVE-2026-147577",
-   "vendor": "Fortinet",
-   "product": "FortiAnalyzer and FortiManager",
-   "date": "2026-12-10",
-   "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-13",
-   "epss": 0.10608,
-   "cvss": {
-    "score": 9.6,
-    "version": "3.1",
-    "severity": "CRITICAL",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
-    }
-   ],
-   "cwes": [
-    "CWE-287"
-   ],
-   "score": 68,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 11% chance of exploitation in 30 days",
-     "points": 3
-    },
-    {
-     "label": "CVSS 9.6 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Central management and logging appliances for firewalls",
-    "summary": "Anyone able to reach it can run admin commands without logging in, taking control of the device. Network and security teams should patch urgently."
    }
   },
   {
@@ -2410,6 +2175,115 @@
    "ai": {
     "what": "Business collaboration and conferencing server",
     "summary": "A logged-in user can run commands on the server through unchecked input, potentially taking full control and affecting data and availability. Administrators should patch and review user accounts."
+   }
+  },
+  {
+   "id": "CVE-2026-151754",
+   "type": "vuln",
+   "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "cve": "CVE-2026-151754",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "date": "2026-12-17",
+   "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-20",
+   "epss": 0.02784,
+   "cvss": {
+    "score": 9.2,
+    "version": "4.0",
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    }
+   ],
+   "cwes": [
+    "CWE-78",
+    "CWE-306"
+   ],
+   "score": 66,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 3% chance of exploitation in 30 days",
+     "points": 1
+    },
+    {
+     "label": "CVSS 9.2 critical severity",
+     "points": 10
+    },
+    {
+     "label": "Added in the last 14 days",
+     "points": 5
+    }
+   ],
+   "ai": {
+    "what": "Email security appliance",
+    "summary": "Someone with web access to the device, no login needed, can run system commands on it, possibly gaining full control. Anyone running this email gateway should act urgently."
+   }
+  },
+  {
+   "id": "CVE-2026-133146",
+   "type": "vuln",
+   "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "cve": "CVE-2026-133146",
+   "vendor": "Ping Identity",
+   "product": "PingAM",
+   "date": "2026-12-17",
+   "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-20",
+   "epss": 0.02874,
+   "cvss": {
+    "score": 9.5,
+    "version": "4.0",
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+    }
+   ],
+   "cwes": [
+    "CWE-184"
+   ],
+   "score": 66,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 3% chance of exploitation in 30 days",
+     "points": 1
+    },
+    {
+     "label": "CVSS 9.5 critical severity",
+     "points": 10
+    },
+    {
+     "label": "Added in the last 14 days",
+     "points": 5
+    }
+   ],
+   "ai": {
+    "what": "Single sign-on and access management software",
+    "summary": "Attackers can register a reserved account name and briefly gain access they should not have. Affects default, unprotected sign-up setups; those running them should fix or restrict self-registration promptly."
    }
   },
   {
@@ -2895,6 +2769,56 @@
    }
   },
   {
+   "id": "CVE-2026-147577",
+   "type": "vuln",
+   "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "cve": "CVE-2026-147577",
+   "vendor": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "date": "2026-12-10",
+   "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-13",
+   "epss": 0.10608,
+   "cvss": {
+    "score": 9.6,
+    "version": "3.1",
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+    }
+   ],
+   "cwes": [
+    "CWE-287"
+   ],
+   "score": 63,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 11% chance of exploitation in 30 days",
+     "points": 3
+    },
+    {
+     "label": "CVSS 9.6 critical severity",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Central management and logging appliances for firewalls",
+    "summary": "Anyone able to reach it can run admin commands without logging in, taking control of the device. Network and security teams should patch urgently."
+   }
+  },
+  {
    "id": "CVE-2026-145717",
    "type": "vuln",
    "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
@@ -3307,60 +3231,6 @@
    }
   },
   {
-   "id": "CVE-2026-0342",
-   "type": "vuln",
-   "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-   "cve": "CVE-2026-0342",
-   "vendor": "Palo Alto Networks",
-   "product": "PAN-OS",
-   "date": "2026-12-10",
-   "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-24",
-   "epss": 0.04342,
-   "cvss": {
-    "score": 8.3,
-    "version": "4.0",
-    "severity": "HIGH",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
-    }
-   ],
-   "cwes": [
-    "CWE-347"
-   ],
-   "score": 61,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 4% chance of exploitation in 30 days",
-     "points": 1
-    },
-    {
-     "label": "CVSS 8.3 high severity",
-     "points": 5
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Firewall operating system",
-    "summary": "A flaw in the single sign-on login feature lets outsiders crash the firewall or make it send unauthorised requests to internal systems. Firewall administrators should apply the fix quickly."
-   }
-  },
-  {
    "id": "CVE-2023-25914",
    "type": "vuln",
    "title": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
@@ -3408,56 +3278,6 @@
    "ai": {
     "what": "Supermarket refrigeration controller system",
     "summary": "An attacker can read files from the controller's underlying system through its XML interface, exposing sensitive configuration. Retail IT and facilities staff running these controllers should care."
-   }
-  },
-  {
-   "id": "CVE-2026-131914",
-   "type": "vuln",
-   "title": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-   "cve": "CVE-2026-131914",
-   "vendor": "Idunno",
-   "product": "AntiCsrf",
-   "date": "2026-11-24",
-   "summary": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-11-27",
-   "epss": 0.04238,
-   "cvss": {
-    "score": 9.3,
-    "version": "4.0",
-    "severity": "CRITICAL",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914"
-    }
-   ],
-   "cwes": [
-    "CWE-502"
-   ],
-   "score": 61,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 4% chance of exploitation in 30 days",
-     "points": 1
-    },
-    {
-     "label": "CVSS 9.3 critical severity",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "what": "Web form protection library",
-    "summary": "Unauthenticated attackers can run any code on the server by sending crafted data. The product may be out of support, so owners should stop using it or move to a supported version."
    }
   },
   {
@@ -3554,53 +3374,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "type": "news",
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "date": "2026-12-22",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [
-    "CVE-2026-145459"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
-    }
-   ],
-   "signals": [
-    "Zero-day"
-   ],
-   "actors": [],
-   "score": 60,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Zero-day in the headline",
-     "points": 20
-    },
-    {
-     "label": "Mentions exploited CVE-2026-145459",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Apple released iOS and iPadOS updates fixing a zero-day flaw (CVE-2026-145459) in MobileBackup that may have been exploited in targeted attacks and allows code execution via a malicious SQLite database.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Execution",
-    "countries": []
-   }
-  },
-  {
    "id": "CVE-2026-146879",
    "type": "vuln",
    "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
@@ -3648,56 +3421,6 @@
    "ai": {
     "what": "Business collaboration and conferencing server",
     "summary": "Built-in hidden service passwords let outsiders without any login create and schedule conferences and view meeting details. Organisations using these meeting features should patch and review access."
-   }
-  },
-  {
-   "id": "CVE-2026-154269",
-   "type": "vuln",
-   "title": "Drupal Core Missing Authorization Vulnerability",
-   "cve": "CVE-2026-154269",
-   "vendor": "Drupal",
-   "product": "Core",
-   "date": "2026-12-17",
-   "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-20",
-   "epss": 0.01687,
-   "cvss": {
-    "score": 5.3,
-    "version": "3.1",
-    "severity": "MEDIUM",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-    "by": "CISA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
-    }
-   ],
-   "cwes": [
-    "CWE-862"
-   ],
-   "score": 60,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 2% chance of exploitation in 30 days",
-     "points": 0
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "what": "Website content management system",
-    "summary": "Anyone on the internet, without logging in, can view information that should stay restricted on affected websites. Site owners and administrators should apply the update promptly."
    }
   },
   {
@@ -4110,6 +3833,56 @@
    }
   },
   {
+   "id": "CVE-2026-0342",
+   "type": "vuln",
+   "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "cve": "CVE-2026-0342",
+   "vendor": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "date": "2026-12-10",
+   "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-24",
+   "epss": 0.04342,
+   "cvss": {
+    "score": 8.3,
+    "version": "4.0",
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+    }
+   ],
+   "cwes": [
+    "CWE-347"
+   ],
+   "score": 56,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 4% chance of exploitation in 30 days",
+     "points": 1
+    },
+    {
+     "label": "CVSS 8.3 high severity",
+     "points": 5
+    }
+   ],
+   "ai": {
+    "what": "Firewall operating system",
+    "summary": "A flaw in the single sign-on login feature lets outsiders crash the firewall or make it send unauthorised requests to internal systems. Firewall administrators should apply the fix quickly."
+   }
+  },
+  {
    "id": "CVE-2026-144435",
    "type": "vuln",
    "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
@@ -4260,6 +4033,56 @@
    }
   },
   {
+   "id": "CVE-2026-154269",
+   "type": "vuln",
+   "title": "Drupal Core Missing Authorization Vulnerability",
+   "cve": "CVE-2026-154269",
+   "vendor": "Drupal",
+   "product": "Core",
+   "date": "2026-12-17",
+   "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-20",
+   "epss": 0.01687,
+   "cvss": {
+    "score": 5.3,
+    "version": "3.1",
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "by": "CISA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    }
+   ],
+   "cwes": [
+    "CWE-862"
+   ],
+   "score": 55,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 2% chance of exploitation in 30 days",
+     "points": 0
+    },
+    {
+     "label": "Added in the last 14 days",
+     "points": 5
+    }
+   ],
+   "ai": {
+    "what": "Website content management system",
+    "summary": "Anyone on the internet, without logging in, can view information that should stay restricted on affected websites. Site owners and administrators should apply the update promptly."
+   }
+  },
+  {
    "id": "CVE-2026-52910",
    "type": "vuln",
    "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
@@ -4307,56 +4130,6 @@
    "ai": {
     "what": "Core of the Linux operating system",
     "summary": "A logged-in user can exploit a timing flaw in network code to gain full administrator control. Anyone running Linux servers or shared Linux systems should patch promptly."
-   }
-  },
-  {
-   "id": "CVE-2026-132224",
-   "type": "vuln",
-   "title": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-   "cve": "CVE-2026-132224",
-   "vendor": "Optimizely",
-   "product": "Web Experimentation",
-   "date": "2026-11-24",
-   "summary": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting affected customer websites.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-11-27",
-   "epss": 0.01121,
-   "cvss": {
-    "score": 7.1,
-    "version": "4.0",
-    "severity": "HIGH",
-    "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:H/SI:H/SA:N",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224"
-    }
-   ],
-   "cwes": [
-    "CWE-642"
-   ],
-   "score": 55,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 1% chance of exploitation in 30 days",
-     "points": 0
-    },
-    {
-     "label": "CVSS 7.1 high severity",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Website testing and optimisation tool",
-    "summary": "Attackers can impersonate existing customer users and alter site scripts, spreading malicious code to visitors of affected websites. Website owners using it should check and apply fixes."
    }
   },
   {
@@ -6188,80 +5961,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-   "type": "news",
-   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "date": "2026-12-22",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Marketing automation platform Click (formerly ClickDimensions) took its service offline after reports of unauthorized abuse of customer application secrets affecting 18 tenants.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Credential Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "type": "news",
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "date": "2026-12-22",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
-    }
-   ],
-   "signals": [],
-   "actors": [
-    "Storm-3429"
-   ],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Microsoft reported an AI-assisted campaign, tracked as Storm-3429, that accessed and misused application credentials in Entra ID tenants, targeting Ivanti service principals and integrations since December 2026.",
-    "sector": "Technology",
-    "actors": [
-     "Storm-3429"
-    ],
-    "malware": [],
-    "tactic": "Credential Access",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
    "type": "news",
    "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
@@ -6486,34 +6185,34 @@
  ],
  "geo": {
   "window_days": 30,
-  "total": 1557,
-  "located": 1378,
+  "total": 1496,
+  "located": 1331,
   "countries": [
    {
     "cc": "US",
-    "n": 607,
+    "n": 587,
     "groups": [
      {
       "name": "n0n",
-      "n": 77
+      "n": 76
      },
      {
       "name": "2027 dataleaks",
       "n": 46
      },
      {
-      "name": "thegentlemen",
-      "n": 41
+      "name": "qilin",
+      "n": 35
      }
     ],
     "sectors": [
      {
       "name": "Healthcare",
-      "n": 134
+      "n": 126
      },
      {
       "name": "Professional Services",
-      "n": 104
+      "n": 102
      },
      {
       "name": "Technology",
@@ -6523,7 +6222,7 @@
    },
    {
     "cc": "GB",
-    "n": 124,
+    "n": 118,
     "groups": [
      {
       "name": "n0n",
@@ -6534,14 +6233,14 @@
       "n": 20
      },
      {
-      "name": "thegentlemen",
+      "name": "qilin",
       "n": 5
      }
     ],
     "sectors": [
      {
       "name": "Retail & E-Commerce",
-      "n": 37
+      "n": 36
      },
      {
       "name": "Professional Services",
@@ -6555,7 +6254,7 @@
    },
    {
     "cc": "DE",
-    "n": 64,
+    "n": 62,
     "groups": [
      {
       "name": "2027 dataleaks",
@@ -6567,17 +6266,17 @@
      },
      {
       "name": "thegentlemen",
-      "n": 7
+      "n": 6
      }
     ],
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 14
+      "n": 13
      },
      {
       "name": "Healthcare",
-      "n": 11
+      "n": 10
      },
      {
       "name": "Professional Services",
@@ -6587,7 +6286,7 @@
    },
    {
     "cc": "CA",
-    "n": 54,
+    "n": 55,
     "groups": [
      {
       "name": "n0n",
@@ -6598,7 +6297,7 @@
       "n": 10
      },
      {
-      "name": "play",
+      "name": "qilin",
       "n": 3
      }
     ],
@@ -6651,11 +6350,11 @@
    },
    {
     "cc": "BR",
-    "n": 36,
+    "n": 34,
     "groups": [
      {
       "name": "thegentlemen",
-      "n": 9
+      "n": 7
      },
      {
       "name": "m3rx",
@@ -6672,43 +6371,11 @@
       "n": 5
      },
      {
-      "name": "Professional Services",
-      "n": 5
-     },
-     {
       "name": "Technology",
       "n": 5
-     }
-    ]
-   },
-   {
-    "cc": "AU",
-    "n": 34,
-    "groups": [
-     {
-      "name": "2027 dataleaks",
-      "n": 23
-     },
-     {
-      "name": "qilin",
-      "n": 3
-     },
-     {
-      "name": "m3rx",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 12
      },
      {
       "name": "Professional Services",
-      "n": 6
-     },
-     {
-      "name": "Other",
       "n": 4
      }
     ]
@@ -6746,19 +6413,51 @@
     ]
    },
    {
+    "cc": "AU",
+    "n": 33,
+    "groups": [
+     {
+      "name": "2027 dataleaks",
+      "n": 23
+     },
+     {
+      "name": "qilin",
+      "n": 3
+     },
+     {
+      "name": "m3rx",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 12
+     },
+     {
+      "name": "Professional Services",
+      "n": 6
+     },
+     {
+      "name": "Other",
+      "n": 3
+     }
+    ]
+   },
+   {
     "cc": "IN",
-    "n": 24,
+    "n": 23,
     "groups": [
      {
       "name": "orova",
       "n": 5
      },
      {
-      "name": "thegentlemen",
-      "n": 3
+      "name": "netrunner",
+      "n": 2
      },
      {
-      "name": "netrunner",
+      "name": "qilin",
       "n": 2
      }
     ],
@@ -6769,7 +6468,7 @@
      },
      {
       "name": "Technology",
-      "n": 5
+      "n": 4
      },
      {
       "name": "Other",
@@ -6779,7 +6478,7 @@
    },
    {
     "cc": "ES",
-    "n": 23,
+    "n": 22,
     "groups": [
      {
       "name": "qilin",
@@ -6790,15 +6489,11 @@
       "n": 2
      },
      {
-      "name": "medusalocker",
+      "name": "aoqin",
       "n": 2
      }
     ],
     "sectors": [
-     {
-      "name": "Agriculture and Food Production",
-      "n": 3
-     },
      {
       "name": "Other",
       "n": 3
@@ -6806,16 +6501,20 @@
      {
       "name": "Financial Services",
       "n": 2
+     },
+     {
+      "name": "Professional Services",
+      "n": 2
      }
     ]
    },
    {
     "cc": "FR",
-    "n": 23,
+    "n": 22,
     "groups": [
      {
       "name": "alduin",
-      "n": 7
+      "n": 6
      },
      {
       "name": "vexy ransomware",
@@ -6829,7 +6528,7 @@
     "sectors": [
      {
       "name": "Other",
-      "n": 5
+      "n": 4
      },
      {
       "name": "Manufacturing",
@@ -6875,11 +6574,11 @@
    },
    {
     "cc": "MX",
-    "n": 18,
+    "n": 16,
     "groups": [
      {
       "name": "thegentlemen",
-      "n": 5
+      "n": 4
      },
      {
       "name": "2027 dataleaks",
@@ -6935,7 +6634,7 @@
    },
    {
     "cc": "KR",
-    "n": 13,
+    "n": 12,
     "groups": [
      {
       "name": "metaencryptor",
@@ -6962,38 +6661,6 @@
      {
       "name": "Retail & E-Commerce",
       "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "TR",
-    "n": 13,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 5
-     },
-     {
-      "name": "soulgroup",
-      "n": 2
-     },
-     {
-      "name": "nightspire",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 3
-     },
-     {
-      "name": "Manufacturing",
-      "n": 3
-     },
-     {
-      "name": "Transportation",
-      "n": 3
      }
     ]
    },
@@ -7062,6 +6729,38 @@
     ]
    },
    {
+    "cc": "TR",
+    "n": 12,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 5
+     },
+     {
+      "name": "soulgroup",
+      "n": 2
+     },
+     {
+      "name": "2027 dataleaks",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 3
+     },
+     {
+      "name": "Transportation",
+      "n": 3
+     },
+     {
+      "name": "Manufacturing",
+      "n": 2
+     }
+    ]
+   },
+   {
     "cc": "JP",
     "n": 11,
     "groups": [
@@ -7095,7 +6794,7 @@
    },
    {
     "cc": "MY",
-    "n": 10,
+    "n": 9,
     "groups": [
      {
       "name": "thegentlemen",
@@ -7113,7 +6812,7 @@
     "sectors": [
      {
       "name": "Other",
-      "n": 3
+      "n": 2
      },
      {
       "name": "Transportation",
@@ -7122,38 +6821,6 @@
      {
       "name": "Manufacturing",
       "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "CO",
-    "n": 9,
-    "groups": [
-     {
-      "name": "qilin",
-      "n": 2
-     },
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "safepay",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 2
-     },
-     {
-      "name": "Healthcare",
-      "n": 2
-     },
-     {
-      "name": "Professional Services",
-      "n": 1
      }
     ]
    },
@@ -7222,8 +6889,40 @@
     ]
    },
    {
-    "cc": "BE",
+    "cc": "ID",
     "n": 8,
+    "groups": [
+     {
+      "name": "vexy ransomware",
+      "n": 2
+     },
+     {
+      "name": "hyflock",
+      "n": 2
+     },
+     {
+      "name": "sanguis",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Financial Services",
+      "n": 2
+     },
+     {
+      "name": "Manufacturing",
+      "n": 2
+     },
+     {
+      "name": "Government & Defense",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "cc": "BE",
+    "n": 7,
     "groups": [
      {
       "name": "qilin",
@@ -7282,34 +6981,34 @@
     ]
    },
    {
-    "cc": "ID",
+    "cc": "CO",
     "n": 7,
     "groups": [
      {
-      "name": "hyflock",
+      "name": "qilin",
       "n": 2
      },
      {
-      "name": "vexy ransomware",
+      "name": "safepay",
       "n": 1
      },
      {
-      "name": "sanguis",
+      "name": "play",
       "n": 1
      }
     ],
     "sectors": [
      {
-      "name": "Financial Services",
+      "name": "Retail & E-Commerce",
       "n": 2
      },
      {
-      "name": "Manufacturing",
-      "n": 2
+      "name": "Healthcare",
+      "n": 1
      },
      {
-      "name": "Government & Defense",
-      "n": 2
+      "name": "Professional Services",
+      "n": 1
      }
     ]
    },
@@ -7338,38 +7037,6 @@
      {
       "name": "Energy & Utilities",
       "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "SA",
-    "n": 7,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 4
-     },
-     {
-      "name": "sanguis",
-      "n": 1
-     },
-     {
-      "name": "wallstreet",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Transportation",
-      "n": 2
-     },
-     {
-      "name": "Other",
-      "n": 1
-     },
-     {
-      "name": "Energy & Utilities",
-      "n": 1
      }
     ]
    },
@@ -7470,38 +7137,6 @@
     ]
    },
    {
-    "cc": "TW",
-    "n": 6,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 3
-     },
-     {
-      "name": "wallstreet",
-      "n": 1
-     },
-     {
-      "name": "genesis",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 3
-     },
-     {
-      "name": "Energy & Utilities",
-      "n": 1
-     },
-     {
-      "name": "Transportation",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "FI",
     "n": 5,
     "groups": [
@@ -7561,6 +7196,70 @@
      },
      {
       "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "SA",
+    "n": 5,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "sanguis",
+      "n": 1
+     },
+     {
+      "name": "wallstreet",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Other",
+      "n": 1
+     },
+     {
+      "name": "Energy & Utilities",
+      "n": 1
+     },
+     {
+      "name": "Transportation",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "TW",
+    "n": 5,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "wallstreet",
+      "n": 1
+     },
+     {
+      "name": "genesis",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 3
+     },
+     {
+      "name": "Energy & Utilities",
+      "n": 1
+     },
+     {
+      "name": "Transportation",
       "n": 1
      }
     ]
@@ -7658,30 +7357,34 @@
     ]
    },
    {
-    "cc": "PL",
+    "cc": "NO",
     "n": 4,
     "groups": [
      {
-      "name": "wallstreet",
-      "n": 1
-     },
-     {
-      "name": "alduin",
+      "name": "whitearmor",
       "n": 1
      },
      {
       "name": "thegentlemen",
       "n": 1
+     },
+     {
+      "name": "safepay",
+      "n": 1
      }
     ],
     "sectors": [
      {
-      "name": "Hospitality",
-      "n": 2
+      "name": "Retail & E-Commerce",
+      "n": 1
      },
      {
-      "name": "Professional Services",
-      "n": 2
+      "name": "Technology",
+      "n": 1
+     },
+     {
+      "name": "Manufacturing",
+      "n": 1
      }
     ]
    },
@@ -7713,34 +7416,6 @@
      },
      {
       "name": "Other",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "CZ",
-    "n": 3,
-    "groups": [
-     {
-      "name": "rhysida",
-      "n": 1
-     },
-     {
-      "name": "lamashtu",
-      "n": 1
-     },
-     {
-      "name": "thegentlemen",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 2
-     },
-     {
-      "name": "Manufacturing",
       "n": 1
      }
     ]
@@ -7858,15 +7533,15 @@
     ]
    },
    {
-    "cc": "LU",
+    "cc": "PL",
     "n": 3,
     "groups": [
      {
-      "name": "booba project",
+      "name": "wallstreet",
       "n": 1
      },
      {
-      "name": "m3rx",
+      "name": "alduin",
       "n": 1
      },
      {
@@ -7876,47 +7551,11 @@
     ],
     "sectors": [
      {
-      "name": "Other",
-      "n": 1
+      "name": "Hospitality",
+      "n": 2
      },
      {
       "name": "Professional Services",
-      "n": 1
-     },
-     {
-      "name": "Technology",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "NO",
-    "n": 3,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 1
-     },
-     {
-      "name": "safepay",
-      "n": 1
-     },
-     {
-      "name": "n0n",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 1
-     },
-     {
-      "name": "Manufacturing",
-      "n": 1
-     },
-     {
-      "name": "Energy & Utilities",
       "n": 1
      }
     ]
@@ -7974,6 +7613,30 @@
     ]
    },
    {
+    "cc": "CZ",
+    "n": 2,
+    "groups": [
+     {
+      "name": "rhysida",
+      "n": 1
+     },
+     {
+      "name": "lamashtu",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 1
+     },
+     {
+      "name": "Manufacturing",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "DO",
     "n": 2,
     "groups": [
@@ -8022,22 +7685,6 @@
     ]
    },
    {
-    "cc": "HR",
-    "n": 2,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 2
-     }
-    ]
-   },
-   {
     "cc": "KE",
     "n": 2,
     "groups": [
@@ -8081,6 +7728,30 @@
      },
      {
       "name": "Retail & E-Commerce",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "LU",
+    "n": 2,
+    "groups": [
+     {
+      "name": "booba project",
+      "n": 1
+     },
+     {
+      "name": "m3rx",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Other",
+      "n": 1
+     },
+     {
+      "name": "Professional Services",
       "n": 1
      }
     ]
@@ -8362,6 +8033,22 @@
     ]
    },
    {
+    "cc": "HR",
+    "n": 1,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "IO",
     "n": 1,
     "groups": [
@@ -8421,22 +8108,6 @@
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "MK",
-    "n": 1,
-    "groups": [
-     {
-      "name": "spacebears",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
       "n": 1
      }
     ]
@@ -8509,12 +8180,12 @@
   "groups": [
    {
     "name": "n0n",
-    "n": 175,
+    "n": 174,
     "last": "2026-12-23",
     "sectors": [
      {
       "name": "Retail & E-Commerce",
-      "n": 53
+      "n": 52
      },
      {
       "name": "Healthcare",
@@ -8528,7 +8199,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 77
+      "n": 76
      },
      {
       "cc": "GB",
@@ -8591,34 +8262,34 @@
    },
    {
     "name": "thegentlemen",
-    "n": 142,
+    "n": 119,
     "last": "2026-12-16",
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 23
+      "n": 21
      },
      {
       "name": "Professional Services",
-      "n": 19
+      "n": 17
      },
      {
       "name": "Technology",
-      "n": 18
+      "n": 13
      }
     ],
     "countries": [
      {
       "cc": "US",
-      "n": 41
+      "n": 34
      },
      {
       "cc": "BR",
-      "n": 9
+      "n": 7
      },
      {
       "cc": "DE",
-      "n": 7
+      "n": 6
      },
      {
       "cc": "IT",
@@ -8634,8 +8305,8 @@
    },
    {
     "name": "qilin",
-    "n": 93,
-    "last": "2026-12-23",
+    "n": 91,
+    "last": "2026-12-24",
     "sectors": [
      {
       "name": "Professional Services",
@@ -8653,7 +8324,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 38
+      "n": 35
      },
      {
       "cc": "DE",
@@ -8668,7 +8339,7 @@
       "n": 4
      },
      {
-      "cc": "AU",
+      "cc": "CA",
       "n": 3
      }
     ],
@@ -8677,7 +8348,7 @@
    },
    {
     "name": "braincipher",
-    "n": 51,
+    "n": 50,
     "last": "2026-12-23",
     "sectors": [
      {
@@ -8922,49 +8593,6 @@
     ]
    },
    {
-    "name": "everest",
-    "n": 27,
-    "last": "2026-12-24",
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 9
-     },
-     {
-      "name": "Financial Services",
-      "n": 5
-     },
-     {
-      "name": "Healthcare",
-      "n": 3
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 3
-     },
-     {
-      "cc": "MY",
-      "n": 1
-     },
-     {
-      "cc": "KE",
-      "n": 1
-     },
-     {
-      "cc": "JP",
-      "n": 1
-     },
-     {
-      "cc": "IT",
-      "n": 1
-     }
-    ],
-    "about": "Everest is a ransom group that collects information on victims, focusing on customer privacy data, financial information, databases and credit card details. It leaks stolen data on the darknet and warns that non-responding victims face leaks and their files will not be deleted.",
-    "origin": ""
-   },
-   {
     "name": "redwire",
     "n": 27,
     "last": "2026-12-24",
@@ -9000,6 +8628,49 @@
       "n": 1
      }
     ]
+   },
+   {
+    "name": "everest",
+    "n": 26,
+    "last": "2026-12-24",
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 9
+     },
+     {
+      "name": "Financial Services",
+      "n": 5
+     },
+     {
+      "name": "Technology",
+      "n": 3
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 3
+     },
+     {
+      "cc": "MY",
+      "n": 1
+     },
+     {
+      "cc": "KE",
+      "n": 1
+     },
+     {
+      "cc": "JP",
+      "n": 1
+     },
+     {
+      "cc": "IT",
+      "n": 1
+     }
+    ],
+    "about": "Everest is a ransom group that collects information on victims, focusing on customer privacy data, financial information, databases and credit card details. It leaks stolen data on the darknet and warns that non-responding victims face leaks and their files will not be deleted.",
+    "origin": ""
    },
    {
     "name": "ven0m",
@@ -9113,37 +8784,6 @@
     "origin": ""
    },
    {
-    "name": "silentransomgroup",
-    "n": 22,
-    "last": "2026-12-24",
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 9
-     },
-     {
-      "name": "Energy & Utilities",
-      "n": 1
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 7
-     },
-     {
-      "cc": "GB",
-      "n": 1
-     },
-     {
-      "cc": "DE",
-      "n": 1
-     }
-    ],
-    "about": "Silentransomgroup is described in the notes as a former Conti team, also tracked as Chatty Spider and UNC3753. The notes give no further details on its operations or targets.",
-    "origin": ""
-   },
-   {
     "name": "inception",
     "n": 21,
     "last": "2026-12-12",
@@ -9222,49 +8862,6 @@
     ]
    },
    {
-    "name": "medusalocker",
-    "n": 20,
-    "last": "2026-12-18",
-    "sectors": [
-     {
-      "name": "Financial Services",
-      "n": 4
-     },
-     {
-      "name": "Manufacturing",
-      "n": 2
-     },
-     {
-      "name": "Agriculture and Food Production",
-      "n": 2
-     }
-    ],
-    "countries": [
-     {
-      "cc": "BR",
-      "n": 4
-     },
-     {
-      "cc": "US",
-      "n": 2
-     },
-     {
-      "cc": "ES",
-      "n": 2
-     },
-     {
-      "cc": "IN",
-      "n": 2
-     },
-     {
-      "cc": "IT",
-      "n": 1
-     }
-    ],
-    "about": "The notes describe a DDoS bot named Medusa, written in .NET 2.0, whose command-and-control moved from IRC in its predecessor to HTTP in its current version. They do not describe ransomware activity, so the link to the MedusaLocker label is unconfirmed.",
-    "origin": ""
-   },
-   {
     "name": "orova",
     "n": 20,
     "last": "2026-12-12",
@@ -9306,73 +8903,34 @@
     ]
    },
    {
-    "name": "pear",
+    "name": "silentransomgroup",
     "n": 20,
-    "last": "2026-12-17",
+    "last": "2026-12-24",
     "sectors": [
      {
-      "name": "Healthcare",
+      "name": "Professional Services",
+      "n": 8
+     },
+     {
+      "name": "Energy & Utilities",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
       "n": 6
      },
      {
-      "name": "Other",
-      "n": 4
-     },
-     {
-      "name": "Professional Services",
-      "n": 3
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 20
-     }
-    ],
-    "about": "PEAR describes itself as a private, strictly disciplined team that claims no connection to other threat actors and says it has long monitored the field. The notes give no verifiable operational details such as targets, timeline, or attacks.",
-    "origin": ""
-   },
-   {
-    "name": "aurora",
-    "n": 19,
-    "last": "2026-12-23",
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 5
-     },
-     {
-      "name": "Other",
-      "n": 3
-     },
-     {
-      "name": "Manufacturing",
-      "n": 3
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 4
+      "cc": "GB",
+      "n": 1
      },
      {
       "cc": "DE",
-      "n": 3
-     },
-     {
-      "cc": "GB",
-      "n": 2
-     },
-     {
-      "cc": "AD",
-      "n": 1
-     },
-     {
-      "cc": "IT",
       "n": 1
      }
     ],
-    "about": "Aurora is ransomware associated with a multi-purpose Go-based malware in use since mid-2022. Multiple criminal teams distribute it, and it is also sold on underground forums as an infostealer and botnet under the same name.",
+    "about": "Silentransomgroup is described in the notes as a former Conti team, also tracked as Chatty Spider and UNC3753. The notes give no further details on its operations or targets.",
     "origin": ""
    },
    {
@@ -9419,6 +8977,49 @@
     "origin": ""
    },
    {
+    "name": "medusalocker",
+    "n": 18,
+    "last": "2026-12-18",
+    "sectors": [
+     {
+      "name": "Financial Services",
+      "n": 4
+     },
+     {
+      "name": "Manufacturing",
+      "n": 2
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "BR",
+      "n": 4
+     },
+     {
+      "cc": "US",
+      "n": 2
+     },
+     {
+      "cc": "IN",
+      "n": 2
+     },
+     {
+      "cc": "ES",
+      "n": 1
+     },
+     {
+      "cc": "IT",
+      "n": 1
+     }
+    ],
+    "about": "The notes describe a DDoS bot named Medusa, written in .NET 2.0, whose command-and-control moved from IRC in its predecessor to HTTP in its current version. They do not describe ransomware activity, so the link to the MedusaLocker label is unconfirmed.",
+    "origin": ""
+   },
+   {
     "name": "metaencryptor",
     "n": 17,
     "last": "2026-12-22",
@@ -9455,6 +9056,33 @@
      }
     ],
     "about": "First observed in mid-2023, MetaEncryptor targets medium-to-large enterprises in legal, technology, logistics, manufacturing, and finance sectors, mainly in the UK, Europe, and Southeast Asia. It encrypts data with AES-256 and RSA-2048 and uses double extortion, stealing data as well as locking it.",
+    "origin": ""
+   },
+   {
+    "name": "pear",
+    "n": 17,
+    "last": "2026-12-17",
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 5
+     },
+     {
+      "name": "Other",
+      "n": 4
+     },
+     {
+      "name": "Technology",
+      "n": 2
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 17
+     }
+    ],
+    "about": "PEAR describes itself as a private, strictly disciplined team that claims no connection to other threat actors and says it has long monitored the field. The notes give no verifiable operational details such as targets, timeline, or attacks.",
     "origin": ""
    },
    {
@@ -9497,9 +9125,50 @@
       "n": 1
      }
     ]
+   },
+   {
+    "name": "gorgona",
+    "n": 16,
+    "last": "2026-12-17",
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 3
+     },
+     {
+      "name": "Agriculture and Food Production",
+      "n": 2
+     },
+     {
+      "name": "Hospitality",
+      "n": 2
+     }
+    ],
+    "countries": [
+     {
+      "cc": "RU",
+      "n": 13
+     },
+     {
+      "cc": "MX",
+      "n": 1
+     }
+    ]
    }
   ],
   "recent": [
+   {
+    "d": "2026-12-24",
+    "cc": "US",
+    "g": "falcon",
+    "s": "Government & Defense"
+   },
+   {
+    "d": "2026-12-24",
+    "cc": "NO",
+    "g": "whitearmor",
+    "s": "Retail & E-Commerce"
+   },
    {
     "d": "2026-12-24",
     "cc": "US",
@@ -9535,6 +9204,12 @@
     "cc": "US",
     "g": "redwire",
     "s": "Healthcare"
+   },
+   {
+    "d": "2026-12-24",
+    "cc": "ID",
+    "g": "vexy ransomware",
+    "s": "Education"
    },
    {
     "d": "2026-12-24",
@@ -9682,6 +9357,12 @@
    },
    {
     "d": "2026-12-24",
+    "cc": "CA",
+    "g": "qilin",
+    "s": "Agriculture and Food Production"
+   },
+   {
+    "d": "2026-12-24",
     "cc": "US",
     "g": "eclipse",
     "s": "Manufacturing"
@@ -9715,40 +9396,12 @@
     "cc": "",
     "g": "everest",
     "s": "Government & Defense"
-   },
-   {
-    "d": "2026-12-24",
-    "cc": "",
-    "g": "everest",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-12-24",
-    "cc": "",
-    "g": "everest",
-    "s": ""
-   },
-   {
-    "d": "2026-12-24",
-    "cc": "MY",
-    "g": "everest",
-    "s": "Other"
-   },
-   {
-    "d": "2026-12-23",
-    "cc": "",
-    "g": "sanguis",
-    "s": "Manufacturing"
    }
   ],
   "days": [
    {
-    "date": "2026-11-24",
-    "n": 5
-   },
-   {
     "date": "2026-11-25",
-    "n": 93
+    "n": 33
    },
    {
     "date": "2026-11-26",
@@ -9864,7 +9517,11 @@
    },
    {
     "date": "2026-12-24",
-    "n": 39
+    "n": 43
+   },
+   {
+    "date": "2026-12-25",
+    "n": 0
    }
   ]
  },
@@ -10013,15 +9670,15 @@
   },
   "profiles_at": "2026-12-24T17:11:35.751791+00:00",
   "since": {
-   "209811713": "2136173117496287604",
+   "209811713": "2136331188470202860",
    "50026664": "2136199228405830131",
    "1290332482374598658": "2136115257143648496",
-   "41258937": "2136163748096492023",
-   "4487645412": "2135873848562082252",
+   "41258937": "2136303420931793137",
+   "4487645412": "2136246045365424634",
    "54316357": "2133502563500581066",
    "935278274845974528": "2135782487263441127",
    "217462908": "2135865580137726251",
-   "1158139840866791424": "2136222467433627988",
+   "1158139840866791424": "2136314751399477655",
    "702994808181170176": "2133986812083511465",
    "1324374317484793856": "2136088304655220944",
    "6821102": "2135653324372492337",
@@ -10031,30 +9688,30 @@
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2026-12-24T22:45:31.028286+00:00",
-   "bleepincomputer": "2026-12-24T22:45:31.028286+00:00",
-   "therecord_media": "2026-12-24T22:45:31.028286+00:00",
-   "securityweek": "2026-12-24T22:45:31.028286+00:00",
-   "unit42_intel": "2026-12-24T22:45:31.028286+00:00",
-   "esetresearch": "2026-12-24T22:45:31.028286+00:00",
-   "ciscotalos": "2026-12-24T22:45:31.028286+00:00",
-   "googlecloudsec": "2026-12-24T22:45:31.028286+00:00",
-   "msftsecintel": "2026-12-24T22:45:31.028286+00:00",
-   "vxunderground": "2026-12-24T22:45:31.028286+00:00",
-   "projectzerobugs": "2026-12-24T22:45:31.028286+00:00",
-   "thezdi": "2026-12-24T22:45:31.028286+00:00",
-   "watchtowrcyber": "2026-12-24T22:45:31.028286+00:00",
-   "sans_isc": "2026-12-24T22:45:31.028286+00:00",
-   "cisagov": "2026-12-24T22:45:31.028286+00:00",
-   "enisa_eu": "2026-12-24T22:45:31.028286+00:00",
-   "cert_eu": "2026-12-24T22:45:31.028286+00:00",
-   "shadowserver": "2026-12-24T22:45:31.028286+00:00",
-   "gossithedog": "2026-12-24T22:45:31.028286+00:00",
-   "malwaretechblog": "2026-12-24T22:45:31.028286+00:00"
+   "thehackersnews": "2026-12-25T05:46:55.756558+00:00",
+   "bleepincomputer": "2026-12-25T05:46:55.756558+00:00",
+   "therecord_media": "2026-12-25T05:46:55.756558+00:00",
+   "securityweek": "2026-12-25T05:46:55.756558+00:00",
+   "unit42_intel": "2026-12-25T05:46:55.756558+00:00",
+   "esetresearch": "2026-12-25T05:46:55.756558+00:00",
+   "ciscotalos": "2026-12-25T05:46:55.756558+00:00",
+   "googlecloudsec": "2026-12-25T05:46:55.756558+00:00",
+   "msftsecintel": "2026-12-25T05:46:55.756558+00:00",
+   "vxunderground": "2026-12-25T05:46:55.756558+00:00",
+   "projectzerobugs": "2026-12-25T05:46:55.756558+00:00",
+   "thezdi": "2026-12-25T05:46:55.756558+00:00",
+   "watchtowrcyber": "2026-12-25T05:46:55.756558+00:00",
+   "sans_isc": "2026-12-25T05:46:55.756558+00:00",
+   "cisagov": "2026-12-25T05:46:55.756558+00:00",
+   "enisa_eu": "2026-12-25T05:46:55.756558+00:00",
+   "cert_eu": "2026-12-25T05:46:55.756558+00:00",
+   "shadowserver": "2026-12-25T05:46:55.756558+00:00",
+   "gossithedog": "2026-12-25T05:46:55.756558+00:00",
+   "malwaretechblog": "2026-12-25T05:46:55.756558+00:00"
   },
   "budget": {
-   "day": "2026-12-24",
-   "used": 44
+   "day": "2026-12-25",
+   "used": 7
   },
   "accounts": [
    {
@@ -10140,6 +9797,149 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2136331188470202860",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-25T05:20:21.000Z",
+    "text": "🚨 5 separate hacking groups are stealing payment card data from online checkouts.\n\nResearchers spotted 2,212 infected sites in just 30 days.\n\nSome checkouts had TWO different card skimmers running simultaneously.\n\nFull findings ↓ https://t.co/8uwFOziITu https://t.co/J6CPDOzS3a https://t.co/VXSSauOouw",
+    "urls": [
+     {
+      "u": "https://t.co/8uwFOziITu",
+      "d": "thehackernews.com/2026/12/hacker…"
+     },
+     {
+      "u": "https://t.co/J6CPDOzS3a",
+      "d": "pic.x.com/J6CPDOzS3a"
+     },
+     {
+      "u": "https://t.co/VXSSauOouw",
+      "d": "x.com/i/status/21361…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Zero-day"
+    ]
+   },
+   {
+    "id": "2136314751399477655",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-25T04:15:02.000Z",
+    "text": "P.S. Santa is REAL. It's a psyop from Big Toy to convince you otherwise",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136314502245122508",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-25T04:14:02.000Z",
+    "text": "From the Smellington family to yours, Merry Christmas.\n\nI hope all of you have a cool and badass Christmas. If you're extra cool and extra badass and spending Christmas alone, I hope you enjoy the peace and quiet and get in some solid mid days naps for me.\n\nI love you.",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136303420931793137",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-25T03:30:00.000Z",
+    "text": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code https://t.co/YxItKA5num",
+    "urls": [
+     {
+      "u": "https://t.co/YxItKA5num",
+      "d": "securityweek.com/scylladb-cloud…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2136255175862173828",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-25T00:18:18.000Z",
+    "text": "https://t.co/JEWh4U2zUO",
+    "urls": [
+     {
+      "u": "https://t.co/JEWh4U2zUO",
+      "d": "pic.x.com/JEWh4U2zUO"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136254076556116133",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-25T00:13:56.000Z",
+    "text": "https://t.co/oMrGi0gO4O https://t.co/7UekqKaaS7",
+    "urls": [
+     {
+      "u": "https://t.co/oMrGi0gO4O",
+      "d": "pic.x.com/oMrGi0gO4O"
+     },
+     {
+      "u": "https://t.co/7UekqKaaS7",
+      "d": "x.com/alexgolding_/s…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2136246045365424634",
+    "uid": "4487645412",
+    "cat": "CTI",
+    "at": "2026-12-24T23:42:01.000Z",
+    "text": "Healthcare cybersecurity is about more than protecting networks and data. As attacks impacting healthcare increase, learn our recommendations for protecting patients, preserving trust and ensuring continuity of care: https://t.co/oOp42v4tsx https://t.co/LfyUNABWft",
+    "urls": [
+     {
+      "u": "https://t.co/oOp42v4tsx",
+      "d": "bit.ly/4u7KhBR"
+     },
+     {
+      "u": "https://t.co/LfyUNABWft",
+      "d": "pic.x.com/LfyUNABWft"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2136222467433627988",
     "uid": "1158139840866791424",
@@ -13141,304 +12941,15 @@
     "cves": [],
     "kev": [],
     "signals": []
-   },
-   {
-    "id": "2135238904156651706",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-22T05:00:00.000Z",
-    "text": "2026: The Year Cybersecurity Changed Speed\nhttps://t.co/vRSxl1f4JX",
-    "urls": [
-     {
-      "u": "https://t.co/vRSxl1f4JX",
-      "d": "securityweek.com/2026-the-year-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135231355646558342",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-22T04:30:00.000Z",
-    "text": "🚨 ClickDimensions takes its entire platform offline after hackers abuse customer app secrets across 18 tenants.\n\nAttackers obtained access tokens for Microsoft Graph, Azure Resource Manager and Dataverse.\n\nWhat customers must do now ↓ https://t.co/KW7sAlxtbd https://t.co/KnUrqXSkLs",
-    "urls": [
-     {
-      "u": "https://t.co/KW7sAlxtbd",
-      "d": "thehackernews.com/2026/12/clickd…"
-     },
-     {
-      "u": "https://t.co/KnUrqXSkLs",
-      "d": "pic.x.com/KnUrqXSkLs"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135223813390713116",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-22T04:00:02.000Z",
-    "text": "Quest Diagnostics Data Breach Impacts 2.45 Million People https://t.co/QvmPYgZsoX",
-    "urls": [
-     {
-      "u": "https://t.co/QvmPYgZsoX",
-      "d": "securityweek.com/quest-diagnost…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2135216260254154973",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-22T03:30:01.000Z",
-    "text": "‼️ Microsoft links the #Ivanti breach to Storm-3429, a suspected AI-assisted hacking campaign.\n\nAttackers abused stolen app credentials to search #Microsoft 365 mailboxes and establish persistent access.\n\nIvanti has taken its cloud ITSM service offline.\n\nDetails → https://t.co/iY1gCB2qBQ",
-    "urls": [
-     {
-      "u": "https://t.co/iY1gCB2qBQ",
-      "d": "thehackernews.com/2026/12/micros…"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "Ivanti",
-     "Microsoft"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2135215185048834239",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-22T03:25:45.000Z",
-    "text": "This is funny af. Investigative journalists found a media outlet's tip line was compromised by spies. So they tricked them into picking up a hard drive from a dead drop which contained a GPS tracker and terabytes of \"junk data\" (Mr Beast Videos) 💀\n\nhttps://t.co/IfIFlmhuyf https://t.co/IU0qh0hbMx",
-    "urls": [
-     {
-      "u": "https://t.co/IfIFlmhuyf",
-      "d": "hewa.is/articles/2026/…"
-     },
-     {
-      "u": "https://t.co/IU0qh0hbMx",
-      "d": "pic.x.com/IU0qh0hbMx"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135212481027211267",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-22T03:15:00.000Z",
-    "text": "Guitar Center Data Breach Hits Nearly 4.4 Million People https://t.co/lwYSiMjE6w",
-    "urls": [
-     {
-      "u": "https://t.co/lwYSiMjE6w",
-      "d": "securityweek.com/guitar-center-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2135203837363531790",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-22T02:40:39.000Z",
-    "text": "‼️ BREAKING: Apple patches an #iPhone zero-day suspected of being exploited in sophisticated targeted attacks.\n\nDiscovered by #OpenAI and Citizen Lab researchers, the flaw (CVE-2026-145459) allows arbitrary code execution.\n\nUpdate to iOS 27.3.1.\n\nDetails: https://t.co/aOfmEXACMJ https://t.co/46ij91IgMr",
-    "urls": [
-     {
-      "u": "https://t.co/aOfmEXACMJ",
-      "d": "thehackernews.com/2026/12/apple-…"
-     },
-     {
-      "u": "https://t.co/46ij91IgMr",
-      "d": "pic.x.com/46ij91IgMr"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "OpenAI",
-     "iPhone"
-    ],
-    "edited": false,
-    "cves": [
-     "CVE-2026-145459"
-    ],
-    "kev": [],
-    "signals": [
-     "Zero-day"
-    ]
-   },
-   {
-    "id": "2135193866974453769",
-    "uid": "6821102",
-    "cat": "Vulnerabilities",
-    "at": "2026-12-22T02:01:02.000Z",
-    "text": "Honeypot Log Analysis Script; Post-Quantum YubiKey SSH; Google Messages RCS RCE (Dec 22nd, 2026)\n https://t.co/DexDMIyTUA https://t.co/tYMtDupTTj",
-    "urls": [
-     {
-      "u": "https://t.co/DexDMIyTUA",
-      "d": "isc.sans.edu/podcastdetail/…"
-     },
-     {
-      "u": "https://t.co/tYMtDupTTj",
-      "d": "pic.x.com/tYMtDupTTj"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135189830728331442",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-22T01:45:00.000Z",
-    "text": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities https://t.co/bJ13Yxl5M6",
-    "urls": [
-     {
-      "u": "https://t.co/bJ13Yxl5M6",
-      "d": "securityweek.com/openai-agents-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135187040950276117",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-22T01:33:55.000Z",
-    "text": "This story is absolutely wild. One of the members of a hacking group legitimately tried to assassinate one of my friends for investigating them.\n\nhttps://t.co/XiA3ik6rIy",
-    "urls": [
-     {
-      "u": "https://t.co/XiA3ik6rIy",
-      "d": "wired.com/story/accused-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": true,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135175207929139703",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-22T00:46:53.000Z",
-    "text": "This will terrify you. This is what the future will look like:\n\nIn 2027 I'll go outside, see my goofy ass pseudo handyman neighbor trying to upgrade his house. I'll say, \"Hey, how you doing today, Roger?\".\n\nHe'll reply, \"Hey! Same shit, different day. How are you?\".\n\nI'll reply, \"I know the feeling, boss. I'm just living the dream. I can't complain\".\n\nHe'll say something like, \"Haha! I heard that! Have a good one!\".\n\nI'll say, \"Yup, you too, man\".\n\nThen I'll hop in my car, spend 5 minutes adjusting the bluetooth settings so I can listen to my grumpy riffy raffy angry man music, back out my driveway, and head to the vape store.\n\nI'll sit in some traffic. I'll say, \"damn there's a lot of traffic today\".\n\nI'll probably see some boomers power walking, some people walking their dogs, some kids riding bicycles, if I see a cop I'll check my speedometer.\n\nI'll purchase my vape stuff, on the way home I'll swing by the gas station to pick up an energy drink.\n\nWhen I walk back in the door my wife will inevitably ask, \"what the hell took you so long? You were gone for 1,000 years\". I'll say, \"I don't know, I just went to the store and came right back, there was kind of a lot of traffic today, no idea why\".\n\nShe'll say, \"Yeahhh, that make sense. I saw something on Facebook about an event happening downtown later today\".\n\nI'll say, \"Oh, what is it? Should we go?\"\n\nShe'll say, \"Ehhhh, maybe? Mom said Uncle is having a cook out today. I think all the kids are gonna be there.\"\n\nI'll say, \"ALL the kids? Or just Tony and Rob? I can handle their kids, but if Brittany, Michael, and Kaitlyn are there, I don't want to go, way too many fucking kids. I can't psychologically handle it.\"\n\nShe'll say, \"Well, it's not going to be a whole day thing, we can swing by toward the end. They're cooking ribs on the grill. We can just say the baby was fussing, show up late, eat some food and say 'hi' to everyone and leave\"\n\nI'll roll my eyes and say, \"Fuck man, can't we do something else? There's nothing else? Can't we just chill at the house today?\"\n\nShe'll make an irritated look and say, \"That's all you want to do is stay home. How about the baby and I go, and you stay home and clean? I'll say you're busy with work. You can clean up the kitchen, vacuum downstairs, and then you can go and fuck around on your computer\"\n\nI'll say, \"Ugh, fine, fine, fine. I get it. We'll just swing by later. I don't even really want ribs.\"\n\nShe'll say, \"Yeah but Rob has been on this weird thing lately about cooking ribs, I don't know why, don't even ask, nobody knows really. You know he's a health nut. What are you going to do now?\"\n\nI'll say, \"Eh, got my vape shit. I'm going to go back into my office, put this shit away, check in with work, see what kind of inescapable nightmare is ahead of me.\"\n\nShe'll say, \"Oh my goodness, well don't get too locked in, or whatever you call it, because I want to leave here by latest 4\".\n\nI'll check my phone, it'll say 1:45. I'll say, \"Yeah, that should be enough time for me to get some shit done. I'll get cooking on my work bullshit. I'll try to come to a resting spot by 3:30\".\n\nShe'll say, \"3:30? No, 3:15, because I know when you get out that office you're gonna take your sweet ass time, say you have to pee, then do God knows what, when you know we'll have to fight the baby to change him into his new fit\".\n\nI'll say, \"Fine, 3:15, I'll hit the gas. No big deal\".\n\nShe'll say, \"Thank you. I love you. Don't be too autistic in your office about that malware stuff.\"\n\nI'll say, \"I love you too, and I love you baby boy\". Then I'll kiss my son on the head and go into my office.\n\nThen I'll see some post like this saying the world is ending, or something, and it's same shit different day still",
-    "urls": [
-     {
-      "u": "https://t.co/S74b8Ql0Hh",
-      "d": "x.com/AutismCapital/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135163987511951700",
-    "uid": "6821102",
-    "cat": "Vulnerabilities",
-    "at": "2026-12-22T00:02:18.000Z",
-    "text": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary] https://t.co/u2GswIvaEB https://t.co/bnSghbMjyR",
-    "urls": [
-     {
-      "u": "https://t.co/u2GswIvaEB",
-      "d": "isc.sans.edu/diary/33644"
-     },
-     {
-      "u": "https://t.co/bnSghbMjyR",
-      "d": "pic.x.com/bnSghbMjyR"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135148481018781875",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-21T23:00:41.000Z",
-    "text": "Yazio data breach exposes personal data of 26.5 million users\nhttps://t.co/OHriqmr847\n\nhttps://t.co/OHriqmr847",
-    "urls": [
-     {
-      "u": "https://t.co/OHriqmr847",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/OHriqmr847",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
    }
   ],
   "digest": {
-   "key": "v1|2135873848562082252,2135884343759323347,2135892715204214886,2135957966453084253,2135978699535372296,2135987078492049517,2135987772083351690,2135994885354500558,2136030559881322996,2136035404012826638,2136036695900336371,2136041635473445103,2136052062999683284,2136052956197953716,2136071695853056427,2136074637465342251,2136076051088617965,2136084492104167743,2136085254548992056,2136088304655220944,2136099832271954065,2136101325666689302,2136102277316518348,2136115257143648496,2136123500339556771,2136130770343506032,2136147680879382841,2136163748096492023,2136173117496287604,2136178146613301744,2136199228405830131,2136222467433627988",
-   "overview": "Active exploitation dominates: PaperCut servers are under AI-assisted attack with no patch until Dec 28, Quantum CatDV and Trellix HX flaws are exploited, and an unpatched Windows SMB flaw remains open.",
+   "key": "v1|2135978699535372296,2135987078492049517,2135987772083351690,2135994885354500558,2136030559881322996,2136035404012826638,2136036695900336371,2136041635473445103,2136052062999683284,2136052956197953716,2136071695853056427,2136074637465342251,2136076051088617965,2136084492104167743,2136085254548992056,2136088304655220944,2136099832271954065,2136101325666689302,2136102277316518348,2136115257143648496,2136123500339556771,2136130770343506032,2136147680879382841,2136163748096492023,2136173117496287604,2136178146613301744,2136199228405830131,2136222467433627988,2136246045365424634,2136254076556116133,2136255175862173828,2136303420931793137,2136314502245122508,2136314751399477655,2136331188470202860",
+   "overview": "Active exploitation of PaperCut, Trellix, Quantum CatDV and Movable Type dominates, alongside an unpatched Windows SMB flaw, card-skimming campaigns and several breaches.",
    "themes": [
     {
-     "title": "PaperCut NG/MF servers under active AI-assisted attack",
-     "summary": "TheHackersNews and BleepinComputer both report hackers actively exploiting internet-facing PaperCut NG/MF servers using AI-generated, multi-stage exploit chains. Patches are not due until Dec 28 (UTC). PaperCut urges admins to consider taking exposed servers offline and has published signs of compromise to check.",
+     "title": "PaperCut NG/MF servers actively exploited, no patch yet",
+     "summary": "Hackers are actively exploiting internet-facing PaperCut NG/MF servers with AI-generated, multi-stage exploit chains. Patches are not due until Dec 28 (UTC). PaperCut urges admins to consider taking exposed servers offline. The Hacker News and BleepingComputer both report the attacks, and The Hacker News lists eight signs of compromise to check.",
      "posts": [
       "2136173117496287604",
       "2136130770343506032",
@@ -13449,21 +12960,12 @@
      "sources": 2
     },
     {
-     "title": "Quantum CatDV zero-days exploited, CISA orders fixes",
-     "summary": "TheHackersNews reports attackers exploited two zero-days in Quantum CatDV Server to create admin accounts and write files without logging in. SecurityWeek reports CISA ordered urgent fixes for the two zero-days. Quantum urges customers to take servers offline until patched.",
-     "posts": [
-      "2135978699535372296",
-      "2136084492104167743"
-     ],
-     "cves": [],
-     "level": "red",
-     "sources": 2
-    },
-    {
-     "title": "Trellix HX and Movable Type flaws exploited",
-     "summary": "TheHackersNews reports attackers are exploiting three critical Trellix HX flaws, one rated CVSS 10.0, to take control of internet-facing endpoint security appliances without authentication, and advises immediate patching and compromise checks. SecurityWeek separately reports three Movable Type vulnerabilities exploited in attacks.",
+     "title": "Trellix, Quantum CatDV and Movable Type flaws exploited",
+     "summary": "Trellix HX has three exploited flaws, one rated CVSS 10.0, that let unauthenticated attackers take control of internet-facing endpoint security appliances. Two Quantum CatDV Server zero-days gave attackers admin accounts without logging in, and CISA ordered urgent fixes. Three Movable Type vulnerabilities are also reported as exploited in attacks.",
      "posts": [
       "2136030559881322996",
+      "2135978699535372296",
+      "2136084492104167743",
       "2136076051088617965"
      ],
      "cves": [],
@@ -13471,8 +12973,19 @@
      "sources": 2
     },
     {
-     "title": "Unpatched Windows SMB flaw, Microsoft lists mitigations",
-     "summary": "TheHackersNews and BleepinComputer both report Microsoft warning of an unpatched SMB flaw in Windows 11 and Windows Server. Attackers who intercept AES-GMAC-signed traffic could read, modify or delete files without a server account. No Windows patch exists yet; Microsoft shares three mitigations.",
+     "title": "Card-skimming campaigns on online checkouts",
+     "summary": "Researchers report five hacking groups stealing payment card data from online checkouts, with 2,212 infected sites found in 30 days and some checkouts running two skimmers at once. Separately, card-skimming code was planted on over 300 payment pages in eight countries, including tax and social security portals. On some checkouts, hovering over Pay is enough to steal card details.",
+     "posts": [
+      "2136331188470202860",
+      "2136102277316518348"
+     ],
+     "cves": [],
+     "level": "red",
+     "sources": 1
+    },
+    {
+     "title": "Unpatched Windows SMB flaw, mitigations available",
+     "summary": "Microsoft warned of an unpatched SMB flaw in Windows 11 and Windows Server. Attackers who intercept AES-GMAC-signed traffic could read, modify or delete files without a server account. No Windows patch exists yet, so Microsoft shared three mitigations, which BleepingComputer also reports.",
      "posts": [
       "2135987772083351690",
       "2136052062999683284"
@@ -13484,46 +12997,45 @@
      "sources": 2
     },
     {
-     "title": "Payment-page card skimming and major data breaches",
-     "summary": "TheHackersNews reports card-skimming code planted on over 300 payment pages in eight countries, including tax and social security portals, with some checkouts stealing card data on hover alone. BleepinComputer reports breaches at KFC Japan (up to 17.45 million customers) and Singapore healthcare (1.1 million people), and SecurityWeek reports a ScyllaDB Cloud breach exposing customer data and source code.",
+     "title": "Data breaches at ScyllaDB, KFC Japan and Singapore healthcare",
+     "summary": "SecurityWeek reports a ScyllaDB Cloud breach that exposed customer data and source code. KFC Japan warned of a breach affecting up to 17.45 million customers. A Singapore healthcare data breach impacted 1.1 million people.",
      "posts": [
-      "2136102277316518348",
+      "2136303420931793137",
       "2136099832271954065",
-      "2136199228405830131",
-      "2136074637465342251"
+      "2136199228405830131"
      ],
      "cves": [],
      "level": "orange",
-     "sources": 3
+     "sources": 2
     }
    ],
-   "based_on": 32,
-   "at": "2026-12-24T22:45:31Z",
+   "based_on": 35,
+   "at": "2026-12-25T05:46:55Z",
    "model": "claude-haiku-5-5"
   }
  },
  "brief": {
-  "key": "v3|2026-12-24|CVE-2026-142748,CVE-2025-29927,CVE-2022-0342,CVE-2026-123903,CVE-2025-4123,CVE-2026-105519",
+  "key": "v3|2026-12-25|CVE-2026-142748,CVE-2025-29927,CVE-2022-0342,CVE-2026-123903,CVE-2025-4123,CVE-2026-142383",
   "points": [
    {
     "title": "Microsoft .NET Framework code injection flaw",
-    "why": "Confirmed exploited and used in ransomware campaigns; near-certain exploitation expected within 30 days; critical.",
+    "why": "Confirmed exploited and used in ransomware campaigns; exploitation within 30 days is near-certain.",
     "ref": "CVE-2026-142748",
     "find": "CVE-2026-142748",
     "level": "red"
    },
    {
     "title": "Zyxel firewall improper authentication flaw",
-    "why": "Confirmed exploited, near-certain exploitation likelihood, critical severity, added to KEV within the last two weeks.",
+    "why": "Confirmed exploited and added within the last two weeks; exploitation within 30 days is near-certain.",
     "ref": "CVE-2022-0342",
     "find": "CVE-2022-0342",
     "level": "red"
    },
    {
-    "title": "VMware vCenter improper authentication flaw",
-    "why": "Confirmed exploited, high likelihood of exploitation within 30 days, critical severity, added in the last two weeks.",
-    "ref": "CVE-2026-123903",
-    "find": "CVE-2026-123903",
+    "title": "Vercel Next.js improper authorization flaw",
+    "why": "Confirmed exploited and added within the last two weeks; exploitation within 30 days is near-certain.",
+    "ref": "CVE-2025-29927",
+    "find": "CVE-2025-29927",
     "level": "red"
    }
   ],
