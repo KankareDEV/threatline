@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T13:01:22Z",
+ "generated": "2026-12-27T18:49:09Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1867,
  "counts": {
   "red": 18,
-  "orange": 46,
-  "green": 20
+  "orange": 44,
+  "green": 18
  },
  "sources": [
   {
@@ -56,7 +56,7 @@
    "ransomware": 1,
    "epss_high": 15,
    "epss_known": 62,
-   "news": 22
+   "news": 18
   },
   "timeline": [
    {
@@ -338,16 +338,8 @@
   ],
   "signals": [
    {
-    "name": "Zero-day",
-    "n": 1
-   },
-   {
-    "name": "Exploited in the wild",
-    "n": 1
-   },
-   {
     "name": "Data breach",
-    "n": 3
+    "n": 4
    }
   ],
   "actors": [
@@ -422,15 +414,11 @@
   "by_source": [
    {
     "name": "The Hacker News",
-    "n": 14
+    "n": 11
    },
    {
     "name": "BleepingComputer",
     "n": 7
-   },
-   {
-    "name": "The Record",
-    "n": 1
    }
   ]
  },
@@ -2248,7 +2236,7 @@
    "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "due": "2026-12-19",
-   "epss": 0.35464,
+   "epss": 0.36562,
    "cvss": {
     "score": 5.3,
     "version": "3.1",
@@ -2274,7 +2262,7 @@
      "points": 50
     },
     {
-     "label": "EPSS 35% chance of exploitation in 30 days",
+     "label": "EPSS 37% chance of exploitation in 30 days",
      "points": 9
     },
     {
@@ -3674,10 +3662,10 @@
    }
   },
   {
-   "id": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "id": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
    "type": "news",
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "date": "2026-12-24",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "date": "2026-12-27",
    "sources": [
     "BleepingComputer"
    ],
@@ -3686,73 +3674,77 @@
    "links": [
     {
      "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+     "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
     }
    ],
    "signals": [
-    "Zero-day"
+    "Data breach"
    ],
    "actors": [],
-   "score": 40,
-   "level": "orange",
+   "score": 30,
+   "level": "green",
    "reasons": [
     {
      "label": "Reported by a tracked source",
      "points": 20
     },
     {
-     "label": "Zero-day in the headline",
-     "points": 20
+     "label": "Data breach in the headline",
+     "points": 10
     }
    ],
    "ai": {
-    "summary": "PaperCut warned that hackers are using AI tools to chain vulnerabilities in internet-facing PaperCut NG and MF servers in zero-day attacks.",
-    "sector": "Technology",
+    "summary": "Canadian telecom Rogers Communications warns customers of a breach after attackers accessed an internal system holding customer data.",
+    "sector": "Telecommunications",
     "actors": [],
     "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
+    "tactic": "Exfiltration",
+    "countries": [
+     "CA"
+    ]
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "id": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
    "type": "news",
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "date": "2026-12-24",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "date": "2026-12-27",
    "sources": [
-    "The Hacker News"
+    "BleepingComputer"
    ],
    "cves": [],
    "ransomware": false,
    "links": [
     {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
     }
    ],
    "signals": [
-    "Exploited in the wild"
+    "Data breach"
    ],
    "actors": [],
-   "score": 40,
-   "level": "orange",
+   "score": 30,
+   "level": "green",
    "reasons": [
     {
      "label": "Reported by a tracked source",
      "points": 20
     },
     {
-     "label": "Exploited in the wild in the headline",
-     "points": 20
+     "label": "Data breach in the headline",
+     "points": 10
     }
    ],
    "ai": {
-    "summary": "PaperCut warned that attackers are using AI tools to build multi-step attacks against internet-exposed PaperCut NG/MF servers, which are the affected systems in this targeted exploitation campaign.",
-    "sector": "",
+    "summary": "Vodafone confirmed a breach affecting under 25,000 UK customers, potentially exposing personal details, bank account information and partial card data.",
+    "sector": "Telecommunications",
     "actors": [],
     "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
+    "tactic": "Exfiltration",
+    "countries": [
+     "GB"
+    ]
    }
   },
   {
@@ -3795,49 +3787,6 @@
     "tactic": "Exfiltration",
     "countries": [
      "IT"
-    ]
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "type": "news",
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "date": "2026-12-24",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
-    }
-   ],
-   "signals": [
-    "Data breach"
-   ],
-   "actors": [],
-   "score": 30,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Data breach in the headline",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "summary": "KFC Japan disclosed a breach of a third-party cloud analytics service exposing personal data of up to 17.45 million customers of its app.",
-    "sector": "Retail",
-    "actors": [],
-    "malware": [],
-    "tactic": "Exfiltration",
-    "countries": [
-     "JP"
     ]
    }
   },
@@ -4401,125 +4350,16 @@
      "ID"
     ]
    }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "type": "news",
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "date": "2026-12-24",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A weekly roundup covering a hijacked newsroom tip line, a malicious AI model repository, an 83-country botnet, and 17 other security stories.",
-    "sector": "",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "type": "news",
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "date": "2026-12-24",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Guardio Labs found a card-skimming operation on more than 300 payment pages in eight countries, including parking fine, utility, tax and social security portals, after a US newspaper breach.",
-    "sector": "Government",
-    "actors": [],
-    "malware": [],
-    "tactic": "Collection",
-    "countries": [
-     "US"
-    ]
-   }
-  },
-  {
-   "id": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
-   "type": "news",
-   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
-   "date": "2026-12-24",
-   "sources": [
-    "The Record"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Record",
-     "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "The Pentagon is turning to private-sector firms to strengthen its offensive cyber capabilities, a shift from the more restrained approach of earlier administrations.",
-    "sector": "Government",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": [
-     "US"
-    ]
-   }
   }
  ],
  "geo": {
   "window_days": 30,
-  "total": 1552,
-  "located": 1392,
+  "total": 1587,
+  "located": 1427,
   "countries": [
    {
     "cc": "US",
-    "n": 601,
+    "n": 617,
     "groups": [
      {
       "name": "n0n",
@@ -4527,7 +4367,7 @@
      },
      {
       "name": "thegentlemen",
-      "n": 58
+      "n": 57
      },
      {
       "name": "2027 dataleaks",
@@ -4537,11 +4377,11 @@
     "sectors": [
      {
       "name": "Healthcare",
-      "n": 133
+      "n": 135
      },
      {
       "name": "Professional Services",
-      "n": 101
+      "n": 108
      },
      {
       "name": "Technology",
@@ -4551,7 +4391,7 @@
    },
    {
     "cc": "GB",
-    "n": 123,
+    "n": 122,
     "groups": [
      {
       "name": "n0n",
@@ -4583,7 +4423,7 @@
    },
    {
     "cc": "DE",
-    "n": 68,
+    "n": 69,
     "groups": [
      {
       "name": "thegentlemen",
@@ -4601,7 +4441,7 @@
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 14
+      "n": 15
      },
      {
       "name": "Healthcare",
@@ -4615,7 +4455,7 @@
    },
    {
     "cc": "CA",
-    "n": 53,
+    "n": 52,
     "groups": [
      {
       "name": "n0n",
@@ -4679,7 +4519,7 @@
    },
    {
     "cc": "BR",
-    "n": 36,
+    "n": 38,
     "groups": [
      {
       "name": "thegentlemen",
@@ -4704,7 +4544,7 @@
       "n": 5
      },
      {
-      "name": "Technology",
+      "name": "Manufacturing",
       "n": 5
      }
     ]
@@ -4743,7 +4583,7 @@
    },
    {
     "cc": "IT",
-    "n": 32,
+    "n": 33,
     "groups": [
      {
       "name": "thegentlemen",
@@ -4774,8 +4614,72 @@
     ]
    },
    {
+    "cc": "MX",
+    "n": 27,
+    "groups": [
+     {
+      "name": "exodus",
+      "n": 11
+     },
+     {
+      "name": "thegentlemen",
+      "n": 4
+     },
+     {
+      "name": "2027 dataleaks",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Government & Defense",
+      "n": 4
+     },
+     {
+      "name": "Education",
+      "n": 4
+     },
+     {
+      "name": "Financial Services",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "cc": "IN",
+    "n": 25,
+    "groups": [
+     {
+      "name": "orova",
+      "n": 4
+     },
+     {
+      "name": "netrunner",
+      "n": 2
+     },
+     {
+      "name": "qilin",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 5
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 4
+     },
+     {
+      "name": "Technology",
+      "n": 3
+     }
+    ]
+   },
+   {
     "cc": "FR",
-    "n": 23,
+    "n": 24,
     "groups": [
      {
       "name": "alduin",
@@ -4802,38 +4706,6 @@
      {
       "name": "Retail & E-Commerce",
       "n": 4
-     }
-    ]
-   },
-   {
-    "cc": "MX",
-    "n": 23,
-    "groups": [
-     {
-      "name": "exodus",
-      "n": 7
-     },
-     {
-      "name": "thegentlemen",
-      "n": 4
-     },
-     {
-      "name": "2027 dataleaks",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Financial Services",
-      "n": 4
-     },
-     {
-      "name": "Government & Defense",
-      "n": 3
-     },
-     {
-      "name": "Energy & Utilities",
-      "n": 3
      }
     ]
    },
@@ -4902,66 +4774,66 @@
     ]
    },
    {
-    "cc": "IN",
-    "n": 22,
-    "groups": [
-     {
-      "name": "orova",
-      "n": 4
-     },
-     {
-      "name": "netrunner",
-      "n": 2
-     },
-     {
-      "name": "qilin",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 5
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 4
-     },
-     {
-      "name": "Technology",
-      "n": 3
-     }
-    ]
-   },
-   {
     "cc": "KR",
-    "n": 14,
+    "n": 17,
     "groups": [
      {
       "name": "metaencryptor",
       "n": 7
      },
      {
-      "name": "exfs",
+      "name": "gunra",
       "n": 3
      },
      {
-      "name": "obsoft",
-      "n": 1
+      "name": "exfs",
+      "n": 3
      }
     ],
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 6
+      "n": 7
      },
      {
       "name": "Technology",
       "n": 4
      },
      {
+      "name": "Professional Services",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "cc": "NL",
+    "n": 15,
+    "groups": [
+     {
+      "name": "booba project",
+      "n": 2
+     },
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "tempest",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 4
+     },
+     {
+      "name": "Transportation",
+      "n": 2
+     },
+     {
       "name": "Healthcare",
-      "n": 1
+      "n": 2
      }
     ]
    },
@@ -5021,38 +4893,6 @@
      },
      {
       "name": "Agriculture and Food Production",
-      "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "NL",
-    "n": 13,
-    "groups": [
-     {
-      "name": "booba project",
-      "n": 2
-     },
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "tempest",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 3
-     },
-     {
-      "name": "Healthcare",
-      "n": 2
-     },
-     {
-      "name": "Professional Services",
       "n": 2
      }
     ]
@@ -5187,7 +5027,7 @@
    },
    {
     "cc": "TW",
-    "n": 10,
+    "n": 11,
     "groups": [
      {
       "name": "thegentlemen",
@@ -5204,12 +5044,12 @@
     ],
     "sectors": [
      {
-      "name": "Technology",
+      "name": "Manufacturing",
       "n": 3
      },
      {
-      "name": "Manufacturing",
-      "n": 2
+      "name": "Technology",
+      "n": 3
      },
      {
       "name": "Healthcare",
@@ -5218,7 +5058,7 @@
     ]
    },
    {
-    "cc": "MY",
+    "cc": "AR",
     "n": 9,
     "groups": [
      {
@@ -5226,26 +5066,26 @@
       "n": 4
      },
      {
-      "name": "lamashtu",
+      "name": "qilin",
       "n": 2
      },
      {
-      "name": "everest",
+      "name": "exodus",
       "n": 1
      }
     ],
     "sectors": [
      {
-      "name": "Other",
-      "n": 2
+      "name": "Financial Services",
+      "n": 4
      },
      {
-      "name": "Retail & E-Commerce",
-      "n": 2
+      "name": "Government & Defense",
+      "n": 1
      },
      {
-      "name": "Transportation",
-      "n": 2
+      "name": "Healthcare",
+      "n": 1
      }
     ]
    },
@@ -5282,7 +5122,7 @@
     ]
    },
    {
-    "cc": "AR",
+    "cc": "MY",
     "n": 8,
     "groups": [
      {
@@ -5290,43 +5130,11 @@
       "n": 4
      },
      {
-      "name": "qilin",
+      "name": "lamashtu",
       "n": 2
      },
      {
-      "name": "n0n",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Financial Services",
-      "n": 4
-     },
-     {
-      "name": "Healthcare",
-      "n": 1
-     },
-     {
-      "name": "Transportation",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "CO",
-    "n": 7,
-    "groups": [
-     {
-      "name": "qilin",
-      "n": 2
-     },
-     {
-      "name": "safepay",
-      "n": 1
-     },
-     {
-      "name": "memory hole",
+      "name": "incransom",
       "n": 1
      }
     ],
@@ -5336,12 +5144,12 @@
       "n": 2
      },
      {
-      "name": "Healthcare",
-      "n": 1
+      "name": "Transportation",
+      "n": 2
      },
      {
-      "name": "Professional Services",
-      "n": 1
+      "name": "Manufacturing",
+      "n": 2
      }
     ]
    },
@@ -5497,6 +5305,38 @@
      },
      {
       "name": "Financial Services",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "CO",
+    "n": 6,
+    "groups": [
+     {
+      "name": "qilin",
+      "n": 2
+     },
+     {
+      "name": "safepay",
+      "n": 1
+     },
+     {
+      "name": "memory hole",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 2
+     },
+     {
+      "name": "Healthcare",
+      "n": 1
+     },
+     {
+      "name": "Professional Services",
       "n": 1
      }
     ]
@@ -5662,6 +5502,66 @@
     ]
    },
    {
+    "cc": "CZ",
+    "n": 4,
+    "groups": [
+     {
+      "name": "memory hole",
+      "n": 1
+     },
+     {
+      "name": "thegentlemen",
+      "n": 1
+     },
+     {
+      "name": "rhysida",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 2
+     },
+     {
+      "name": "Manufacturing",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "cc": "IE",
+    "n": 4,
+    "groups": [
+     {
+      "name": "mimori",
+      "n": 1
+     },
+     {
+      "name": "iah6477",
+      "n": 1
+     },
+     {
+      "name": "n0n",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 2
+     },
+     {
+      "name": "Financial Services",
+      "n": 1
+     },
+     {
+      "name": "Professional Services",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "NO",
     "n": 4,
     "groups": [
@@ -5822,34 +5722,6 @@
     ]
    },
    {
-    "cc": "CZ",
-    "n": 3,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 1
-     },
-     {
-      "name": "rhysida",
-      "n": 1
-     },
-     {
-      "name": "lamashtu",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 2
-     },
-     {
-      "name": "Technology",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "DK",
     "n": 3,
     "groups": [
@@ -5873,34 +5745,6 @@
      },
      {
       "name": "Healthcare",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "IE",
-    "n": 3,
-    "groups": [
-     {
-      "name": "iah6477",
-      "n": 1
-     },
-     {
-      "name": "n0n",
-      "n": 1
-     },
-     {
-      "name": "kotik",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 2
-     },
-     {
-      "name": "Professional Services",
       "n": 1
      }
     ]
@@ -6094,6 +5938,30 @@
     ]
    },
    {
+    "cc": "HK",
+    "n": 2,
+    "groups": [
+     {
+      "name": "gunra",
+      "n": 1
+     },
+     {
+      "name": "team13",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 1
+     },
+     {
+      "name": "Financial Services",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "KE",
     "n": 2,
     "groups": [
@@ -6270,6 +6138,22 @@
     ]
    },
    {
+    "cc": "BM",
+    "n": 1,
+    "groups": [
+     {
+      "name": "mimori",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Financial Services",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "BO",
     "n": 1,
     "groups": [
@@ -6345,22 +6229,6 @@
     "sectors": [
      {
       "name": "Government & Defense",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "HK",
-    "n": 1,
-    "groups": [
-     {
-      "name": "team13",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Financial Services",
       "n": 1
      }
     ]
@@ -6625,7 +6493,7 @@
   "groups": [
    {
     "name": "thegentlemen",
-    "n": 189,
+    "n": 188,
     "last": "2026-12-25",
     "sectors": [
      {
@@ -6644,7 +6512,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 58
+      "n": 57
      },
      {
       "cc": "DE",
@@ -6750,8 +6618,8 @@
    },
    {
     "name": "qilin",
-    "n": 98,
-    "last": "2026-12-26",
+    "n": 102,
+    "last": "2026-12-27",
     "sectors": [
      {
       "name": "Professional Services",
@@ -6759,17 +6627,17 @@
      },
      {
       "name": "Manufacturing",
-      "n": 14
+      "n": 16
      },
      {
       "name": "Other",
-      "n": 14
+      "n": 15
      }
     ],
     "countries": [
      {
       "cc": "US",
-      "n": 38
+      "n": 41
      },
      {
       "cc": "DE",
@@ -6835,8 +6703,51 @@
     "origin": ""
    },
    {
+    "name": "rhysida",
+    "n": 43,
+    "last": "2026-12-27",
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 7
+     },
+     {
+      "name": "Technology",
+      "n": 7
+     },
+     {
+      "name": "Professional Services",
+      "n": 7
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 14
+     },
+     {
+      "cc": "BR",
+      "n": 3
+     },
+     {
+      "cc": "IL",
+      "n": 2
+     },
+     {
+      "cc": "AT",
+      "n": 1
+     },
+     {
+      "cc": "CA",
+      "n": 1
+     }
+    ],
+    "about": "Rhysida is a ransomware-as-a-service group that emerged in May 2023. It uses phishing and Cobalt Strike to breach networks and deploy its payload. It threatens to publish stolen data, leaves PDF notes, and accepts Bitcoin. The notes say the ransomware is still in early development.",
+    "origin": ""
+   },
+   {
     "name": "incransom",
-    "n": 42,
+    "n": 41,
     "last": "2026-12-25",
     "sectors": [
      {
@@ -6878,53 +6789,14 @@
     "origin": ""
    },
    {
-    "name": "rhysida",
-    "n": 41,
-    "last": "2026-12-25",
+    "name": "m3rx",
+    "n": 36,
+    "last": "2026-12-27",
     "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 7
-     },
      {
       "name": "Technology",
       "n": 7
      },
-     {
-      "name": "Professional Services",
-      "n": 7
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 12
-     },
-     {
-      "cc": "BR",
-      "n": 3
-     },
-     {
-      "cc": "IL",
-      "n": 2
-     },
-     {
-      "cc": "AT",
-      "n": 1
-     },
-     {
-      "cc": "CA",
-      "n": 1
-     }
-    ],
-    "about": "Rhysida is a ransomware-as-a-service group that emerged in May 2023. It uses phishing and Cobalt Strike to breach networks and deploy its payload. It threatens to publish stolen data, leaves PDF notes, and accepts Bitcoin. The notes say the ransomware is still in early development.",
-    "origin": ""
-   },
-   {
-    "name": "m3rx",
-    "n": 35,
-    "last": "2026-12-17",
-    "sectors": [
      {
       "name": "Professional Services",
       "n": 6
@@ -6932,20 +6804,16 @@
      {
       "name": "Other",
       "n": 6
-     },
-     {
-      "name": "Technology",
-      "n": 6
      }
     ],
     "countries": [
      {
-      "cc": "BR",
+      "cc": "US",
       "n": 6
      },
      {
-      "cc": "US",
-      "n": 5
+      "cc": "BR",
+      "n": 6
      },
      {
       "cc": "DE",
@@ -7095,11 +6963,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 4
-     },
-     {
-      "cc": "MY",
-      "n": 1
+      "n": 5
      },
      {
       "cc": "KE",
@@ -7111,6 +6975,10 @@
      },
      {
       "cc": "IT",
+      "n": 1
+     },
+     {
+      "cc": "CO",
       "n": 1
      }
     ],
@@ -7453,6 +7321,47 @@
     "origin": ""
    },
    {
+    "name": "memory hole",
+    "n": 17,
+    "last": "2026-12-26",
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "n": 3
+     },
+     {
+      "name": "Technology",
+      "n": 3
+     },
+     {
+      "name": "Healthcare",
+      "n": 3
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 5
+     },
+     {
+      "cc": "BR",
+      "n": 2
+     },
+     {
+      "cc": "CZ",
+      "n": 1
+     },
+     {
+      "cc": "IT",
+      "n": 1
+     },
+     {
+      "cc": "GB",
+      "n": 1
+     }
+    ]
+   },
+   {
     "name": "eclipse",
     "n": 16,
     "last": "2026-12-24",
@@ -7560,50 +7469,99 @@
     ],
     "about": "First observed in mid-2023, MetaEncryptor targets medium-to-large enterprises in legal, technology, logistics, manufacturing, and finance sectors, mainly in the UK, Europe, and Southeast Asia. It encrypts data with AES-256 and RSA-2048 and uses double extortion, stealing data as well as locking it.",
     "origin": ""
-   },
-   {
-    "name": "sanguis",
-    "n": 16,
-    "last": "2026-12-26",
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 4
-     },
-     {
-      "name": "Financial Services",
-      "n": 3
-     },
-     {
-      "name": "Professional Services",
-      "n": 2
-     }
-    ],
-    "countries": [
-     {
-      "cc": "AE",
-      "n": 4
-     },
-     {
-      "cc": "JO",
-      "n": 2
-     },
-     {
-      "cc": "DE",
-      "n": 1
-     },
-     {
-      "cc": "ES",
-      "n": 1
-     },
-     {
-      "cc": "KW",
-      "n": 1
-     }
-    ]
    }
   ],
   "recent": [
+   {
+    "d": "2026-12-27",
+    "cc": "US",
+    "g": "m3rx",
+    "s": "Technology"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "US",
+    "g": "rhysida",
+    "s": "Education"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "",
+    "g": "everstake",
+    "s": "Healthcare"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "IN",
+    "g": "ammit",
+    "s": "Financial Services"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "KR",
+    "g": "gunra",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "KR",
+    "g": "gunra",
+    "s": "Manufacturing"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "HK",
+    "g": "gunra",
+    "s": "Manufacturing"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "KR",
+    "g": "gunra",
+    "s": "Education"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "DE",
+    "g": "gunra",
+    "s": "Manufacturing"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "NL",
+    "g": "gunra",
+    "s": "Transportation"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "IN",
+    "g": "gunra",
+    "s": "Transportation"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "TW",
+    "g": "gunra",
+    "s": "Manufacturing"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "US",
+    "g": "rhysida",
+    "s": "Education"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "US",
+    "g": "anubis",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "FR",
+    "g": "anubis",
+    "s": "Professional Services"
+   },
    {
     "d": "2026-12-27",
     "cc": "",
@@ -7657,6 +7615,18 @@
     "cc": "CN",
     "g": "team13",
     "s": "Healthcare"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "",
+    "g": "qilin",
+    "s": "Technology"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "US",
+    "g": "qilin",
+    "s": "Manufacturing"
    },
    {
     "d": "2026-12-26",
@@ -7741,114 +7711,12 @@
     "cc": "AE",
     "g": "lockbit5",
     "s": "Manufacturing"
-   },
-   {
-    "d": "2026-12-26",
-    "cc": "MZ",
-    "g": "lockbit5",
-    "s": "Energy & Utilities"
-   },
-   {
-    "d": "2026-12-26",
-    "cc": "PK",
-    "g": "lockbit5",
-    "s": "Professional Services"
-   },
-   {
-    "d": "2026-12-26",
-    "cc": "TR",
-    "g": "lockbit5",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-26",
-    "cc": "DE",
-    "g": "sanguis",
-    "s": "Professional Services"
-   },
-   {
-    "d": "2026-12-26",
-    "cc": "US",
-    "g": "everest",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-12-26",
-    "cc": "US",
-    "g": "osiris",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-26",
-    "cc": "CA",
-    "g": "qilin",
-    "s": "Technology"
-   },
-   {
-    "d": "2026-12-26",
-    "cc": "GB",
-    "g": "qilin",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-12-26",
-    "cc": "US",
-    "g": "qilin",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-25",
-    "cc": "",
-    "g": "rhysida",
-    "s": "Manufacturing"
-   },
-   {
-    "d": "2026-12-25",
-    "cc": "US",
-    "g": "incransom",
-    "s": "Professional Services"
-   },
-   {
-    "d": "2026-12-25",
-    "cc": "AU",
-    "g": "thegentlemen",
-    "s": "Education"
-   },
-   {
-    "d": "2026-12-25",
-    "cc": "RE",
-    "g": "thegentlemen",
-    "s": "Agriculture and Food Production"
-   },
-   {
-    "d": "2026-12-25",
-    "cc": "DE",
-    "g": "thegentlemen",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-25",
-    "cc": "RO",
-    "g": "thegentlemen",
-    "s": "Technology"
-   },
-   {
-    "d": "2026-12-25",
-    "cc": "US",
-    "g": "thegentlemen",
-    "s": "Retail & E-Commerce"
-   },
-   {
-    "d": "2026-12-25",
-    "cc": "TH",
-    "g": "thegentlemen",
-    "s": "Hospitality"
    }
   ],
   "days": [
    {
     "date": "2026-11-27",
-    "n": 12
+    "n": 2
    },
    {
     "date": "2026-11-28",
@@ -7888,7 +7756,7 @@
    },
    {
     "date": "2026-12-07",
-    "n": 61
+    "n": 63
    },
    {
     "date": "2026-12-08",
@@ -7904,23 +7772,23 @@
    },
    {
     "date": "2026-12-11",
-    "n": 54
+    "n": 56
    },
    {
     "date": "2026-12-12",
-    "n": 52
+    "n": 53
    },
    {
     "date": "2026-12-13",
-    "n": 29
+    "n": 30
    },
    {
     "date": "2026-12-14",
-    "n": 68
+    "n": 69
    },
    {
     "date": "2026-12-15",
-    "n": 59
+    "n": 61
    },
    {
     "date": "2026-12-16",
@@ -7932,7 +7800,7 @@
    },
    {
     "date": "2026-12-18",
-    "n": 45
+    "n": 46
    },
    {
     "date": "2026-12-19",
@@ -7940,15 +7808,15 @@
    },
    {
     "date": "2026-12-20",
-    "n": 16
+    "n": 24
    },
    {
     "date": "2026-12-21",
-    "n": 85
+    "n": 86
    },
    {
     "date": "2026-12-22",
-    "n": 76
+    "n": 81
    },
    {
     "date": "2026-12-23",
@@ -7956,19 +7824,19 @@
    },
    {
     "date": "2026-12-24",
-    "n": 45
+    "n": 46
    },
    {
     "date": "2026-12-25",
-    "n": 28
+    "n": 29
    },
    {
     "date": "2026-12-26",
-    "n": 23
+    "n": 25
    },
    {
     "date": "2026-12-27",
-    "n": 9
+    "n": 26
    }
   ]
  },
@@ -8118,7 +7986,7 @@
   "profiles_at": "2026-12-24T17:11:35.751791+00:00",
   "since": {
    "209811713": "2136746529281171458",
-   "50026664": "2136867105567817989",
+   "50026664": "2137227316795150417",
    "1290332482374598658": "2136115257143648496",
    "41258937": "2136877537670070418",
    "4487645412": "2136246045365424634",
@@ -8131,34 +7999,34 @@
    "6821102": "2137121763599487018",
    "964227358218649600": "2135864032582054109",
    "24683268": "2135698859703591300",
-   "1540951016": "2137059811057631703",
+   "1540951016": "2137240203622564248",
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2026-12-27T13:01:22.652752+00:00",
-   "bleepincomputer": "2026-12-27T13:01:22.652752+00:00",
-   "therecord_media": "2026-12-27T13:01:22.652752+00:00",
-   "securityweek": "2026-12-27T13:01:22.652752+00:00",
-   "unit42_intel": "2026-12-27T13:01:22.652752+00:00",
-   "esetresearch": "2026-12-27T13:01:22.652752+00:00",
-   "ciscotalos": "2026-12-27T13:01:22.652752+00:00",
-   "googlecloudsec": "2026-12-27T13:01:22.652752+00:00",
-   "msftsecintel": "2026-12-27T13:01:22.652752+00:00",
-   "vxunderground": "2026-12-27T13:01:22.652752+00:00",
-   "projectzerobugs": "2026-12-27T13:01:22.652752+00:00",
-   "thezdi": "2026-12-27T13:01:22.652752+00:00",
-   "watchtowrcyber": "2026-12-27T13:01:22.652752+00:00",
-   "sans_isc": "2026-12-27T13:01:22.652752+00:00",
-   "cisagov": "2026-12-27T13:01:22.652752+00:00",
-   "enisa_eu": "2026-12-27T13:01:22.652752+00:00",
-   "cert_eu": "2026-12-27T13:01:22.652752+00:00",
-   "shadowserver": "2026-12-27T13:01:22.652752+00:00",
-   "gossithedog": "2026-12-27T13:01:22.652752+00:00",
-   "malwaretechblog": "2026-12-27T13:01:22.652752+00:00"
+   "thehackersnews": "2026-12-27T18:49:09.817879+00:00",
+   "bleepincomputer": "2026-12-27T18:49:09.817879+00:00",
+   "therecord_media": "2026-12-27T18:49:09.817879+00:00",
+   "securityweek": "2026-12-27T18:49:09.817879+00:00",
+   "unit42_intel": "2026-12-27T18:49:09.817879+00:00",
+   "esetresearch": "2026-12-27T18:49:09.817879+00:00",
+   "ciscotalos": "2026-12-27T18:49:09.817879+00:00",
+   "googlecloudsec": "2026-12-27T18:49:09.817879+00:00",
+   "msftsecintel": "2026-12-27T18:49:09.817879+00:00",
+   "vxunderground": "2026-12-27T18:49:09.817879+00:00",
+   "projectzerobugs": "2026-12-27T18:49:09.817879+00:00",
+   "thezdi": "2026-12-27T18:49:09.817879+00:00",
+   "watchtowrcyber": "2026-12-27T18:49:09.817879+00:00",
+   "sans_isc": "2026-12-27T18:49:09.817879+00:00",
+   "cisagov": "2026-12-27T18:49:09.817879+00:00",
+   "enisa_eu": "2026-12-27T18:49:09.817879+00:00",
+   "cert_eu": "2026-12-27T18:49:09.817879+00:00",
+   "shadowserver": "2026-12-27T18:49:09.817879+00:00",
+   "gossithedog": "2026-12-27T18:49:09.817879+00:00",
+   "malwaretechblog": "2026-12-27T18:49:09.817879+00:00"
   },
   "budget": {
    "day": "2026-12-27",
-   "used": 6
+   "used": 12
   },
   "accounts": [
    {
@@ -8244,6 +8112,126 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2137240203622564248",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-27T17:32:27.000Z",
+    "text": "It's a lot easier to understand OpenAI if you thinking of them as a PR firm with an R&D department.",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137234529937199266",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-27T17:09:54.000Z",
+    "text": "They did the same with the Hugging Face incident. They made it sound like the agents forming a collective was some kind of emergent behavior, then over a month later admitted that they'd been training them to do that for months. https://t.co/IfFmLR8lQy",
+    "urls": [
+     {
+      "u": "https://t.co/IfFmLR8lQy",
+      "d": "x.com/_Zeets/status/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137227316795150417",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-27T16:41:14.000Z",
+    "text": "Vodafone data breach exposes banking details of some UK customers\nhttps://t.co/mRpsJxrKuv\n\nhttps://t.co/mRpsJxrKuv",
+    "urls": [
+     {
+      "u": "https://t.co/mRpsJxrKuv",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/mRpsJxrKuv",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2137221799486296175",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-27T16:19:19.000Z",
+    "text": "It feels so obvious that most hacking isn't due to novel software vulnerabilities, but then I guess if you've never done security at scale, how would you know? But also, why are we listening to those people on how to do security at scale?",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137211402024607753",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-27T15:38:00.000Z",
+    "text": "Rogers warns of data breach impacting internet and TV customers\nhttps://t.co/nJS2IcnWEf\n\nhttps://t.co/nJS2IcnWEf",
+    "urls": [
+     {
+      "u": "https://t.co/nJS2IcnWEf",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/nJS2IcnWEf",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2137174711373009012",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-27T13:12:12.000Z",
+    "text": "AutoCAD with seven industry toolsets is $289.97 for a year at StackCommerce\nhttps://t.co/g6xZxihjGp\n\nhttps://t.co/g6xZxihjGp",
+    "urls": [
+     {
+      "u": "https://t.co/g6xZxihjGp",
+      "d": "bleepingcomputer.com/offer/deals/au…"
+     },
+     {
+      "u": "https://t.co/g6xZxihjGp",
+      "d": "bleepingcomputer.com/offer/deals/au…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2137121763599487018",
     "uid": "6821102",
@@ -9299,247 +9287,26 @@
     "cves": [],
     "kev": [],
     "signals": []
-   },
-   {
-    "id": "2136163748096492023",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-24T18:15:00.000Z",
-    "text": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner https://t.co/VuW1Queirx",
-    "urls": [
-     {
-      "u": "https://t.co/VuW1Queirx",
-      "d": "securityweek.com/open-source-pr…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136147680879382841",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-24T17:11:09.000Z",
-    "text": "https://t.co/ONyajMsRgr https://t.co/IVZwDO7qPe",
-    "urls": [
-     {
-      "u": "https://t.co/ONyajMsRgr",
-      "d": "pic.x.com/ONyajMsRgr"
-     },
-     {
-      "u": "https://t.co/IVZwDO7qPe",
-      "d": "x.com/serenawilliams…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136130770343506032",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-24T16:03:57.000Z",
-    "text": "🚨 PaperCut warns hackers are already using AI-generated attacks against internet-facing NG/MF servers.\n\nPatches aren't expected until Dec. 28. PaperCut urges admins to consider taking exposed servers offline.\n\n8 signs of compromise to check now ↓ https://t.co/FamxQCzVaq https://t.co/9a6xA0oFOz",
-    "urls": [
-     {
-      "u": "https://t.co/FamxQCzVaq",
-      "d": "thehackernews.com/2026/12/paperc…"
-     },
-     {
-      "u": "https://t.co/9a6xA0oFOz",
-      "d": "pic.x.com/9a6xA0oFOz"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136123500339556771",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-24T15:35:04.000Z",
-    "text": "This is going to be an interesting one. Anthropic and OpenAI want to regulate open weight models out of existence in order to survive, but NVIDIA likely stands to profit more from open weight model proliferation. Nvidia also has real money to spend. https://t.co/qqTSnufExO",
-    "urls": [
-     {
-      "u": "https://t.co/qqTSnufExO",
-      "d": "x.com/liquidtrading/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136115257143648496",
-    "uid": "1290332482374598658",
-    "cat": "News",
-    "at": "2026-12-24T15:02:19.000Z",
-    "text": "A new cyber strategy released by the Pentagon on Thursday outlines how the Defense Department will define targets but use industry to execute offensive hacks https://t.co/ap3GH2nCf4",
-    "urls": [
-     {
-      "u": "https://t.co/ap3GH2nCf4",
-      "d": "therecord.media/pentagon-turns…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136102277316518348",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-24T14:10:44.000Z",
-    "text": "‼️ Hackers planted card-skimming code on 300+ payment pages across 8 countries, including tax and social security portals.\n\nOn some checkouts, just hovering over “Pay” is enough to steal your card details. No click needed.\n\nSee how it works ↓ https://t.co/8uwFOziITu",
-    "urls": [
-     {
-      "u": "https://t.co/8uwFOziITu",
-      "d": "thehackernews.com/2026/12/hacker…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136101325666689302",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-24T14:06:57.000Z",
-    "text": "⚡ This week’s #ThreatsDay Bulletin brings you 20 stories you might have missed.\n\n→ Signal tip line hijacked  \n→ AI model spreads malware  \n→ Botnet spans 83 countries  \n→ Claude saves passwords  \n→ Coinbase customer data exposed  \n→ Fake AI installers steal credentials  \n\nRead all 20 stories ↓ https://t.co/EcCv7aXIds",
-    "urls": [
-     {
-      "u": "https://t.co/EcCv7aXIds",
-      "d": "thehackernews.com/2026/12/threat…"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "ThreatsDay"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136099832271954065",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-24T14:01:01.000Z",
-    "text": "KFC Japan warns of data breach affecting up to 17.45 million customers\nhttps://t.co/viHj2Jf6J3\n\nhttps://t.co/viHj2Jf6J3",
-    "urls": [
-     {
-      "u": "https://t.co/viHj2Jf6J3",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/viHj2Jf6J3",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2136088304655220944",
-    "uid": "1324374317484793856",
-    "cat": "Vulnerabilities",
-    "at": "2026-12-24T13:15:13.000Z",
-    "text": "🎄 As we near Christmas, on behalf of the watchTowr team, we want to wish all of our friends, industry colleagues, clients, and partners a very happy Christmas! https://t.co/YTEbxVGyEt",
-    "urls": [
-     {
-      "u": "https://t.co/YTEbxVGyEt",
-      "d": "pic.x.com/YTEbxVGyEt"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136085254548992056",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-24T13:03:05.000Z",
-    "text": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks\nhttps://t.co/fmHiMZpgX1\n\nhttps://t.co/fmHiMZpgX1",
-    "urls": [
-     {
-      "u": "https://t.co/fmHiMZpgX1",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/fmHiMZpgX1",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Zero-day"
-    ]
    }
   ],
   "digest": {
-   "key": "v1|2136812330558132298,2136817315069178131,2136832709276094733,2136833888081027354,2136840204317229429,2136840206401802717,2136847715002675609,2136867105567817989,2136877537670070418,2136991035393999038,2137023178341781644,2137047755390595288,2137059811057631703,2137085239436456279,2137121763599487018",
-   "overview": "Most posts are noise, but three items matter: a Coinbase exploit with over $80 million in withdrawals, an AI-linked Orlando Health attack, and an SEO poisoning campaign.",
+   "key": "v1|2136991035393999038,2137023178341781644,2137047755390595288,2137059811057631703,2137085239436456279,2137121763599487018,2137174711373009012,2137211402024607753,2137221799486296175,2137227316795150417,2137234529937199266,2137240203622564248",
+   "overview": "The feed shows two telecom customer data breaches, a large SEO-poisoning campaign using hacked sites, and a Wireshark update. No exploited CVEs appear.",
    "themes": [
     {
-     "title": "Coinbase confirms exploit behind $80M withdrawals",
-     "summary": "BleepingComputer reports that Coinbase confirmed a Christmas Day exploit that preceded more than $80 million in crypto withdrawals. The post gives no technical details or CVEs.",
+     "title": "Vodafone and Rogers customer data breaches",
+     "summary": "BleepinComputer reports two separate telecom breaches. Vodafone data breach exposes banking details of some UK customers. Rogers warns that a data breach affected internet and TV customers. The posts do not name the attackers or the cause.",
      "posts": [
-      "2136847715002675609"
+      "2137227316795150417",
+      "2137211402024607753"
      ],
      "cves": [],
-     "level": "green",
+     "level": "orange",
      "sources": 1
     },
     {
-     "title": "Orlando Health confirms AI-powered cyberattack",
-     "summary": "BleepingComputer reports that Orlando Health confirmed an AI-powered cyberattack named ARTEX. The post gives no details on impact, scope, or attribution.",
-     "posts": [
-      "2136867105567817989"
-     ],
-     "cves": [],
-     "level": "green",
-     "sources": 1
-    },
-    {
-     "title": "SEO poisoning campaign pushes fake darknet market links",
-     "summary": "MalwareTech reports that attackers hacked thousands of websites and added AI-generated SEO pages linking to fake darknet market URLs. These pages surface when users search for marketplace names or terms like \"Darknet Markets\".",
+     "title": "SEO poisoning campaign via hacked websites",
+     "summary": "MalwareTechBlog reports that someone compromised thousands of websites and added AI-generated SEO pages. These pages link to fake URLs for popular darknet markets and rank for searches such as \"Darknet Markets\" and \"Tor Market Directory\". Only this one researcher post covers the campaign.",
      "posts": [
       "2136991035393999038"
      ],
@@ -9548,19 +9315,18 @@
      "sources": 1
     },
     {
-     "title": "Researcher argues patching is overemphasized over social engineering",
-     "summary": "MalwareTech argues that since GenAI went mainstream, cybersecurity has narrowed to AppSec and patch management, flooding defenders with bug reports. The post states that most hacks stem from social engineering rather than novel software vulnerabilities.",
+     "title": "Wireshark 5.0.1 released",
+     "summary": "SANS ISC posts that Wireshark 5.0.1 has been released. The post gives no details of the changes and mentions no vulnerability or CVE, so its security relevance cannot be confirmed from the feed.",
      "posts": [
-      "2136840204317229429",
-      "2136840206401802717"
+      "2137121763599487018"
      ],
      "cves": [],
      "level": "green",
      "sources": 1
     }
    ],
-   "based_on": 15,
-   "at": "2026-12-27T13:01:22Z",
+   "based_on": 12,
+   "at": "2026-12-27T18:49:09Z",
    "model": "claude-haiku-5-5"
   }
  },
