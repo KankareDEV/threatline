@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T05:30:42Z",
+ "generated": "2026-12-27T13:01:22Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1867,
  "counts": {
-  "red": 19,
+  "red": 18,
   "orange": 46,
-  "green": 26
+  "green": 20
  },
  "sources": [
   {
@@ -56,7 +56,7 @@
    "ransomware": 1,
    "epss_high": 15,
    "epss_known": 62,
-   "news": 29
+   "news": 22
   },
   "timeline": [
    {
@@ -339,7 +339,7 @@
   "signals": [
    {
     "name": "Zero-day",
-    "n": 2
+    "n": 1
    },
    {
     "name": "Exploited in the wild",
@@ -348,10 +348,6 @@
    {
     "name": "Data breach",
     "n": 3
-   },
-   {
-    "name": "Critical flaw",
-    "n": 1
    }
   ],
   "actors": [
@@ -418,17 +414,7 @@
   ],
   "news_cves": [
    {
-    "cve": "CVE-2026-156441",
-    "n": 1,
-    "kev": true
-   },
-   {
     "cve": "CVE-2026-114015",
-    "n": 1,
-    "kev": false
-   },
-   {
-    "cve": "CVE-2026-107101",
     "n": 1,
     "kev": false
    }
@@ -436,15 +422,15 @@
   "by_source": [
    {
     "name": "The Hacker News",
-    "n": 18
+    "n": 14
    },
    {
     "name": "BleepingComputer",
-    "n": 9
+    "n": 7
    },
    {
     "name": "The Record",
-    "n": 2
+    "n": 1
    }
   ]
  },
@@ -1083,68 +1069,6 @@
    }
   },
   {
-   "id": "CVE-2026-156441",
-   "type": "vuln",
-   "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-   "cve": "CVE-2026-156441",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "date": "2026-12-23",
-   "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-26",
-   "epss": 0.01624,
-   "cvss": {
-    "score": 9.1,
-    "version": "3.1",
-    "severity": "CRITICAL",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
-    },
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-    }
-   ],
-   "cwes": [
-    "CWE-306"
-   ],
-   "score": 75,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 2% chance of exploitation in 30 days",
-     "points": 0
-    },
-    {
-     "label": "CVSS 9.1 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    },
-    {
-     "label": "In the news this week",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Media asset management server",
-    "summary": "Anyone on the network without a login can create an account, including an administrator one, and then gain full access. Any organisation running this server should patch urgently."
-   }
-  },
-  {
    "id": "CVE-2024-37152",
    "type": "vuln",
    "title": "Argo Project Argo CD Improper Authentication Vulnerability",
@@ -1404,6 +1328,60 @@
    "ai": {
     "what": "Cloud platform for business workflows and AI",
     "summary": "Attackers with no login can bypass script safety limits and run their own code on the system. Organisations running this platform should apply the vendor fix promptly."
+   }
+  },
+  {
+   "id": "CVE-2026-156441",
+   "type": "vuln",
+   "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "cve": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "date": "2026-12-23",
+   "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-26",
+   "epss": 0.01624,
+   "cvss": {
+    "score": 9.1,
+    "version": "3.1",
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    }
+   ],
+   "cwes": [
+    "CWE-306"
+   ],
+   "score": 70,
+   "level": "red",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 2% chance of exploitation in 30 days",
+     "points": 0
+    },
+    {
+     "label": "CVSS 9.1 critical severity",
+     "points": 10
+    },
+    {
+     "label": "Added in the last 7 days",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Media asset management server",
+    "summary": "Anyone on the network without a login can create an account, including an administrator one, and then gain full access. Any organisation running this server should patch urgently."
    }
   },
   {
@@ -2834,53 +2812,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "type": "news",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "date": "2026-12-24",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [
-    "CVE-2026-156441"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-    }
-   ],
-   "signals": [
-    "Zero-day"
-   ],
-   "actors": [],
-   "score": 60,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Zero-day in the headline",
-     "points": 20
-    },
-    {
-     "label": "Mentions exploited CVE-2026-156441",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "CISA added four flaws in Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities catalog after observing active exploitation. One flaw lacks authentication for a critical function.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
    "id": "CVE-2026-152070",
    "type": "vuln",
    "title": "Acronis Backup Improper Authorization Vulnerability",
@@ -3868,47 +3799,6 @@
    }
   },
   {
-   "id": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "type": "news",
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "date": "2026-12-24",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
-    }
-   ],
-   "signals": [
-    "Critical flaw"
-   ],
-   "actors": [],
-   "score": 30,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Critical flaw in the headline",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "summary": "MongoDB warned of a critical Ops Manager flaw that lets attackers reset the Global Owner account password and gain full administrative privileges.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Privilege Escalation",
-    "countries": []
-   }
-  },
-  {
    "id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
    "type": "news",
    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -4513,185 +4403,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "type": "news",
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "date": "2026-12-24",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Microsoft warned of an unpatched SMB signing flaw in Windows 11 and Windows Server. An attacker intercepting an AES-GMAC-signed session could forge traffic and read, change, or delete user files.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Collection",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "type": "news",
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "date": "2026-12-24",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [
-    "CVE-2026-107101"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "European cybersecurity agencies warned that attackers are actively exploiting three critical Trellix HX appliance flaws, including an authentication bypass that can expose protected information.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "type": "news",
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "date": "2026-12-24",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "JFrog reported a coordinated campaign using more than 40 named Hugging Face repositories with malicious pickle payloads and crafted model files to probe AI model infrastructure.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-   "type": "news",
-   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-   "date": "2026-12-24",
-   "sources": [
-    "The Record"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Record",
-     "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "SpaceX confirmed it imposed a speed limit that cut satellite internet to Ukrainian military drones in October, two months after Elon Musk said such decisions rested with the US government.",
-    "sector": "Defense",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": [
-     "UA"
-    ]
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "type": "news",
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "date": "2026-12-24",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Microsoft warned of an unpatched Windows SMB flaw letting attackers read, modify, or delete shared files without valid credentials, and shared mitigations for it.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
    "type": "news",
    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
@@ -4803,12 +4514,12 @@
  ],
  "geo": {
   "window_days": 30,
-  "total": 1548,
-  "located": 1389,
+  "total": 1552,
+  "located": 1392,
   "countries": [
    {
     "cc": "US",
-    "n": 602,
+    "n": 601,
     "groups": [
      {
       "name": "n0n",
@@ -4816,7 +4527,7 @@
      },
      {
       "name": "thegentlemen",
-      "n": 59
+      "n": 58
      },
      {
       "name": "2027 dataleaks",
@@ -4830,11 +4541,11 @@
      },
      {
       "name": "Professional Services",
-      "n": 100
+      "n": 101
      },
      {
       "name": "Technology",
-      "n": 57
+      "n": 56
      }
     ]
    },
@@ -4852,7 +4563,7 @@
      },
      {
       "name": "thegentlemen",
-      "n": 7
+      "n": 8
      }
     ],
     "sectors": [
@@ -4904,7 +4615,7 @@
    },
    {
     "cc": "CA",
-    "n": 52,
+    "n": 53,
     "groups": [
      {
       "name": "n0n",
@@ -4916,7 +4627,7 @@
      },
      {
       "name": "thegentlemen",
-      "n": 5
+      "n": 6
      }
     ],
     "sectors": [
@@ -4936,7 +4647,7 @@
    },
    {
     "cc": "CH",
-    "n": 48,
+    "n": 47,
     "groups": [
      {
       "name": "ven0m",
@@ -4947,8 +4658,8 @@
       "n": 4
      },
      {
-      "name": "thegentlemen",
-      "n": 3
+      "name": "falcon",
+      "n": 2
      }
     ],
     "sectors": [
@@ -4968,11 +4679,11 @@
    },
    {
     "cc": "BR",
-    "n": 37,
+    "n": 36,
     "groups": [
      {
       "name": "thegentlemen",
-      "n": 9
+      "n": 8
      },
      {
       "name": "m3rx",
@@ -4985,11 +4696,11 @@
     ],
     "sectors": [
      {
-      "name": "Healthcare",
-      "n": 6
+      "name": "Retail & E-Commerce",
+      "n": 5
      },
      {
-      "name": "Retail & E-Commerce",
+      "name": "Healthcare",
       "n": 5
      },
      {
@@ -5032,11 +4743,11 @@
    },
    {
     "cc": "IT",
-    "n": 33,
+    "n": 32,
     "groups": [
      {
       "name": "thegentlemen",
-      "n": 7
+      "n": 6
      },
      {
       "name": "emperador",
@@ -5091,38 +4802,6 @@
      {
       "name": "Retail & E-Commerce",
       "n": 4
-     }
-    ]
-   },
-   {
-    "cc": "IN",
-    "n": 23,
-    "groups": [
-     {
-      "name": "orova",
-      "n": 4
-     },
-     {
-      "name": "netrunner",
-      "n": 2
-     },
-     {
-      "name": "qilin",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 5
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 4
-     },
-     {
-      "name": "Technology",
-      "n": 3
      }
     ]
    },
@@ -5223,12 +4902,76 @@
     ]
    },
    {
+    "cc": "IN",
+    "n": 22,
+    "groups": [
+     {
+      "name": "orova",
+      "n": 4
+     },
+     {
+      "name": "netrunner",
+      "n": 2
+     },
+     {
+      "name": "qilin",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 5
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 4
+     },
+     {
+      "name": "Technology",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "cc": "KR",
+    "n": 14,
+    "groups": [
+     {
+      "name": "metaencryptor",
+      "n": 7
+     },
+     {
+      "name": "exfs",
+      "n": 3
+     },
+     {
+      "name": "obsoft",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 6
+     },
+     {
+      "name": "Technology",
+      "n": 4
+     },
+     {
+      "name": "Healthcare",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "PH",
-    "n": 15,
+    "n": 14,
     "groups": [
      {
       "name": "thegentlemen",
-      "n": 5
+      "n": 4
      },
      {
       "name": "qilin",
@@ -5347,6 +5090,38 @@
     ]
    },
    {
+    "cc": "CN",
+    "n": 11,
+    "groups": [
+     {
+      "name": "team13",
+      "n": 3
+     },
+     {
+      "name": "eclipse",
+      "n": 3
+     },
+     {
+      "name": "thegentlemen",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 7
+     },
+     {
+      "name": "Technology",
+      "n": 2
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "JP",
     "n": 11,
     "groups": [
@@ -5379,38 +5154,6 @@
     ]
    },
    {
-    "cc": "KR",
-    "n": 11,
-    "groups": [
-     {
-      "name": "metaencryptor",
-      "n": 7
-     },
-     {
-      "name": "obsoft",
-      "n": 1
-     },
-     {
-      "name": "tempest",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 5
-     },
-     {
-      "name": "Technology",
-      "n": 4
-     },
-     {
-      "name": "Education",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "TH",
     "n": 11,
     "groups": [
@@ -5439,38 +5182,6 @@
      {
       "name": "Other",
       "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "CN",
-    "n": 10,
-    "groups": [
-     {
-      "name": "team13",
-      "n": 3
-     },
-     {
-      "name": "eclipse",
-      "n": 3
-     },
-     {
-      "name": "redwire",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 6
-     },
-     {
-      "name": "Technology",
-      "n": 2
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 1
      }
     ]
    },
@@ -5791,19 +5502,83 @@
     ]
    },
    {
-    "cc": "FI",
+    "cc": "SA",
     "n": 6,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 3
+     },
+     {
+      "name": "sanguis",
+      "n": 1
+     },
+     {
+      "name": "wallstreet",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 1
+     },
+     {
+      "name": "Other",
+      "n": 1
+     },
+     {
+      "name": "Energy & Utilities",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "CL",
+    "n": 5,
+    "groups": [
+     {
+      "name": "ammit",
+      "n": 1
+     },
+     {
+      "name": "play",
+      "n": 1
+     },
+     {
+      "name": "thegentlemen",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 1
+     },
+     {
+      "name": "Professional Services",
+      "n": 1
+     },
+     {
+      "name": "Other",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "FI",
+    "n": 5,
     "groups": [
      {
       "name": "2027 dataleaks",
       "n": 3
      },
      {
-      "name": "thegentlemen",
+      "name": "falcon",
       "n": 1
      },
      {
-      "name": "falcon",
+      "name": "qilin",
       "n": 1
      }
     ],
@@ -5813,11 +5588,11 @@
       "n": 2
      },
      {
-      "name": "Education",
+      "name": "Technology",
       "n": 1
      },
      {
-      "name": "Technology",
+      "name": "Financial Services",
       "n": 1
      }
     ]
@@ -5855,38 +5630,6 @@
     ]
    },
    {
-    "cc": "SA",
-    "n": 5,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "sanguis",
-      "n": 1
-     },
-     {
-      "name": "wallstreet",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 1
-     },
-     {
-      "name": "Energy & Utilities",
-      "n": 1
-     },
-     {
-      "name": "Transportation",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "VN",
     "n": 5,
     "groups": [
@@ -5914,34 +5657,6 @@
      },
      {
       "name": "Government & Defense",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "CL",
-    "n": 4,
-    "groups": [
-     {
-      "name": "play",
-      "n": 1
-     },
-     {
-      "name": "thegentlemen",
-      "n": 1
-     },
-     {
-      "name": "wallstreet",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 1
-     },
-     {
-      "name": "Other",
       "n": 1
      }
     ]
@@ -6006,6 +5721,38 @@
      },
      {
       "name": "Professional Services",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "PT",
+    "n": 4,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "n0n",
+      "n": 1
+     },
+     {
+      "name": "qilin",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 1
+     },
+     {
+      "name": "Financial Services",
+      "n": 1
+     },
+     {
+      "name": "Other",
       "n": 1
      }
     ]
@@ -6159,6 +5906,38 @@
     ]
    },
    {
+    "cc": "IR",
+    "n": 3,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 1
+     },
+     {
+      "name": "braincipher",
+      "n": 1
+     },
+     {
+      "name": "m3rx",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Agriculture and Food Production",
+      "n": 1
+     },
+     {
+      "name": "Other",
+      "n": 1
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "JO",
     "n": 3,
     "groups": [
@@ -6187,29 +5966,33 @@
     ]
    },
    {
-    "cc": "PT",
+    "cc": "PK",
     "n": 3,
     "groups": [
      {
-      "name": "n0n",
+      "name": "lockbit5",
       "n": 1
      },
      {
-      "name": "qilin",
+      "name": "spacebears",
       "n": 1
      },
      {
-      "name": "thegentlemen",
+      "name": "m3rx",
       "n": 1
      }
     ],
     "sectors": [
      {
-      "name": "Financial Services",
+      "name": "Professional Services",
       "n": 1
      },
      {
-      "name": "Other",
+      "name": "Transportation",
+      "n": 1
+     },
+     {
+      "name": "Manufacturing",
       "n": 1
      }
     ]
@@ -6311,30 +6094,6 @@
     ]
    },
    {
-    "cc": "IR",
-    "n": 2,
-    "groups": [
-     {
-      "name": "braincipher",
-      "n": 1
-     },
-     {
-      "name": "m3rx",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 1
-     },
-     {
-      "name": "Technology",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "KE",
     "n": 2,
     "groups": [
@@ -6402,30 +6161,6 @@
      },
      {
       "name": "Professional Services",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "PK",
-    "n": 2,
-    "groups": [
-     {
-      "name": "lockbit5",
-      "n": 1
-     },
-     {
-      "name": "m3rx",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 1
-     },
-     {
-      "name": "Manufacturing",
       "n": 1
      }
     ]
@@ -6711,22 +6446,6 @@
     ]
    },
    {
-    "cc": "LK",
-    "n": 1,
-    "groups": [
-     {
-      "name": "spacebears",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Transportation",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "MA",
     "n": 1,
     "groups": [
@@ -6885,17 +6604,33 @@
       "n": 1
      }
     ]
+   },
+   {
+    "cc": "VG",
+    "n": 1,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Hospitality",
+      "n": 1
+     }
+    ]
    }
   ],
   "groups": [
    {
     "name": "thegentlemen",
-    "n": 188,
+    "n": 189,
     "last": "2026-12-25",
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 31
+      "n": 32
      },
      {
       "name": "Professional Services",
@@ -6909,23 +6644,23 @@
     "countries": [
      {
       "cc": "US",
-      "n": 59
+      "n": 58
      },
      {
       "cc": "DE",
       "n": 13
      },
      {
-      "cc": "BR",
-      "n": 9
-     },
-     {
       "cc": "GB",
-      "n": 7
+      "n": 8
      },
      {
-      "cc": "IT",
-      "n": 7
+      "cc": "BR",
+      "n": 8
+     },
+     {
+      "cc": "TR",
+      "n": 6
      }
     ],
     "about": "The Gentlemen is a ransomware-as-a-service group that emerged in July–August 2025 and quickly claimed over 320 victims in 17+ countries. It offers affiliates a 90% revenue share and uses a Go-based locker against Windows, Linux, NAS, and BSD. A 2026 compromised C2 server revealed over 1,570 linked victims.",
@@ -7144,19 +6879,19 @@
    },
    {
     "name": "rhysida",
-    "n": 42,
+    "n": 41,
     "last": "2026-12-25",
     "sectors": [
-     {
-      "name": "Professional Services",
-      "n": 8
-     },
      {
       "name": "Healthcare",
       "n": 7
      },
      {
       "name": "Technology",
+      "n": 7
+     },
+     {
+      "name": "Professional Services",
       "n": 7
      }
     ],
@@ -7471,7 +7206,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 6
+      "n": 7
      },
      {
       "cc": "AE",
@@ -7482,11 +7217,11 @@
       "n": 2
      },
      {
-      "cc": "GB",
-      "n": 2
+      "cc": "BR",
+      "n": 1
      },
      {
-      "cc": "BR",
+      "cc": "MZ",
       "n": 1
      }
     ],
@@ -7871,6 +7606,36 @@
   "recent": [
    {
     "d": "2026-12-27",
+    "cc": "",
+    "g": "paradox",
+    "s": ""
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "US",
+    "g": "rx00rx",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "KR",
+    "g": "exfs",
+    "s": "Healthcare"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "KR",
+    "g": "exfs",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2026-12-27",
+    "cc": "KR",
+    "g": "exfs",
+    "s": "Manufacturing"
+   },
+   {
+    "d": "2026-12-27",
     "cc": "HK",
     "g": "team13",
     "s": "Financial Services"
@@ -8078,42 +7843,12 @@
     "cc": "TH",
     "g": "thegentlemen",
     "s": "Hospitality"
-   },
-   {
-    "d": "2026-12-25",
-    "cc": "US",
-    "g": "rhysida",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-25",
-    "cc": "US",
-    "g": "thegentlemen",
-    "s": "Professional Services"
-   },
-   {
-    "d": "2026-12-25",
-    "cc": "NG",
-    "g": "thegentlemen",
-    "s": "Energy & Utilities"
-   },
-   {
-    "d": "2026-12-25",
-    "cc": "US",
-    "g": "thegentlemen",
-    "s": "Technology"
-   },
-   {
-    "d": "2026-12-25",
-    "cc": "US",
-    "g": "thegentlemen",
-    "s": "Education"
    }
   ],
   "days": [
    {
     "date": "2026-11-27",
-    "n": 14
+    "n": 12
    },
    {
     "date": "2026-11-28",
@@ -8189,7 +7924,7 @@
    },
    {
     "date": "2026-12-16",
-    "n": 139
+    "n": 138
    },
    {
     "date": "2026-12-17",
@@ -8217,7 +7952,7 @@
    },
    {
     "date": "2026-12-23",
-    "n": 35
+    "n": 36
    },
    {
     "date": "2026-12-24",
@@ -8225,7 +7960,7 @@
    },
    {
     "date": "2026-12-25",
-    "n": 27
+    "n": 28
    },
    {
     "date": "2026-12-26",
@@ -8233,7 +7968,7 @@
    },
    {
     "date": "2026-12-27",
-    "n": 4
+    "n": 9
    }
   ]
  },
@@ -8390,40 +8125,40 @@
    "54316357": "2133502563500581066",
    "935278274845974528": "2135782487263441127",
    "217462908": "2135865580137726251",
-   "1158139840866791424": "2137023178341781644",
+   "1158139840866791424": "2137085239436456279",
    "702994808181170176": "2133986812083511465",
    "1324374317484793856": "2136088304655220944",
-   "6821102": "2136405584102699423",
+   "6821102": "2137121763599487018",
    "964227358218649600": "2135864032582054109",
    "24683268": "2135698859703591300",
-   "1540951016": "2137047755390595288",
+   "1540951016": "2137059811057631703",
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2026-12-27T05:30:42.776876+00:00",
-   "bleepincomputer": "2026-12-27T05:30:42.776876+00:00",
-   "therecord_media": "2026-12-27T05:30:42.776876+00:00",
-   "securityweek": "2026-12-27T05:30:42.776876+00:00",
-   "unit42_intel": "2026-12-27T05:30:42.776876+00:00",
-   "esetresearch": "2026-12-27T05:30:42.776876+00:00",
-   "ciscotalos": "2026-12-27T05:30:42.776876+00:00",
-   "googlecloudsec": "2026-12-27T05:30:42.776876+00:00",
-   "msftsecintel": "2026-12-27T05:30:42.776876+00:00",
-   "vxunderground": "2026-12-27T05:30:42.776876+00:00",
-   "projectzerobugs": "2026-12-27T05:30:42.776876+00:00",
-   "thezdi": "2026-12-27T05:30:42.776876+00:00",
-   "watchtowrcyber": "2026-12-27T05:30:42.776876+00:00",
-   "sans_isc": "2026-12-27T05:30:42.776876+00:00",
-   "cisagov": "2026-12-27T05:30:42.776876+00:00",
-   "enisa_eu": "2026-12-27T05:30:42.776876+00:00",
-   "cert_eu": "2026-12-27T05:30:42.776876+00:00",
-   "shadowserver": "2026-12-27T05:30:42.776876+00:00",
-   "gossithedog": "2026-12-27T05:30:42.776876+00:00",
-   "malwaretechblog": "2026-12-27T05:30:42.776876+00:00"
+   "thehackersnews": "2026-12-27T13:01:22.652752+00:00",
+   "bleepincomputer": "2026-12-27T13:01:22.652752+00:00",
+   "therecord_media": "2026-12-27T13:01:22.652752+00:00",
+   "securityweek": "2026-12-27T13:01:22.652752+00:00",
+   "unit42_intel": "2026-12-27T13:01:22.652752+00:00",
+   "esetresearch": "2026-12-27T13:01:22.652752+00:00",
+   "ciscotalos": "2026-12-27T13:01:22.652752+00:00",
+   "googlecloudsec": "2026-12-27T13:01:22.652752+00:00",
+   "msftsecintel": "2026-12-27T13:01:22.652752+00:00",
+   "vxunderground": "2026-12-27T13:01:22.652752+00:00",
+   "projectzerobugs": "2026-12-27T13:01:22.652752+00:00",
+   "thezdi": "2026-12-27T13:01:22.652752+00:00",
+   "watchtowrcyber": "2026-12-27T13:01:22.652752+00:00",
+   "sans_isc": "2026-12-27T13:01:22.652752+00:00",
+   "cisagov": "2026-12-27T13:01:22.652752+00:00",
+   "enisa_eu": "2026-12-27T13:01:22.652752+00:00",
+   "cert_eu": "2026-12-27T13:01:22.652752+00:00",
+   "shadowserver": "2026-12-27T13:01:22.652752+00:00",
+   "gossithedog": "2026-12-27T13:01:22.652752+00:00",
+   "malwaretechblog": "2026-12-27T13:01:22.652752+00:00"
   },
   "budget": {
    "day": "2026-12-27",
-   "used": 3
+   "used": 6
   },
   "accounts": [
    {
@@ -8509,6 +8244,62 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2137121763599487018",
+    "uid": "6821102",
+    "cat": "Vulnerabilities",
+    "at": "2026-12-27T09:41:48.000Z",
+    "text": "Wireshark 5.0.1 Released https://t.co/k6qiVW0n4g https://t.co/Mq1nIkS5OH",
+    "urls": [
+     {
+      "u": "https://t.co/k6qiVW0n4g",
+      "d": "isc.sans.edu/diary/33656"
+     },
+     {
+      "u": "https://t.co/Mq1nIkS5OH",
+      "d": "pic.x.com/Mq1nIkS5OH"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137085239436456279",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-27T07:16:40.000Z",
+    "text": "Because people asked, and keep telling me stupid shit, I'll share something with all of you.\n\nI have a rare medical condition called Erythrodermic psoriasis.\n\nA lot of people have Psoriasis, or it's sister Eczema, but mine is psoriasis cranked up to dangerous fuck off levels.\n\nBasically, any psoriasis that covers like, 10% or more of your body is considered severe. Mine covers roughly 80% of my body.\n\nI have Psoriasis completely covering my:\n- Feet\n- Ankles \n- Calves\n- Knees (front and back)\n- Thighs\n- Private parts\n- Hips\n- Lower back \n- Middle back\n- Stomach\n- Collar bone area\n- Hands\n- Wrist\n- Forearm\n- Bicep area\n- Neck\n- Scalp\n\nThe only place I do not have it, for reasons literally body knows, is my upper back and my chest.\n\nMy psoriasis is so severe, it cracks, bleeds, fluids ooze out of it. Anything touching it hurts. If it's warm out, it itches and burns. If it's cold out, it dries up, bleeds, oozes.\n\nInterestingly also, for reasons many do not understand, is that I was not born with this. When I was younger I got Strep Throat and there is like, a 1/300000000 chance it somehow activates some weird genes in your body and your body suddenly thinks your body is the Strep Virus, or something, and begins to attack it trying to kill your skin.\n\nMy psoriasis is so severe, it makes physical intimacy painful, wearing clothes painful, showering painful, laying down to sleep painful, .. It makes my entire existence painful.\n\nI have seen dozens of doctors and dermatologists and specialists. I have taken probably hundreds of different medications. My psoriasis is resistant to virtually everything. The only thing that actually \"treats it\" is by turning my immune system off.\n\nIt's so rare, that there has been times I've gone to doctors for something unrelated and the doctor is like YO WHAT THE FUCK IS THIS SHIT? YO TOMMY LOOK AT THIS FUCKIN DUDE, HES ALL FUCKED UP. Then they call in the nurses too to look at my rare condition.\n\nI've had doctors tell me I should just get on disability because I'm so cooked. I said nah I'm not soft blooded. I thought being on disability for a skin disease was lame when there are probably people worse off.\n\nAnyway, the only thing that works is by basically shutting down my immune system with weird shots of mystery goo. It is like black magic. My skin heals. My skin is soft. Nothing hurts. Showers feel amazing. Sex doesn't hurt. I can go outside and not look like a freak. But, unfortunately, because my immune system is effectively turned off, I am EXTREMELY susceptible to illness.\n\nFrom my mystery goo shots I've been hospitalized for pneumonia 3 times. I've contracted influenza dozen of times, even during the summer like a loser. I've had strep throat months in a row back to back. It's also done other weird stuff like make my bones brittle, including my teeth.\n\nOnce I get tired of being sick I say, fuck it I don't give a fuck, give me the oof owie skin again, and once mystery goo shots stop, I am in nonstop pain. Then I say, fuck it, give me mystery goo shots again.\n\nBut, I was gifted by God a medicine called Otezla which cured me. My pain was gone and I wasn't sick. I was so happy I wanted to cry, but it's thousands of dollars a month, my health insurance company kept fighting me over it saying I didn't need it because it's \"cosmetic\", I always had tons of paperwork to do. I ended up fucking up on some paperwork and then they refused to help me out with the meds. So, for the time being I'm on some other different mystery goo.\n\nThis mystery goo is giving me nodular acne, my skin is super super thin, so if I so much as bump into something I have a big ass bruise, and it's giving me other weird problems I don't feel like explaining. I now have to stop this mystery goo.\n\nYeah, so that's my life. I am constantly juggling either being in nonstop agony pain, or hiding so I don't get sick. It is not cool and it is not badass.\n\nPlease don't say some dumb shit like HAVE U TRIED EATING LESS BREAD? Dawg, this is a fucking genetic disorder. If bread was the fucking problem Id stop bread this split nanosecond I knew that was the problem. I promise you I have tried EVERYTHING. You think I like being in pain nonstop? No, I don't. It fucking sucks and it's also super embarrassing to have.\n\nOkay, that's why I get sick a lot. I usually choose mystery goo shots and praying I don't get sick. I just hide in my room",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137059811057631703",
+    "uid": "1540951016",
+    "cat": "Researchers",
+    "at": "2026-12-27T05:35:38.000Z",
+    "text": "Every solution is simple when you don't think about it at all.\n\n- Many devices make use of read-only memory (ROM). To update them, you need to replace the hardware.\n\n- Lots of proprietary systems rely on specific software versions. Modifying the software breaks them (this includes critical infrastructure).\n\n- Other nations tend not to like when you  hack them.\n\n- Current generation AI models aren't anywhere near good enough to do any of that.\n\n- The compute costs to analyze and fix every piece of software on every device in existence would exceed the GDP of the US.\n\n- One way you could use AI to benefit cybersecurity is to have it explain why your ideas are dumb so we don't have to.",
+    "urls": [
+     {
+      "u": "https://t.co/r433tEdT4G",
+      "d": "x.com/DavidSHolz/sta…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2137047755390595288",
     "uid": "1540951016",
@@ -9720,317 +9511,15 @@
     "signals": [
      "Zero-day"
     ]
-   },
-   {
-    "id": "2136084492104167743",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-24T13:00:04.000Z",
-    "text": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days https://t.co/K9yNU1K8lm",
-    "urls": [
-     {
-      "u": "https://t.co/K9yNU1K8lm",
-      "d": "securityweek.com/cisa-orders-ur…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Zero-day"
-    ]
-   },
-   {
-    "id": "2136076051088617965",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-24T12:26:31.000Z",
-    "text": "Three Movable Type Vulnerabilities Exploited in Attacks https://t.co/sjz4dNeU48",
-    "urls": [
-     {
-      "u": "https://t.co/sjz4dNeU48",
-      "d": "securityweek.com/three-movable-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Exploited in the wild"
-    ]
-   },
-   {
-    "id": "2136074637465342251",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-24T12:20:54.000Z",
-    "text": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code https://t.co/YxItKA5num",
-    "urls": [
-     {
-      "u": "https://t.co/YxItKA5num",
-      "d": "securityweek.com/scylladb-cloud…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2136071695853056427",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-24T12:09:13.000Z",
-    "text": "Cancel your subscription and get this PDF editor for life for $80 (reg. $139.99)\nhttps://t.co/GhbOIJYZZe\n\nhttps://t.co/GhbOIJYZZe",
-    "urls": [
-     {
-      "u": "https://t.co/GhbOIJYZZe",
-      "d": "bleepingcomputer.com/offer/deals/ca…"
-     },
-     {
-      "u": "https://t.co/GhbOIJYZZe",
-      "d": "bleepingcomputer.com/offer/deals/ca…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136052956197953716",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-24T10:54:45.000Z",
-    "text": "Often I'll see people posting about enjoying being childfree, then their comment section will just be full of parents who clearly regret having kids coping & seething\n\nThey usually post some pretty whack shit, but this comment has to be the most whack shit I've ever seen https://t.co/eonNHzAASV",
-    "urls": [
-     {
-      "u": "https://t.co/eonNHzAASV",
-      "d": "pic.x.com/eonNHzAASV"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": true,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136052062999683284",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-24T10:51:12.000Z",
-    "text": "Microsoft shares mitigations for unpatched Windows SMB flaw\nhttps://t.co/3dwaETYOnm\n\nhttps://t.co/3dwaETYOnm",
-    "urls": [
-     {
-      "u": "https://t.co/3dwaETYOnm",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/3dwaETYOnm",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136041635473445103",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-24T10:09:46.000Z",
-    "text": "Based off of the literally hundreds of thousands of malware I see a day, here is what I've personally witnessed in the wild and my observations on how LLM's are writing goop (malware).\n\n1. I am now an expert at determining what is AI vibe coded malware what is (likely) not vibe coded malware. Vibe coded malware, every single FUCKING time, begins tripping and stumbling over itself in regards to UTF8 and UTF16 encoding. I have no idea why.\n\nAs an example, the goop will use something like CreateFileA (UTF8 file path), but then later on transform a string to UTF16 using WideCharToMultiByte and invoke CreateFileW. Subsequently, they'll use UTF8 functionality from the UTF16 transformed string, so they transform it back to UTF8 for literally no reason. It stumbles all over the place.\n\n2. AI malware will be partially smart, but overall ignorant. I've seen AI vibe coded malware use indirect SYSCALL invocations correct, which is very cool. However, the AI vibe code doesn't understand that not all SYSCALLs use NTDLL and so it fails with SYSCALLs to Win32u (it'll use User32 functions via GetProcAddress).\n\n3. AI malware almost never utilizes the Process Environment Block. I'll see it use the PEB for FLINKing the PEB_LDR_DATA list, and walking the EAT of NTDLL, but it won't use literally anything else in the PEB like traditional malware would, this includes simple things like IsDebuggerPresent flag and RTL_USER_PROCESS_PARAMETERS structure.\n\n4. AI malware is wildly inconsistent with it's usage of SYSCALLs and function invocations. For example, in MopsStealer they dynamically import functions from User32.dll (EnumDisplaySettingsW), but at the beginning of MopsStealer they invoke CreateMutexA.\n\nThroughout the code base they will either statically link against a DLL, or decide to dynamically import it, but it won't do either consistently. Furthermore, AI will use something like CreateMutexA, when the SYSCALL should be NtCreateMutant, but MopsStealer developers don't know this and their AI model likely doesn't know or have sufficient context to know to do this.\n\n5. If the malware isn't written in C, or C++, the malware, for whatever reason, will be in NodeJS or Python and be poorly obfuscated. I've seen a fucking TSUNAMI of dog shit Python malware. I see it literally every single day at this point. The AI vibe coded malware will leave notes in plain text on what the malware is doing and the malware authors will name the internals shit like \"malicious_injector.py\". I'm thinking to myself, what the fuck is this piece of shit?\n\n6. Despite the vibe coded malware being buggy, sloppy, inconsistent, it does largely function sort of correctly. Hence, despite it being certified slop it will have success in the wild.\n\npic unrelated",
-    "urls": [
-     {
-      "u": "https://t.co/oDTkn0CKt8",
-      "d": "pic.x.com/oDTkn0CKt8"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136036695900336371",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-24T09:50:08.000Z",
-    "text": "MongoDB warns of critical flaw enabling admin password resets\nhttps://t.co/L0FP2W1eaT\n\nhttps://t.co/L0FP2W1eaT",
-    "urls": [
-     {
-      "u": "https://t.co/L0FP2W1eaT",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/L0FP2W1eaT",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Critical flaw"
-    ]
-   },
-   {
-    "id": "2136035404012826638",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-24T09:45:00.000Z",
-    "text": "⚠️ Researchers have uncovered more than 40 malicious Hugging Face repositories linked to a suspected attack targeting AI cloud platform fal[.]ai.\n\nThe files were designed to execute malicious code, access cloud credentials and probe internal services.\n\nFull report: https://t.co/xautZha8Co",
-    "urls": [
-     {
-      "u": "https://t.co/xautZha8Co",
-      "d": "thehackernews.com/2026/12/resear…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136030559881322996",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-24T09:25:45.000Z",
-    "text": "🚨 Hackers are exploiting 3 critical flaws in Trellix HX, including a maximum-severity CVSS 10.0 vulnerability.\n\nAttackers can take control of internet-facing endpoint security appliances without authentication.\n\nPatch immediately. Check for compromise.\n\nDetails: https://t.co/VhM7Wp5qDI",
-    "urls": [
-     {
-      "u": "https://t.co/VhM7Wp5qDI",
-      "d": "thehackernews.com/2026/12/attack…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Critical flaw"
-    ]
-   },
-   {
-    "id": "2135994885354500558",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-24T07:04:00.000Z",
-    "text": "Here's my theory on why AI dudes keep claiming there's a cybersecurity talent shortage when there very obviously isn't.\n\nA lot of people in the AI space see cybersecurity as a subfield of AI alignment, an entirely separate discipline from what people who actually understand cybersecurity call cybersecurity.\n\nA significant number of people in the AI space subscribe to one or more of the following fallacies:\n\n1. AI systems cannot be secured by traditional cybersecurity measures, they can only be \"aligned\" to not engage in hacking and not be hacked (don't get me started on this one, but: lol). \n\n2. Cybersecurity in the AI field is an entirely novel discipline which regular cybersecurity people have no understanding of, thus they need special cybersecurity talent. \n\nSo when they say \"cybersecurity talent\", what they actually mean is the combination McDonalds/Taco Bell  ML/data scientist/cybersecurity experts, which is basically like 10 people.\n\nSo they're struggling to find the people who are experts in the 18 or whatever separate disciplines they think they need.\n\nIt's actually very similar to the original \"cybersecurity talent shortage\", which was just companies who don't understand cybersecurity thinking that \"cybersecurity\" is a single discipline and that they could hire 1-man cybersecurity departments for junior sysadmin level salaries.\n\nBut then if you look at all the cybersecurity shit that AI companies are coming out with, it's just cybersecurity tech from the early 2000s with some AI sprinkled on top. Anyone who had spent even 5 minutes working in cybersecurity could have come up with that.\n\nIt's also why it feels like every AI company is just re-inventing the wheel. They basically are. They started with the assumption that they're facing a truly novel problem that no one but them understands, ignored all the best-practices, then learned everything we already knew the hard way.\n\nThat's also, in part, a startup thing. \n\nIn mature companies you can take a subject matter expert from one area (e.g. cybersecurity), then take a subject matter expert from another area (e.g. AI alignment), put them together, then get amazing results.\n\nStartups tend not to be at all good at that. They don't have processes for one expert to knows when and where to engage with the other, so you just get Dunning-Kruger on both sides.\n\nThe easier option to avoid fixing process failures, is to just try and hire someone who is good enough at both disciplines that they can sort of dual-hat the problem (I've never seen that actually work out in the long run).\n\nSo when they say \"talent shortage\" they mean for the imaginary subfield they've made up, which is entirely unnecessary.\n\nBut until they figure that out, we'll continue to see them just re-inventing the wheel over and over, while complaining about a non-existent talent shortage because they can't find someone named Jack OfAllTrades.",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135987772083351690",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-24T06:35:44.000Z",
-    "text": "‼️ BREAKING - Microsoft warns of an UNPATCHED SMB flaw in Windows 11 and Windows Server.\n\nAttackers who intercept AES-GMAC-signed traffic could read, modify or delete files without a server account.\n\nNo Windows patch yet for CVE-2026-126983.\n\nDetails and 3 mitigations → https://t.co/YjlQHkTYoN",
-    "urls": [
-     {
-      "u": "https://t.co/YjlQHkTYoN",
-      "d": "thehackernews.com/2026/12/micros…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [
-     "CVE-2026-126983"
-    ],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135987078492049517",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-24T06:32:58.000Z",
-    "text": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner https://t.co/VuW1QudKBZ",
-    "urls": [
-     {
-      "u": "https://t.co/VuW1QudKBZ",
-      "d": "securityweek.com/open-source-pr…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2135978699535372296",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-24T05:59:41.000Z",
-    "text": "🚨 Hackers gave themselves admin access to Quantum CatDV Server without even logging in.\n\nThey exploited two 0-days to create admin accounts and write files to the server.\n\nQuantum urges customers to take servers offline until patched.\n\nDetails ↓ https://t.co/alv5V4dUHg https://t.co/vhUERdxJYb",
-    "urls": [
-     {
-      "u": "https://t.co/alv5V4dUHg",
-      "d": "thehackernews.com/2026/12/hacker…"
-     },
-     {
-      "u": "https://t.co/vhUERdxJYb",
-      "d": "pic.x.com/vhUERdxJYb"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Zero-day"
-    ]
    }
   ],
   "digest": {
-   "key": "v1|2136719924118892775,2136746009988305183,2136746529281171458,2136787667702440004,2136805999919177749,2136812330558132298,2136817315069178131,2136832709276094733,2136833888081027354,2136840204317229429,2136840206401802717,2136847715002675609,2136867105567817989,2136877537670070418,2136991035393999038,2137023178341781644,2137047755390595288",
-   "overview": "Recent posts center on payment-card data theft at Nexi and Supré, a roughly $80M Coinbase exploit, an AI-described attack on Orlando Health, and SEO poisoning that funnels users to fake darknet markets. No CVEs are cited.",
+   "key": "v1|2136812330558132298,2136817315069178131,2136832709276094733,2136833888081027354,2136840204317229429,2136840206401802717,2136847715002675609,2136867105567817989,2136877537670070418,2136991035393999038,2137023178341781644,2137047755390595288,2137059811057631703,2137085239436456279,2137121763599487018",
+   "overview": "Most posts are noise, but three items matter: a Coinbase exploit with over $80 million in withdrawals, an AI-linked Orlando Health attack, and an SEO poisoning campaign.",
    "themes": [
     {
-     "title": "Payment card data stolen at Nexi and Supré",
-     "summary": "Nexi confirmed hackers stole card data tied to about 42,000 transactions, including CVV codes in some cases. Separately, Supré may have exposed card data for 32,000+ customers through a WebRTC-based skimmer that ran for 44 days and left no trace in standard web logs.",
-     "posts": [
-      "2136746529281171458",
-      "2136719924118892775"
-     ],
-     "cves": [],
-     "level": "green",
-     "sources": 1
-    },
-    {
-     "title": "Coinbase Christmas Day exploit precedes $80M withdrawals",
-     "summary": "BleepingComputer reports Coinbase confirmed an exploit on Christmas Day that was followed by about $80 million in crypto withdrawals. The post gives no technical detail on how the exploit worked.",
+     "title": "Coinbase confirms exploit behind $80M withdrawals",
+     "summary": "BleepingComputer reports that Coinbase confirmed a Christmas Day exploit that preceded more than $80 million in crypto withdrawals. The post gives no technical details or CVEs.",
      "posts": [
       "2136847715002675609"
      ],
@@ -10039,8 +9528,8 @@
      "sources": 1
     },
     {
-     "title": "Orlando Health confirms AI-powered ARTEX attack",
-     "summary": "BleepingComputer reports Orlando Health confirmed a cyberattack it describes as AI-powered, called ARTEX. The post gives no detail on scope, data impact, or attack method.",
+     "title": "Orlando Health confirms AI-powered cyberattack",
+     "summary": "BleepingComputer reports that Orlando Health confirmed an AI-powered cyberattack named ARTEX. The post gives no details on impact, scope, or attribution.",
      "posts": [
       "2136867105567817989"
      ],
@@ -10049,18 +9538,29 @@
      "sources": 1
     },
     {
-     "title": "SEO poisoning funnels users to fake darknet markets",
-     "summary": "A researcher found thousands of hacked websites carrying AI-generated SEO pages that link to fake darknet market URLs. The pages rank for marketplace names and generic terms like \"Darknet Markets\", so they can catch users searching for those sites.",
+     "title": "SEO poisoning campaign pushes fake darknet market links",
+     "summary": "MalwareTech reports that attackers hacked thousands of websites and added AI-generated SEO pages linking to fake darknet market URLs. These pages surface when users search for marketplace names or terms like \"Darknet Markets\".",
      "posts": [
       "2136991035393999038"
      ],
      "cves": [],
      "level": "green",
      "sources": 1
+    },
+    {
+     "title": "Researcher argues patching is overemphasized over social engineering",
+     "summary": "MalwareTech argues that since GenAI went mainstream, cybersecurity has narrowed to AppSec and patch management, flooding defenders with bug reports. The post states that most hacks stem from social engineering rather than novel software vulnerabilities.",
+     "posts": [
+      "2136840204317229429",
+      "2136840206401802717"
+     ],
+     "cves": [],
+     "level": "green",
+     "sources": 1
     }
    ],
-   "based_on": 17,
-   "at": "2026-12-27T05:30:42Z",
+   "based_on": 15,
+   "at": "2026-12-27T13:01:22Z",
    "model": "claude-haiku-5-5"
   }
  },
