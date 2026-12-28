@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T06:02:52Z",
+ "generated": "2026-12-28T16:21:34Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1867,
  "counts": {
   "red": 16,
   "orange": 43,
-  "green": 20
+  "green": 22
  },
  "sources": [
   {
@@ -56,7 +56,7 @@
    "ransomware": 1,
    "epss_high": 13,
    "epss_known": 59,
-   "news": 20
+   "news": 22
   },
   "timeline": [
    {
@@ -339,7 +339,7 @@
   "signals": [
    {
     "name": "Data breach",
-    "n": 4
+    "n": 5
    }
   ],
   "actors": [
@@ -350,46 +350,6 @@
      {
       "label": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
-     }
-    ]
-   },
-   {
-    "name": "BLINDINGCAN",
-    "n": 1,
-    "links": [
-     {
-      "label": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
-     }
-    ]
-   },
-   {
-    "name": "Hidden Cobra",
-    "n": 1,
-    "links": [
-     {
-      "label": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
-     }
-    ]
-   },
-   {
-    "name": "Lazarus",
-    "n": 1,
-    "links": [
-     {
-      "label": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
-     }
-    ]
-   },
-   {
-    "name": "Lazarus Group",
-    "n": 1,
-    "links": [
-     {
-      "label": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
      }
     ]
    },
@@ -409,21 +369,20 @@
     "cve": "CVE-2026-160591",
     "n": 1,
     "kev": false
-   },
-   {
-    "cve": "CVE-2026-114015",
-    "n": 1,
-    "kev": false
    }
   ],
   "by_source": [
    {
     "name": "The Hacker News",
-    "n": 14
+    "n": 10
    },
    {
     "name": "BleepingComputer",
-    "n": 6
+    "n": 10
+   },
+   {
+    "name": "The Record",
+    "n": 2
    }
   ]
  },
@@ -1168,6 +1127,60 @@
    }
   },
   {
+   "id": "CVE-2026-156441",
+   "type": "vuln",
+   "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "cve": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "date": "2026-12-23",
+   "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-26",
+   "epss": 0.03033,
+   "cvss": {
+    "score": 9.1,
+    "version": "3.1",
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    }
+   ],
+   "cwes": [
+    "CWE-306"
+   ],
+   "score": 71,
+   "level": "red",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 3% chance of exploitation in 30 days",
+     "points": 1
+    },
+    {
+     "label": "CVSS 9.1 critical severity",
+     "points": 10
+    },
+    {
+     "label": "Added in the last 7 days",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Media asset management server",
+    "summary": "Anyone on the network without a login can create an account, including an administrator one, and then gain full access. Any organisation running this server should patch urgently."
+   }
+  },
+  {
    "id": "CVE-2026-138442",
    "type": "vuln",
    "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
@@ -1219,60 +1232,6 @@
    "ai": {
     "what": "Cloud platform for business workflows and AI",
     "summary": "Attackers with no login can bypass script safety limits and run their own code on the system. Organisations running this platform should apply the vendor fix promptly."
-   }
-  },
-  {
-   "id": "CVE-2026-156441",
-   "type": "vuln",
-   "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-   "cve": "CVE-2026-156441",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "date": "2026-12-23",
-   "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-26",
-   "epss": 0.01624,
-   "cvss": {
-    "score": 9.1,
-    "version": "3.1",
-    "severity": "CRITICAL",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
-    }
-   ],
-   "cwes": [
-    "CWE-306"
-   ],
-   "score": 70,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 2% chance of exploitation in 30 days",
-     "points": 0
-    },
-    {
-     "label": "CVSS 9.1 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "what": "Media asset management server",
-    "summary": "Anyone on the network without a login can create an account, including an administrator one, and then gain full access. Any organisation running this server should patch urgently."
    }
   },
   {
@@ -1489,6 +1448,60 @@
    }
   },
   {
+   "id": "CVE-2026-156442",
+   "type": "vuln",
+   "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "cve": "CVE-2026-156442",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "date": "2026-12-23",
+   "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-26",
+   "epss": 0.02174,
+   "cvss": {
+    "score": 7.7,
+    "version": "3.1",
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    }
+   ],
+   "cwes": [
+    "CWE-89"
+   ],
+   "score": 66,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 2% chance of exploitation in 30 days",
+     "points": 1
+    },
+    {
+     "label": "CVSS 7.7 high severity",
+     "points": 5
+    },
+    {
+     "label": "Added in the last 7 days",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Media asset management server",
+    "summary": "Users with high privileges and a login can read or change database contents over the network through specially crafted input. Administrators of video asset libraries should patch."
+   }
+  },
+  {
    "id": "CVE-2026-146888",
    "type": "vuln",
    "title": "Mitel MiCollab OS Command Injection Vulnerability",
@@ -1648,60 +1661,6 @@
    "ai": {
     "what": "Single sign-on and access management software",
     "summary": "Attackers can register a reserved account name and briefly gain access they should not have. Affects default, unprotected sign-up setups; those running them should fix or restrict self-registration promptly."
-   }
-  },
-  {
-   "id": "CVE-2026-156442",
-   "type": "vuln",
-   "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-   "cve": "CVE-2026-156442",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "date": "2026-12-23",
-   "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-26",
-   "epss": 0.01143,
-   "cvss": {
-    "score": 7.7,
-    "version": "3.1",
-    "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
-    }
-   ],
-   "cwes": [
-    "CWE-89"
-   ],
-   "score": 65,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 1% chance of exploitation in 30 days",
-     "points": 0
-    },
-    {
-     "label": "CVSS 7.7 high severity",
-     "points": 5
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "what": "Media asset management server",
-    "summary": "Users with high privileges and a login can read or change database contents over the network through specially crafted input. Administrators of video asset libraries should patch."
    }
   },
   {
@@ -3558,6 +3517,49 @@
    }
   },
   {
+   "id": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "type": "news",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "date": "2026-12-28",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    }
+   ],
+   "signals": [
+    "Data breach"
+   ],
+   "actors": [],
+   "score": 30,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    },
+    {
+     "label": "Data breach in the headline",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "summary": "Paris-based AI company Mistral AI disclosed that attackers accessed customers' Vibe sandboxes in early November. It asked users to rotate their credentials.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Credential Access",
+    "countries": [
+     "FR"
+    ]
+   }
+  },
+  {
    "id": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
    "type": "news",
    "title": "Rogers warns of data breach impacting internet and TV customers",
@@ -3794,6 +3796,255 @@
    }
   },
   {
+   "id": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "type": "news",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "date": "2026-12-28",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "A critical flaw in the Cacti network monitoring tool lets unauthenticated attackers create permanent admin accounts on some nginx and PHP-FPM setups. Versions 1.2.0 through 1.2.31 are listed as affected.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Initial Access",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "type": "news",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "date": "2026-12-28",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Springer Nature took some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. The academic publisher's services were affected.",
+    "sector": "Publishing",
+    "actors": [],
+    "malware": [],
+    "tactic": "Impact",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://therecord.media/krakow-poland-cyberattack-outages",
+   "type": "news",
+   "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+   "date": "2026-12-28",
+   "sources": [
+    "The Record"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Record",
+     "url": "https://therecord.media/krakow-poland-cyberattack-outages"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "A cyberattack on Krakow's city hall disrupted most electronic municipal services. Residents had trouble getting documents, making payments, including parking fees, and accessing public transport services.",
+    "sector": "Government",
+    "actors": [],
+    "malware": [],
+    "tactic": "Impact",
+    "countries": [
+     "PL"
+    ]
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "type": "news",
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "date": "2026-12-28",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Microsoft Teams now lets administrators edit the list of file extensions flagged as security risks, so companies can apply their own security requirements. This is a product change, not an attack.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "type": "news",
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "date": "2026-12-28",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Microsoft warned customers it will turn off SMTP basic authentication for Exchange Online by default starting in late January 2027.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://therecord.media/france-cyberattack-ransomware-anubis",
+   "type": "news",
+   "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+   "date": "2026-12-28",
+   "sources": [
+    "The Record"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Record",
+     "url": "https://therecord.media/france-cyberattack-ransomware-anubis"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "A French law firm with clients including Telegram's Pavel Durov and former president Nicolas Sarkozy confirmed a cyberattack. A ransomware group claimed responsibility.",
+    "sector": "Legal",
+    "actors": [],
+    "malware": [],
+    "tactic": "Impact",
+    "countries": [
+     "FR"
+    ]
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "type": "news",
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "date": "2026-12-28",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Anthropic disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher found an extensive data-collection module called Umber Finch. Users were affected by the privacy concern.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "",
+    "countries": []
+   }
+  },
+  {
    "id": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
    "type": "news",
    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -3981,230 +4232,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "type": "news",
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "date": "2026-12-25",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A bot account for Eclipse Adoptium redirected the Temurin 17 Linux download listing to an external host for about four minutes. The altered listing carried valid signatures, so Java developers downloading it were exposed.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "type": "news",
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "date": "2026-12-25",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [
-    "CVE-2026-114015"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A certificate flaw in iOS let a nearby attacker use AirDrop to send a file that opened without a tap, even when contacts-only mode was set. Apple patched it as CVE-2026-114015 in iOS 27.3.1.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "type": "news",
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "date": "2026-12-25",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Researcher Abhinav Agarwal found three ways to bypass client certificate authentication in the wolfSSL TLS library, all now patched. No CVE identifiers were assigned, so the fixes are hard to track.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-   "type": "news",
-   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "date": "2026-12-25",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
-    }
-   ],
-   "signals": [],
-   "actors": [
-    "BLINDINGCAN",
-    "Hidden Cobra",
-    "Lazarus",
-    "Lazarus Group"
-   ],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A rewritten version of the BLINDINGCAN backdoor, used by the North Korea-linked Lazarus Group, was found with tools to decrypt Chrome and Edge passwords. It targeted a machine in Japan in November 2026.",
-    "sector": "",
-    "actors": [
-     "Lazarus Group",
-     "Hidden Cobra"
-    ],
-    "malware": [
-     "BLINDINGCAN"
-    ],
-    "tactic": "Credential Access",
-    "countries": [
-     "JP"
-    ]
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-   "type": "news",
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "date": "2026-12-25",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Google researchers found a backdoor planted a year earlier in Debian's Anacron packages. It could let attackers with limited access raise their privileges to root on Debian, Ubuntu and Kali Linux systems.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Privilege Escalation",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "type": "news",
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "date": "2026-12-25",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Adminer released version 6.3.4 to fix a critical unauthenticated remote code execution flaw in its login page, rated 9.8. The official Docker image still ships the vulnerable version.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
    "type": "news",
    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
@@ -4279,16 +4306,16 @@
  ],
  "geo": {
   "window_days": 30,
-  "total": 1610,
-  "located": 1450,
+  "total": 1589,
+  "located": 1429,
   "countries": [
    {
     "cc": "US",
-    "n": 633,
+    "n": 624,
     "groups": [
      {
       "name": "n0n",
-      "n": 75
+      "n": 65
      },
      {
       "name": "thegentlemen",
@@ -4302,11 +4329,11 @@
     "sectors": [
      {
       "name": "Healthcare",
-      "n": 146
+      "n": 137
      },
      {
       "name": "Professional Services",
-      "n": 107
+      "n": 108
      },
      {
       "name": "Technology",
@@ -4316,11 +4343,11 @@
    },
    {
     "cc": "GB",
-    "n": 124,
+    "n": 115,
     "groups": [
      {
       "name": "n0n",
-      "n": 54
+      "n": 45
      },
      {
       "name": "2027 dataleaks",
@@ -4348,7 +4375,7 @@
    },
    {
     "cc": "DE",
-    "n": 69,
+    "n": 71,
     "groups": [
      {
       "name": "thegentlemen",
@@ -4359,14 +4386,14 @@
       "n": 10
      },
      {
-      "name": "qilin",
-      "n": 7
+      "name": "payload",
+      "n": 8
      }
     ],
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 15
+      "n": 16
      },
      {
       "name": "Healthcare",
@@ -4380,11 +4407,11 @@
    },
    {
     "cc": "CA",
-    "n": 53,
+    "n": 50,
     "groups": [
      {
       "name": "n0n",
-      "n": 14
+      "n": 11
      },
      {
       "name": "braincipher",
@@ -4508,7 +4535,7 @@
    },
    {
     "cc": "IT",
-    "n": 33,
+    "n": 34,
     "groups": [
      {
       "name": "thegentlemen",
@@ -4526,21 +4553,21 @@
     "sectors": [
      {
       "name": "Retail & E-Commerce",
-      "n": 7
+      "n": 8
+     },
+     {
+      "name": "Technology",
+      "n": 6
      },
      {
       "name": "Manufacturing",
       "n": 6
-     },
-     {
-      "name": "Other",
-      "n": 5
      }
     ]
    },
    {
     "cc": "MX",
-    "n": 27,
+    "n": 26,
     "groups": [
      {
       "name": "exodus",
@@ -4700,7 +4727,7 @@
    },
    {
     "cc": "KR",
-    "n": 17,
+    "n": 18,
     "groups": [
      {
       "name": "metaencryptor",
@@ -4725,7 +4752,7 @@
       "n": 4
      },
      {
-      "name": "Professional Services",
+      "name": "Healthcare",
       "n": 2
      }
     ]
@@ -4983,38 +5010,6 @@
     ]
    },
    {
-    "cc": "AR",
-    "n": 9,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 4
-     },
-     {
-      "name": "qilin",
-      "n": 2
-     },
-     {
-      "name": "exodus",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Financial Services",
-      "n": 4
-     },
-     {
-      "name": "Government & Defense",
-      "n": 1
-     },
-     {
-      "name": "Healthcare",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "SG",
     "n": 9,
     "groups": [
@@ -5042,6 +5037,38 @@
      },
      {
       "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "AR",
+    "n": 8,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 4
+     },
+     {
+      "name": "qilin",
+      "n": 2
+     },
+     {
+      "name": "exodus",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Financial Services",
+      "n": 4
+     },
+     {
+      "name": "Government & Defense",
+      "n": 1
+     },
+     {
+      "name": "Healthcare",
       "n": 1
      }
     ]
@@ -5075,38 +5102,6 @@
      {
       "name": "Manufacturing",
       "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "ID",
-    "n": 7,
-    "groups": [
-     {
-      "name": "vexy ransomware",
-      "n": 2
-     },
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "sanguis",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 2
-     },
-     {
-      "name": "Education",
-      "n": 1
-     },
-     {
-      "name": "Technology",
-      "n": 1
      }
     ]
    },
@@ -5167,38 +5162,6 @@
      {
       "name": "Energy & Utilities",
       "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "ZA",
-    "n": 7,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "eclipse",
-      "n": 1
-     },
-     {
-      "name": "n0n",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Energy & Utilities",
-      "n": 2
-     },
-     {
-      "name": "Healthcare",
-      "n": 2
-     },
-     {
-      "name": "Professional Services",
-      "n": 1
      }
     ]
    },
@@ -5267,6 +5230,38 @@
     ]
    },
    {
+    "cc": "ID",
+    "n": 6,
+    "groups": [
+     {
+      "name": "vexy ransomware",
+      "n": 2
+     },
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "sanguis",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 2
+     },
+     {
+      "name": "Education",
+      "n": 1
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "SA",
     "n": 6,
     "groups": [
@@ -5294,6 +5289,38 @@
      },
      {
       "name": "Energy & Utilities",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "ZA",
+    "n": 6,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "eclipse",
+      "n": 1
+     },
+     {
+      "name": "n0n",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Energy & Utilities",
+      "n": 2
+     },
+     {
+      "name": "Healthcare",
+      "n": 2
+     },
+     {
+      "name": "Professional Services",
       "n": 1
      }
     ]
@@ -5523,15 +5550,15 @@
     "n": 4,
     "groups": [
      {
-      "name": "qilin",
-      "n": 1
-     },
-     {
       "name": "wallstreet",
       "n": 1
      },
      {
       "name": "alduin",
+      "n": 1
+     },
+     {
+      "name": "qilin",
       "n": 1
      }
     ],
@@ -6464,47 +6491,6 @@
     "origin": ""
    },
    {
-    "name": "n0n",
-    "n": 161,
-    "last": "2026-12-28",
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 52
-     },
-     {
-      "name": "Healthcare",
-      "n": 34
-     },
-     {
-      "name": "Financial Services",
-      "n": 15
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 75
-     },
-     {
-      "cc": "GB",
-      "n": 54
-     },
-     {
-      "cc": "CA",
-      "n": 14
-     },
-     {
-      "cc": "FR",
-      "n": 2
-     },
-     {
-      "cc": "VN",
-      "n": 1
-     }
-    ]
-   },
-   {
     "name": "2027 dataleaks",
     "n": 145,
     "last": "2026-12-21",
@@ -6542,6 +6528,47 @@
      {
       "cc": "NZ",
       "n": 6
+     }
+    ]
+   },
+   {
+    "name": "n0n",
+    "n": 139,
+    "last": "2026-12-21",
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 52
+     },
+     {
+      "name": "Healthcare",
+      "n": 25
+     },
+     {
+      "name": "Financial Services",
+      "n": 14
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 65
+     },
+     {
+      "cc": "GB",
+      "n": 45
+     },
+     {
+      "cc": "CA",
+      "n": 11
+     },
+     {
+      "cc": "FR",
+      "n": 2
+     },
+     {
+      "cc": "VN",
+      "n": 1
      }
     ]
    },
@@ -6633,20 +6660,20 @@
    },
    {
     "name": "rhysida",
-    "n": 44,
+    "n": 41,
     "last": "2026-12-27",
     "sectors": [
      {
-      "name": "Healthcare",
+      "name": "Professional Services",
       "n": 7
+     },
+     {
+      "name": "Healthcare",
+      "n": 6
      },
      {
       "name": "Technology",
-      "n": 7
-     },
-     {
-      "name": "Professional Services",
-      "n": 7
+      "n": 6
      }
     ],
     "countries": [
@@ -6676,19 +6703,19 @@
    },
    {
     "name": "incransom",
-    "n": 39,
-    "last": "2026-12-25",
+    "n": 40,
+    "last": "2026-12-28",
     "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 7
+     },
      {
       "name": "Professional Services",
       "n": 6
      },
      {
       "name": "Manufacturing",
-      "n": 6
-     },
-     {
-      "name": "Healthcare",
       "n": 6
      }
     ],
@@ -6710,7 +6737,7 @@
       "n": 2
      },
      {
-      "cc": "AU",
+      "cc": "KR",
       "n": 1
      }
     ],
@@ -7403,45 +7430,45 @@
   "recent": [
    {
     "d": "2026-12-28",
-    "cc": "US",
-    "g": "n0n",
+    "cc": "IT",
+    "g": "payload",
+    "s": "Technology"
+   },
+   {
+    "d": "2026-12-28",
+    "cc": "DE",
+    "g": "payload",
+    "s": "Manufacturing"
+   },
+   {
+    "d": "2026-12-28",
+    "cc": "IT",
+    "g": "payload",
+    "s": "Retail & E-Commerce"
+   },
+   {
+    "d": "2026-12-28",
+    "cc": "DE",
+    "g": "payload",
+    "s": "Other"
+   },
+   {
+    "d": "2026-12-28",
+    "cc": "",
+    "g": "falcon",
+    "s": ""
+   },
+   {
+    "d": "2026-12-28",
+    "cc": "KR",
+    "g": "incransom",
     "s": "Healthcare"
    },
    {
     "d": "2026-12-28",
     "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-28",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-28",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-28",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-28",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-28",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
+    "g": "osiris",
+    "s": "Professional Services"
    },
    {
     "d": "2026-12-27",
@@ -7645,7 +7672,7 @@
   "days": [
    {
     "date": "2026-11-28",
-    "n": 7
+    "n": 1
    },
    {
     "date": "2026-11-29",
@@ -7661,7 +7688,7 @@
    },
    {
     "date": "2026-12-02",
-    "n": 107
+    "n": 104
    },
    {
     "date": "2026-12-03",
@@ -7689,7 +7716,7 @@
    },
    {
     "date": "2026-12-09",
-    "n": 72
+    "n": 63
    },
    {
     "date": "2026-12-10",
@@ -7705,7 +7732,7 @@
    },
    {
     "date": "2026-12-13",
-    "n": 29
+    "n": 28
    },
    {
     "date": "2026-12-14",
@@ -7725,7 +7752,7 @@
    },
    {
     "date": "2026-12-18",
-    "n": 46
+    "n": 47
    },
    {
     "date": "2026-12-19",
@@ -7745,7 +7772,7 @@
    },
    {
     "date": "2026-12-23",
-    "n": 36
+    "n": 34
    },
    {
     "date": "2026-12-24",
@@ -7753,7 +7780,7 @@
    },
    {
     "date": "2026-12-25",
-    "n": 35
+    "n": 34
    },
    {
     "date": "2026-12-26",
@@ -7914,48 +7941,48 @@
   },
   "profiles_at": "2026-12-24T17:11:35.751791+00:00",
   "since": {
-   "209811713": "2137425499475591551",
-   "50026664": "2137227316795150417",
-   "1290332482374598658": "2136115257143648496",
-   "41258937": "2136877537670070418",
-   "4487645412": "2136246045365424634",
+   "209811713": "2137581176336638061",
+   "50026664": "2137576358616191409",
+   "1290332482374598658": "2137564337271099480",
+   "41258937": "2137564234993049924",
+   "4487645412": "2137581356175532339",
    "54316357": "2133502563500581066",
    "935278274845974528": "2135782487263441127",
    "217462908": "2135865580137726251",
-   "1158139840866791424": "2137264023083114622",
+   "1158139840866791424": "2137581240404291888",
    "702994808181170176": "2133986812083511465",
    "1324374317484793856": "2136088304655220944",
    "6821102": "2137121763599487018",
-   "964227358218649600": "2135864032582054109",
+   "964227358218649600": "2137577332801962056",
    "24683268": "2135698859703591300",
    "1540951016": "2137389116136575346",
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2026-12-28T06:02:52.967516+00:00",
-   "bleepincomputer": "2026-12-28T06:02:52.967516+00:00",
-   "therecord_media": "2026-12-28T06:02:52.967516+00:00",
-   "securityweek": "2026-12-28T06:02:52.967516+00:00",
-   "unit42_intel": "2026-12-28T06:02:52.967516+00:00",
-   "esetresearch": "2026-12-28T06:02:52.967516+00:00",
-   "ciscotalos": "2026-12-28T06:02:52.967516+00:00",
-   "googlecloudsec": "2026-12-28T06:02:52.967516+00:00",
-   "msftsecintel": "2026-12-28T06:02:52.967516+00:00",
-   "vxunderground": "2026-12-28T06:02:52.967516+00:00",
-   "projectzerobugs": "2026-12-28T06:02:52.967516+00:00",
-   "thezdi": "2026-12-28T06:02:52.967516+00:00",
-   "watchtowrcyber": "2026-12-28T06:02:52.967516+00:00",
-   "sans_isc": "2026-12-28T06:02:52.967516+00:00",
-   "cisagov": "2026-12-28T06:02:52.967516+00:00",
-   "enisa_eu": "2026-12-28T06:02:52.967516+00:00",
-   "cert_eu": "2026-12-28T06:02:52.967516+00:00",
-   "shadowserver": "2026-12-28T06:02:52.967516+00:00",
-   "gossithedog": "2026-12-28T06:02:52.967516+00:00",
-   "malwaretechblog": "2026-12-28T06:02:52.967516+00:00"
+   "thehackersnews": "2026-12-28T16:21:34.963394+00:00",
+   "bleepincomputer": "2026-12-28T16:21:34.963394+00:00",
+   "therecord_media": "2026-12-28T16:21:34.963394+00:00",
+   "securityweek": "2026-12-28T16:21:34.963394+00:00",
+   "unit42_intel": "2026-12-28T16:21:34.963394+00:00",
+   "esetresearch": "2026-12-28T16:21:34.963394+00:00",
+   "ciscotalos": "2026-12-28T16:21:34.963394+00:00",
+   "googlecloudsec": "2026-12-28T16:21:34.963394+00:00",
+   "msftsecintel": "2026-12-28T16:21:34.963394+00:00",
+   "vxunderground": "2026-12-28T16:21:34.963394+00:00",
+   "projectzerobugs": "2026-12-28T16:21:34.963394+00:00",
+   "thezdi": "2026-12-28T16:21:34.963394+00:00",
+   "watchtowrcyber": "2026-12-28T16:21:34.963394+00:00",
+   "sans_isc": "2026-12-28T16:21:34.963394+00:00",
+   "cisagov": "2026-12-28T16:21:34.963394+00:00",
+   "enisa_eu": "2026-12-28T16:21:34.963394+00:00",
+   "cert_eu": "2026-12-28T16:21:34.963394+00:00",
+   "shadowserver": "2026-12-28T16:21:34.963394+00:00",
+   "gossithedog": "2026-12-28T16:21:34.963394+00:00",
+   "malwaretechblog": "2026-12-28T16:21:34.963394+00:00"
   },
   "budget": {
    "day": "2026-12-28",
-   "used": 8
+   "used": 29
   },
   "accounts": [
    {
@@ -8041,6 +8068,437 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2137581356175532339",
+    "uid": "4487645412",
+    "cat": "CTI",
+    "at": "2026-12-28T16:08:04.000Z",
+    "text": "Global scans show detectable agentic offensive frameworks increased 113% in late 2026. We currently track 38 platforms, including ARTEX, CyberStrikeAI, and PentAGI, and detail five strategies to deny, detect, block and disrupt automated attacks: https://t.co/U9vnAlIsFv https://t.co/CKJyGS8ENf",
+    "urls": [
+     {
+      "u": "https://t.co/U9vnAlIsFv",
+      "d": "bit.ly/4BLsQcL"
+     },
+     {
+      "u": "https://t.co/CKJyGS8ENf",
+      "d": "pic.x.com/CKJyGS8ENf"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137581240404291888",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-28T16:07:36.000Z",
+    "text": "\"omg Chatguy is spyware!!!\"\n\nDawg, it's fucking take control of your computer to automate tasks and arbitrarily running code on your machine\n\nWhat the fuck is going on inside of your head",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137581176336638061",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-28T16:07:21.000Z",
+    "text": "⚠️ An innocent-looking npm logo was hiding a 64 MB Windows malware installer.\n\nDubbed CryRaster, the supply chain attack delivers CryBound RAT, capable of stealing passwords, crypto wallets and Discord accounts, and hijacking webcams.\n\nRead: https://t.co/AJYXv4iZb2",
+    "urls": [
+     {
+      "u": "https://t.co/AJYXv4iZb2",
+      "d": "thehackernews.com/2026/12/cryras…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Supply chain"
+    ]
+   },
+   {
+    "id": "2137577332801962056",
+    "uid": "964227358218649600",
+    "cat": "Official",
+    "at": "2026-12-28T15:52:05.000Z",
+    "text": "Outdated software can contain exploitable flaws. Promptly installing security updates and patches can keep your systems protected. Start by turning on automatic updates. Keep your equipment game-ready: https://t.co/2u60OB1Wyt https://t.co/H2LSfoC5jI",
+    "urls": [
+     {
+      "u": "https://t.co/2u60OB1Wyt",
+      "d": "go.dhs.gov/5CG"
+     },
+     {
+      "u": "https://t.co/H2LSfoC5jI",
+      "d": "pic.x.com/H2LSfoC5jI"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137576495757594881",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-28T15:48:45.000Z",
+    "text": "⚡ Google bans the use of Gemini to crack widely used encryption, following #OpenAI and Anthropic.\n\nThe move follows talks with the U.S. government amid mounting fears that AI could break the #cryptography protecting the internet.\n\nRead: https://t.co/hd6GLiAMR2",
+    "urls": [
+     {
+      "u": "https://t.co/hd6GLiAMR2",
+      "d": "thehackernews.com/2026/12/google…"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "OpenAI",
+     "cryptography"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137576358616191409",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-28T15:48:12.000Z",
+    "text": "Mistral AI discloses breach, asks users to rotate credentials\nhttps://t.co/rYtCFtMGsQ\n\nhttps://t.co/rYtCFtMGsQ",
+    "urls": [
+     {
+      "u": "https://t.co/rYtCFtMGsQ",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/rYtCFtMGsQ",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2137570306826834363",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-28T15:24:09.000Z",
+    "text": "Anthropic removes Claude app system scanner after backlash\nhttps://t.co/NY187tcmWk\n\nhttps://t.co/NY187tcmWk",
+    "urls": [
+     {
+      "u": "https://t.co/NY187tcmWk",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/NY187tcmWk",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137564634265571429",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-28T15:01:37.000Z",
+    "text": "Omfg bro, I wake up and everyones screaming Claude Chatguy is goop\n\nThese people screaming it's malware don't know anything about goop and would probably fall victim to clickfix\n\nWhatever, fuck it, yeah bro it's goop\n\nI don't even give a fuck anymore. Dario sucks anyway",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137564337271099480",
+    "uid": "1290332482374598658",
+    "cat": "News",
+    "at": "2026-12-28T15:00:26.000Z",
+    "text": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident https://t.co/UlKRJPRe2u",
+    "urls": [
+     {
+      "u": "https://t.co/UlKRJPRe2u",
+      "d": "therecord.media/france-cyberat…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Ransomware"
+    ]
+   },
+   {
+    "id": "2137564234993049924",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-28T15:00:02.000Z",
+    "text": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks https://t.co/dxFjbeAnwz",
+    "urls": [
+     {
+      "u": "https://t.co/dxFjbeAnwz",
+      "d": "securityweek.com/papercut-ng-mf…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Zero-day"
+    ]
+   },
+   {
+    "id": "2137563521835549018",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-28T14:57:12.000Z",
+    "text": "If it was goop, I'd say \"oh yeah that's goop\".\n\nIt's not goop",
+    "urls": [],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137563056561643799",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-28T14:55:21.000Z",
+    "text": "Read the comment section here\n\nIt reminds me of that meme when that guy is like \"Democracy? But the people are retarded\" https://t.co/60Cerm2NuB https://t.co/YfSCSdEtvD",
+    "urls": [
+     {
+      "u": "https://t.co/60Cerm2NuB",
+      "d": "pic.x.com/60Cerm2NuB"
+     },
+     {
+      "u": "https://t.co/YfSCSdEtvD",
+      "d": "x.com/vxunderground/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137559754511720908",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-28T14:42:14.000Z",
+    "text": "Microsoft to disable Exchange Online basic auth by default in January\nhttps://t.co/e3GEj6TFRr\n\nhttps://t.co/e3GEj6TFRr",
+    "urls": [
+     {
+      "u": "https://t.co/e3GEj6TFRr",
+      "d": "bleepingcomputer.com/news/microsoft…"
+     },
+     {
+      "u": "https://t.co/e3GEj6TFRr",
+      "d": "bleepingcomputer.com/news/microsoft…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137541628042568008",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-28T13:30:12.000Z",
+    "text": "Microsoft Teams now lets admins block custom file extensions\nhttps://t.co/SpRiAyQScv\n\nhttps://t.co/SpRiAyQScv",
+    "urls": [
+     {
+      "u": "https://t.co/SpRiAyQScv",
+      "d": "bleepingcomputer.com/news/microsoft…"
+     },
+     {
+      "u": "https://t.co/SpRiAyQScv",
+      "d": "bleepingcomputer.com/news/microsoft…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137536647386259756",
+    "uid": "1290332482374598658",
+    "cat": "News",
+    "at": "2026-12-28T13:10:24.000Z",
+    "text": "A cyberattack on city hall in Krakow, Poland, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services https://t.co/hq0DwwVwLq",
+    "urls": [
+     {
+      "u": "https://t.co/hq0DwwVwLq",
+      "d": "therecord.media/krakow-poland-…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137524953750585568",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-28T12:23:56.000Z",
+    "text": "Academic publishing giant Springer Nature hit by cyberattack\nhttps://t.co/DVSwahEW0H\n\nhttps://t.co/DVSwahEW0H",
+    "urls": [
+     {
+      "u": "https://t.co/DVSwahEW0H",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/DVSwahEW0H",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137523570683351386",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-28T12:18:27.000Z",
+    "text": "Mistral AI Discloses Security Breach Affecting Vibe Users https://t.co/43I5P1S55X",
+    "urls": [
+     {
+      "u": "https://t.co/43I5P1S55X",
+      "d": "securityweek.com/mistral-ai-dis…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2137488247211389122",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-28T09:58:05.000Z",
+    "text": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack https://t.co/HH9zkFsgUF",
+    "urls": [
+     {
+      "u": "https://t.co/HH9zkFsgUF",
+      "d": "securityweek.com/uk-telecommuni…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137482795366621248",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-28T09:36:25.000Z",
+    "text": "Tons of people screaming spyware in the comments and quote posts and shit \n\nThis isn't even like, that bad of information aggregation. This is all standard stuff you can collect with a few API calls on Windows.\n\nIf I had to guess, Anthropic is likely trying to identify individuals who evade bans or use stolen API keys.\n\nI strongly dislike Anthropic, I use abliterated models that doesn't afraid of anything, but realistically this is a drop in the bucket compared to what other software suits (and social media companies) collect from you.\n\nIf anything, I'm surprised they're not collecting more",
+    "urls": [
+     {
+      "u": "https://t.co/mxRmJdlUoD",
+      "d": "x.com/WildVariable01…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2137478701004595583",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-28T09:20:09.000Z",
+    "text": "Blackboard Breach Triggers Global Learning Platform Outage https://t.co/6pum8AJXYW",
+    "urls": [
+     {
+      "u": "https://t.co/6pum8AJXYW",
+      "d": "securityweek.com/blackboard-bre…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2137459168558936377",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-28T08:02:32.000Z",
+    "text": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns https://t.co/hwqaauXVyk",
+    "urls": [
+     {
+      "u": "https://t.co/hwqaauXVyk",
+      "d": "securityweek.com/dutch-court-ba…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2137425499475591551",
     "uid": "209811713",
@@ -8928,378 +9386,76 @@
     "cves": [],
     "kev": [],
     "signals": []
-   },
-   {
-    "id": "2136491003419017600",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-25T15:55:23.000Z",
-    "text": "‼️ Adminer just patched a critical 9.8-rated RCE flaw that lets attackers execute code without logging in.\n\nThe catch? Its official Docker image (100M+ pulls) still ships a vulnerable version.\n\nEven strong passwords won't protect you.\n\nCheck your exposure: https://t.co/S9EpKiL2uM https://t.co/2hsomeHNCt",
-    "urls": [
-     {
-      "u": "https://t.co/S9EpKiL2uM",
-      "d": "thehackernews.com/2026/12/admine…"
-     },
-     {
-      "u": "https://t.co/2hsomeHNCt",
-      "d": "pic.x.com/2hsomeHNCt"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136483550891213238",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-25T15:25:47.000Z",
-    "text": "Security updates removing the Anacron backdoor are now available for Debian, Ubuntu, and Kali Linux.\n\nUsers running affected releases should update immediately.\n\n➡️Full details on the backdoor and how it was concealed: https://t.co/lsvoBok6wS",
-    "urls": [
-     {
-      "u": "https://t.co/lsvoBok6wS",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136483549242884343",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-25T15:25:46.000Z",
-    "text": "🚨 Google finds year-old Anacron backdoor (CVE-2026-159651) allowing attackers with the correct payload to escalate privileges to root.\n\nAffected Linux releases:\n\n• Debian (unstable, testing, experimental)\n• Ubuntu 26.10\n• Kali Linux (rolling)\n\nDebian 13 stable is unaffected.\n\nThe backdoor hides the expected payload's SHA256 hash in a Base64-encoded error message, executing the payload as root only if the hashes match.",
-    "urls": [
-     {
-      "u": "https://t.co/7Tt9RE1yoG",
-      "d": "pic.x.com/7Tt9RE1yoG"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [
-     "CVE-2026-159651"
-    ],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136454440194654612",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-25T13:30:06.000Z",
-    "text": "Prior to this research a friend at an ISP let us borrow a /16 they weren't using, so we had a server with 65,534 IP addresses.\n\nMost internet scanners randomize IP order, so we'd pick up attacks within ~5 mins. Eventually we got \"IP shortage'd\", but was fun while it lasted.",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136450329197854964",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-25T13:13:46.000Z",
-    "text": "Love the idea of setting up an intentionally vulnerable server and then measuring how long it takes to get hacked.\n\nUnrelated, but here's my research from a decade ago where we set up 500 servers and even made a live map that shows the attacker's locations\nhttps://t.co/MIA0JC4HmX https://t.co/VoCeYyc5fE https://t.co/MbqNEPq0LU",
-    "urls": [
-     {
-      "u": "https://t.co/MIA0JC4HmX",
-      "d": "malwaretech.com/2016/10/mappin…"
-     },
-     {
-      "u": "https://t.co/VoCeYyc5fE",
-      "d": "pic.x.com/VoCeYyc5fE"
-     },
-     {
-      "u": "https://t.co/MbqNEPq0LU",
-      "d": "x.com/fredq4s/status…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136446873485394075",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-25T13:00:02.000Z",
-    "text": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw https://t.co/LTmqYz5fzt",
-    "urls": [
-     {
-      "u": "https://t.co/LTmqYz5fzt",
-      "d": "securityweek.com/in-other-news-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136440405180960885",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-25T12:34:20.000Z",
-    "text": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days https://t.co/K9yNU1KGaU",
-    "urls": [
-     {
-      "u": "https://t.co/K9yNU1KGaU",
-      "d": "securityweek.com/cisa-orders-ur…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Zero-day"
-    ]
-   },
-   {
-    "id": "2136434839259590880",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-25T12:12:13.000Z",
-    "text": "Two years of Surfshark One VPN for $54.99 with code inside\nhttps://t.co/PzCXbE3KOx\n\nhttps://t.co/PzCXbE3KOx",
-    "urls": [
-     {
-      "u": "https://t.co/PzCXbE3KOx",
-      "d": "bleepingcomputer.com/offer/deals/tw…"
-     },
-     {
-      "u": "https://t.co/PzCXbE3KOx",
-      "d": "bleepingcomputer.com/offer/deals/tw…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136424224235360330",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-25T11:30:02.000Z",
-    "text": "Three Movable Type Vulnerabilities Exploited in Attacks https://t.co/sjz4dNemeA",
-    "urls": [
-     {
-      "u": "https://t.co/sjz4dNemeA",
-      "d": "securityweek.com/three-movable-…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Exploited in the wild"
-    ]
-   },
-   {
-    "id": "2136406595957346491",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-25T10:19:59.000Z",
-    "text": "See, this is exactly what I'm talking about. They think they're dealing with novel issues no cybersecurity person has ever seen and therefore can't help with.\n\n\"The AI analyzed a service in 2 minutes and built an exploit for it on the fly.\" Sounds like BS, but let's assume it's not.\n\nIn attacks involving zero-day exploits, attackers typically build their exploits ahead of time, then test them against simulated environments.\n\nYou don't get a 2-minute head start while the attacker \"rips open a service\" and \"develops custom exploits on the fly.\" Your infrastructure just gets hacked without warning.\n\nThe situation you proposed is easier to deal with than the kind of zero-day attacks that cybersecurity professionals deal with.\n\nFor the other two, if we want to pretend cybersecurity researchers can't do research, don't know what either of those things are, and can't even use Google, ok. \n\nThat's where we'd have to pull out one of our more elite secret techniques called \"asking someone who is an expert in the technology to explain the problem, then using decades of cybersecurity research to suggest some solutions\".\n\nAlternatively, you can just continue to pretend nobody has dealt with zero-day exploits or data integrity issues before and keep reinventing cybersecurity from first principles. I don't personally mind, I think it's quite hilarious to watch.\n\nOpenAI trying to contain an AI capable of finding zero-day exploits by putting a single paper thin wall between it and the open internet was my favorite sitcom episode. I hope the next season comes out soon.",
-    "urls": [
-     {
-      "u": "https://t.co/2NOxCWBmEI",
-      "d": "x.com/fredq4s/status…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Zero-day"
-    ]
-   },
-   {
-    "id": "2136405584102699423",
-    "uid": "6821102",
-    "cat": "Vulnerabilities",
-    "at": "2026-12-25T10:15:58.000Z",
-    "text": "Wireshark's Distribution Feature https://t.co/0f13moc6Yy https://t.co/SpVAjucYMj",
-    "urls": [
-     {
-      "u": "https://t.co/0f13moc6Yy",
-      "d": "isc.sans.edu/diary/33654"
-     },
-     {
-      "u": "https://t.co/SpVAjucYMj",
-      "d": "pic.x.com/SpVAjucYMj"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136402726988759284",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-25T10:04:37.000Z",
-    "text": "North Korea’s Lazarus hackers are going after encrypted Chrome and Edge passwords.\n\nResearchers uncovered a completely rewritten BLINDINGCAN backdoor deployed alongside tools capable of defeating browser encryption to steal saved passwords and cookies.\n\nRead: https://t.co/o1IS5HTttI",
-    "urls": [
-     {
-      "u": "https://t.co/o1IS5HTttI",
-      "d": "thehackernews.com/2026/12/lazaru…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": true,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136391943601225796",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-25T09:21:46.000Z",
-    "text": "‼️3 critical #wolfSSL authentication bypass flaws with zero CVE IDs.\n\nA researcher demonstrated how clients could bypass mutual TLS (mTLS) authentication on nginx servers using wolfSSL.\n\nThese flaws were patched recently, but CVE-based tracking could miss them.\n\nRunning wolfSSL? Check your exposure: https://t.co/JUSoE4eB0t",
-    "urls": [
-     {
-      "u": "https://t.co/JUSoE4eB0t",
-      "d": "thehackernews.com/2026/12/resear…"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "wolfSSL"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2136359023108829555",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-25T07:10:57.000Z",
-    "text": "UPDATE -- ClickDimensions warns its security breach may extend beyond Dynamics CRM to credentials for 14 third-party connectors, including Shopify, Twilio, Zoom, Google Analytics and Microsoft Teams.\n\nCustomers urged to rotate credentials and audit activity dating back to Dec. 18.\n\nRead: https://t.co/oNbmwoC7KW",
-    "urls": [
-     {
-      "u": "https://t.co/oNbmwoC7KW",
-      "d": "thehackernews.com/2026/12/clickd…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2136356658700017787",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-25T07:01:33.000Z",
-    "text": "⚠️ Researchers forced an #iPhone to open a malicious PDF via AirDrop without a single tap — even in “Contacts Only” mode.\n\nApple patched CVE-2026-114015, but a separate zero-click AirDrop flaw reportedly still works on iOS 27.3.1.\n\nRead: https://t.co/xE5721Jr0Z",
-    "urls": [
-     {
-      "u": "https://t.co/xE5721Jr0Z",
-      "d": "thehackernews.com/2026/12/resear…"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "iPhone"
-    ],
-    "edited": false,
-    "cves": [
-     "CVE-2026-114015"
-    ],
-    "kev": [],
-    "signals": []
    }
   ],
   "digest": {
-   "key": "v1|2137085239436456279,2137121763599487018,2137174711373009012,2137211402024607753,2137221799486296175,2137227316795150417,2137234529937199266,2137240203622564248,2137262675688382779,2137264023083114622,2137264474067484691,2137285165676363848,2137288386092335365,2137358634384584957,2137384681985458594,2137386960243352058,2137389116136575346,2137395974930845946,2137402801777234003,2137407151027175803,2137425499475591551",
-   "overview": "Unauthenticated critical flaws in internet-facing software dominate, with a public exploit for Halo and an unpatched Cacti issue. Also a breach at Mistral AI and telecom data breaches at Vodafone and Rogers.",
+   "key": "v1|2137227316795150417,2137234529937199266,2137240203622564248,2137262675688382779,2137264023083114622,2137264474067484691,2137285165676363848,2137288386092335365,2137358634384584957,2137384681985458594,2137386960243352058,2137389116136575346,2137395974930845946,2137402801777234003,2137407151027175803,2137425499475591551,2137459168558936377,2137478701004595583,2137482795366621248,2137488247211389122,2137523570683351386,2137524953750585568,2137536647386259756,2137541628042568008,2137559754511720908,2137563056561643799,2137563521835549018,2137564234993049924,2137564337271099480,2137564634265571429,2137570306826834363,2137576358616191409,2137576495757594881,2137577332801962056,2137581176336638061,2137581240404291888,2137581356175532339",
+   "overview": "Critical unauthenticated flaws with no or partial patches lead the picture, followed by Mistral's credential-exposing breach, a wave of attacks on organizations, and AI-driven offensive tooling.",
    "themes": [
     {
-     "title": "Mistral AI confirms Vibe sandbox breach",
-     "summary": "The Hacker News reports Mistral AI confirmed a breach of its Vibe sandboxes. Customer GitHub source code, uploaded files, passwords and API keys may have been exposed. Users were notified 50 days later, and Mistral still cannot confirm what was copied.",
-     "posts": [
-      "2137407151027175803"
-     ],
-     "cves": [],
-     "level": "red",
-     "sources": 1
-    },
-    {
-     "title": "Unauthenticated critical flaws in internet-facing software",
-     "summary": "Posts from The Hacker News describe three pre-authentication issues. A CVSS 9.8 Cacti flaw lets attackers create persistent admin accounts and reportedly has no patch yet. A critical Apache ActiveMQ RCE affects brokers with reachable WebSocket connectors, and upgraded deployments may keep vulnerable configurations. A working Halo2Shell exploit went public, and Halo took its hosted PSA platform offline.",
+     "title": "Critical unauthenticated flaws need immediate exposure checks",
+     "summary": "Several sources flag unauthenticated flaws. ActiveMQ CVE-2026-149118 allows code execution without credentials where WebSocket connectors are reachable, even after upgrades. Cacti (CVSS 9.8) lets attackers create admin accounts, with no patch yet. PaperCut NG/MF zero-days are exploited. Halo2Shell is unauthenticated RCE.",
      "posts": [
       "2137402801777234003",
       "2137425499475591551",
+      "2137564234993049924",
       "2137395974930845946"
      ],
      "cves": [
       "CVE-2026-149118"
      ],
-     "level": "orange",
-     "sources": 1
+     "level": "red",
+     "sources": 2
     },
     {
-     "title": "Vodafone and Rogers report customer data breaches",
-     "summary": "BleepingComputer reports two separate telecom breaches. Vodafone's exposed banking details of some UK customers. Rogers warned that a breach affects internet and TV customers. The posts give few technical details.",
+     "title": "Mistral AI breach exposes customer credentials and code",
+     "summary": "Mistral AI confirmed a breach of its Vibe sandboxes, reported by TheHackersNews, BleepinComputer and SecurityWeek. Customer GitHub source code, uploaded files, passwords and API keys may have been exposed. Users were notified about 50 days later, and Mistral cannot yet confirm what was copied. Users are asked to rotate credentials.",
      "posts": [
+      "2137407151027175803",
+      "2137576358616191409",
+      "2137523570683351386"
+     ],
+     "cves": [],
+     "level": "red",
+     "sources": 3
+    },
+    {
+     "title": "Cyberattacks disrupt Vodafone, Krakow city hall and a law firm",
+     "summary": "Several organizations report attacks. Vodafone says its digital business was hit, and a breach exposed banking details of some UK customers. A cyberattack disrupted most electronic services at Krakow city hall. A prominent French law firm confirmed a cyberattack claimed by a ransomware group.",
+     "posts": [
+      "2137488247211389122",
       "2137227316795150417",
-      "2137211402024607753"
+      "2137536647386259756",
+      "2137564337271099480"
+     ],
+     "cves": [],
+     "level": "orange",
+     "sources": 3
+    },
+    {
+     "title": "CryRaster npm supply chain attack delivers CryBound RAT",
+     "summary": "TheHackersNews reports a supply chain attack in which a deceptive npm package hides a 64 MB Windows malware installer. Dubbed CryRaster, it delivers the CryBound RAT, which steals passwords, crypto wallets and Discord accounts and can hijack webcams.",
+     "posts": [
+      "2137581176336638061"
      ],
      "cves": [],
      "level": "orange",
      "sources": 1
     },
     {
-     "title": "Vim flaw allows command execution via malicious file",
-     "summary": "The Hacker News reports a newly disclosed Vim flaw, rated CVSS 8.5, that lets attackers run OS commands when a user opens a malicious file in terminal Vim. Strict modeline protections reportedly do not stop it. Exploitation requires a user to open the file.",
+     "title": "Agentic offensive AI tooling grows; Google restricts Gemini",
+     "summary": "Unit42 reports detectable agentic offensive frameworks rose 113% in late 2026, tracking 38 platforms, and outlines strategies to deny, detect, block and disrupt automated attacks. Separately, Google has banned using Gemini to crack widely used encryption, following OpenAI and Anthropic.",
      "posts": [
-      "2137384681985458594"
+      "2137581356175532339",
+      "2137576495757594881"
      ],
-     "cves": [
-      "CVE-2026-160591"
-     ],
-     "level": "orange",
-     "sources": 1
+     "cves": [],
+     "level": "green",
+     "sources": 2
     }
    ],
-   "based_on": 21,
-   "at": "2026-12-28T06:02:52Z",
+   "based_on": 37,
+   "at": "2026-12-28T16:21:34Z",
    "model": "claude-haiku-5-5"
   }
  },
