@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T06:01:34Z",
+ "generated": "2026-12-30T14:05:03Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1874,
  "counts": {
   "red": 20,
-  "orange": 53,
-  "green": 40
+  "orange": 52,
+  "green": 43
  },
  "sources": [
   {
@@ -56,7 +56,7 @@
    "ransomware": 1,
    "epss_high": 14,
    "epss_known": 65,
-   "news": 47
+   "news": 49
   },
   "timeline": [
    {
@@ -369,7 +369,7 @@
   "signals": [
    {
     "name": "Zero-day",
-    "n": 3
+    "n": 2
    },
    {
     "name": "Exploited in the wild",
@@ -377,7 +377,7 @@
    },
    {
     "name": "Data breach",
-    "n": 14
+    "n": 13
    },
    {
     "name": "Critical flaw",
@@ -402,6 +402,26 @@
      {
       "label": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
       "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+     }
+    ]
+   },
+   {
+    "name": "P7",
+    "n": 1,
+    "links": [
+     {
+      "label": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+     }
+    ]
+   },
+   {
+    "name": "RPG Stealer",
+    "n": 1,
+    "links": [
+     {
+      "label": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
      }
     ]
    }
@@ -456,7 +476,7 @@
   "by_source": [
    {
     "name": "The Hacker News",
-    "n": 27
+    "n": 29
    },
    {
     "name": "BleepingComputer",
@@ -4253,47 +4273,6 @@
    }
   },
   {
-   "id": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-   "type": "news",
-   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "date": "2026-12-28",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
-    }
-   ],
-   "signals": [
-    "Zero-day"
-   ],
-   "actors": [],
-   "score": 40,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Zero-day in the headline",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Attackers are exploiting a critical flaw in self-hosted HaloPSA servers used by IT service providers, after public release of exploit code. Vendor urges affected users to take systems offline.",
-    "sector": "IT services",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
    "type": "news",
    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
@@ -4327,6 +4306,90 @@
    ],
    "ai": {
     "summary": "An intruder accessed Apache Software Foundation internal systems, backups, and stored credentials after entering through a public Apache Syncope demo that exposed administrator credentials. The intrusion was identified December 8.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Initial Access",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "type": "news",
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "date": "2026-12-30",
+   "sources": [
+    "The Record"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Record",
+     "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"
+    }
+   ],
+   "signals": [
+    "Data breach"
+   ],
+   "actors": [],
+   "score": 30,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    },
+    {
+     "label": "Data breach in the headline",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "summary": "A hacker used autonomous AI to scan Uzbekistan's internet infrastructure and reportedly accessed dozens of systems in about 16 hours.",
+    "sector": "Telecommunications",
+    "actors": [],
+    "malware": [],
+    "tactic": "Initial Access",
+    "countries": [
+     "UZ"
+    ]
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "type": "news",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "date": "2026-12-30",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+    }
+   ],
+   "signals": [
+    "Data breach"
+   ],
+   "actors": [],
+   "score": 30,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    },
+    {
+     "label": "Data breach in the headline",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "summary": "The Apache Software Foundation disclosed that attackers breached its internal systems and backups in an early December incident and has reset credentials.",
     "sector": "Technology",
     "actors": [],
     "malware": [],
@@ -4581,47 +4644,6 @@
    }
   },
   {
-   "id": "https://therecord.media/citrix-cyberattack-breach-cloud",
-   "type": "news",
-   "title": "Citrix says breach exposed customers’ device management credentials",
-   "date": "2026-12-29",
-   "sources": [
-    "The Record"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Record",
-     "url": "https://therecord.media/citrix-cyberattack-breach-cloud"
-    }
-   ],
-   "signals": [
-    "Data breach"
-   ],
-   "actors": [],
-   "score": 30,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Data breach in the headline",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "summary": "Citrix said an attacker breached a cloud service on Christmas Eve and stole customer data, potentially exposing credentials and keys used to manage employee devices.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Exfiltration",
-    "countries": []
-   }
-  },
-  {
    "id": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
    "type": "news",
    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
@@ -4708,90 +4730,6 @@
    }
   },
   {
-   "id": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "type": "news",
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "date": "2026-12-28",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
-    }
-   ],
-   "signals": [
-    "Data breach"
-   ],
-   "actors": [],
-   "score": 30,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Data breach in the headline",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "summary": "Paris-based AI company Mistral AI disclosed that attackers accessed customers' Vibe sandboxes in early November. It asked users to rotate their credentials.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Credential Access",
-    "countries": [
-     "FR"
-    ]
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-   "type": "news",
-   "title": "Blackboard confirms security breach behind global LMS outage",
-   "date": "2026-12-28",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
-    }
-   ],
-   "signals": [
-    "Data breach"
-   ],
-   "actors": [],
-   "score": 30,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Data breach in the headline",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "summary": "Blackboard took its global Learning Management System offline after a security breach affected some customer environments. The outage disrupted educational institutions relying on the platform.",
-    "sector": "Education",
-    "actors": [],
-    "malware": [],
-    "tactic": "Impact",
-    "countries": []
-   }
-  },
-  {
    "id": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
    "type": "news",
    "title": "Japan suspends some online services after My Number Portal breach",
@@ -4831,6 +4769,261 @@
     "tactic": "Collection",
     "countries": [
      "JP"
+    ]
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "type": "news",
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "date": "2026-12-30",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    }
+   ],
+   "signals": [],
+   "actors": [
+    "P7"
+   ],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "A data stealer called P7 has infected thousands of iPhones in over 90 countries and territories. It hides its command servers' addresses inside stolen brand logos and can steal passwords, crypto wallet data, and WeChat messages.",
+    "sector": "Consumer",
+    "actors": [],
+    "malware": [
+     "P7"
+    ],
+    "tactic": "Command and Control",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "type": "news",
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "date": "2026-12-30",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "A 12-year-old Linux kernel flaw, named BunkerBuster, lets remote attackers evade host-based IPv6 firewall rules and reach internal or restricted services such as SSH.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Defense Evasion",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "type": "news",
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "date": "2026-12-30",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Coinbase says attackers in a Christmas Day crypto theft incident did not steal any customer funds.",
+    "sector": "Finance",
+    "actors": [],
+    "malware": [],
+    "tactic": "Impact",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "type": "news",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "date": "2026-12-30",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+    }
+   ],
+   "signals": [],
+   "actors": [
+    "RPG Stealer"
+   ],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Researchers at Jamf Threat Labs found a macOS stealer, RPG Stealer, disguised as a Chrome updater. It can take browser passwords, crypto wallet data, and credentials for AI coding tools.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [
+     "RPG Stealer"
+    ],
+    "tactic": "Credential Access",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "type": "news",
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "date": "2026-12-30",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library lets unprivileged local users gain root on default installs of major Linux distributions.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [],
+    "tactic": "Privilege Escalation",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "type": "news",
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "date": "2026-12-30",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Promotional webinar by BleepingComputer and Nord Security on browser-based attacks that compromise corporate accounts without stealing passwords.",
+    "sector": "",
+    "actors": [],
+    "malware": [],
+    "tactic": "",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://therecord.media/slovakia-cyberattack-government-office",
+   "type": "news",
+   "title": "Slovakia confirms cyberattack on government systems",
+   "date": "2026-12-30",
+   "sources": [
+    "The Record"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Record",
+     "url": "https://therecord.media/slovakia-cyberattack-government-office"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Slovakia's Government Office took some services offline as a precaution after a cyberattack on government systems.",
+    "sector": "Government",
+    "actors": [],
+    "malware": [],
+    "tactic": "Impact",
+    "countries": [
+     "SK"
     ]
    }
   },
@@ -5185,41 +5378,6 @@
     "actors": [],
     "malware": [],
     "tactic": "Collection",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://therecord.media/google-gemini-cyberattack-ai",
-   "type": "news",
-   "title": "Testing environment for two AI models penetrated by attacker, Google says",
-   "date": "2026-12-29",
-   "sources": [
-    "The Record"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Record",
-     "url": "https://therecord.media/google-gemini-cyberattack-ai"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "An intruder abused a flaw tied to a Google employee's credential to take copies of the Gemini 4 Hydrogen and Carbon AI models from a testing environment, according to Google.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Exfiltration",
     "countries": []
    }
   },
@@ -5580,76 +5738,6 @@
    }
   },
   {
-   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-   "type": "news",
-   "title": "Microsoft to disable Exchange Online basic auth by default in January",
-   "date": "2026-12-28",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Microsoft warned customers it will turn off SMTP basic authentication for Exchange Online by default starting in late January 2027.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-   "type": "news",
-   "title": "Anthropic removes Claude app system scanner after privacy backlash",
-   "date": "2026-12-28",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Anthropic disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher found an extensive data-collection module called Umber Finch. Users were affected by the privacy concern.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
    "type": "news",
    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
@@ -5798,16 +5886,16 @@
  ],
  "geo": {
   "window_days": 30,
-  "total": 1630,
-  "located": 1472,
+  "total": 1640,
+  "located": 1476,
   "countries": [
    {
     "cc": "US",
-    "n": 654,
+    "n": 656,
     "groups": [
      {
       "name": "n0n",
-      "n": 75
+      "n": 76
      },
      {
       "name": "thegentlemen",
@@ -5821,7 +5909,7 @@
     "sectors": [
      {
       "name": "Healthcare",
-      "n": 145
+      "n": 147
      },
      {
       "name": "Professional Services",
@@ -5835,7 +5923,7 @@
    },
    {
     "cc": "GB",
-    "n": 111,
+    "n": 112,
     "groups": [
      {
       "name": "n0n",
@@ -5899,7 +5987,7 @@
    },
    {
     "cc": "CA",
-    "n": 52,
+    "n": 51,
     "groups": [
      {
       "name": "n0n",
@@ -6030,11 +6118,11 @@
     "n": 34,
     "groups": [
      {
-      "name": "thegentlemen",
-      "n": 6
+      "name": "emperador",
+      "n": 5
      },
      {
-      "name": "emperador",
+      "name": "thegentlemen",
       "n": 5
      },
      {
@@ -6059,7 +6147,7 @@
    },
    {
     "cc": "FR",
-    "n": 27,
+    "n": 28,
     "groups": [
      {
       "name": "alduin",
@@ -6122,6 +6210,38 @@
     ]
    },
    {
+    "cc": "MX",
+    "n": 26,
+    "groups": [
+     {
+      "name": "exodus",
+      "n": 12
+     },
+     {
+      "name": "thegentlemen",
+      "n": 4
+     },
+     {
+      "name": "2027 dataleaks",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Government & Defense",
+      "n": 4
+     },
+     {
+      "name": "Education",
+      "n": 4
+     },
+     {
+      "name": "Financial Services",
+      "n": 4
+     }
+    ]
+   },
+   {
     "cc": "ES",
     "n": 25,
     "groups": [
@@ -6150,38 +6270,6 @@
      {
       "name": "Professional Services",
       "n": 3
-     }
-    ]
-   },
-   {
-    "cc": "MX",
-    "n": 25,
-    "groups": [
-     {
-      "name": "exodus",
-      "n": 11
-     },
-     {
-      "name": "thegentlemen",
-      "n": 4
-     },
-     {
-      "name": "2027 dataleaks",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Government & Defense",
-      "n": 4
-     },
-     {
-      "name": "Education",
-      "n": 4
-     },
-     {
-      "name": "Financial Services",
-      "n": 4
      }
     ]
    },
@@ -6219,7 +6307,7 @@
    },
    {
     "cc": "KR",
-    "n": 18,
+    "n": 17,
     "groups": [
      {
       "name": "metaencryptor",
@@ -6237,7 +6325,7 @@
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 7
+      "n": 6
      },
      {
       "name": "Technology",
@@ -6438,6 +6526,38 @@
     ]
    },
    {
+    "cc": "JP",
+    "n": 11,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 2
+     },
+     {
+      "name": "red john",
+      "n": 1
+     },
+     {
+      "name": "wasp",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 3
+     },
+     {
+      "name": "Healthcare",
+      "n": 2
+     },
+     {
+      "name": "Professional Services",
+      "n": 2
+     }
+    ]
+   },
+   {
     "cc": "TH",
     "n": 11,
     "groups": [
@@ -6466,70 +6586,6 @@
      {
       "name": "Other",
       "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "JP",
-    "n": 10,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "wasp",
-      "n": 1
-     },
-     {
-      "name": "climax inc",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 3
-     },
-     {
-      "name": "Professional Services",
-      "n": 2
-     },
-     {
-      "name": "Technology",
-      "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "SG",
-    "n": 9,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 1
-     },
-     {
-      "name": "safepay",
-      "n": 1
-     },
-     {
-      "name": "syntax",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Energy & Utilities",
-      "n": 2
-     },
-     {
-      "name": "Financial Services",
-      "n": 2
-     },
-     {
-      "name": "Technology",
-      "n": 1
      }
     ]
    },
@@ -6594,6 +6650,38 @@
      {
       "name": "Manufacturing",
       "n": 2
+     }
+    ]
+   },
+   {
+    "cc": "SG",
+    "n": 8,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 1
+     },
+     {
+      "name": "safepay",
+      "n": 1
+     },
+     {
+      "name": "syntax",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Energy & Utilities",
+      "n": 2
+     },
+     {
+      "name": "Financial Services",
+      "n": 2
+     },
+     {
+      "name": "Technology",
+      "n": 1
      }
     ]
    },
@@ -7794,6 +7882,22 @@
     ]
    },
    {
+    "cc": "MM",
+    "n": 1,
+    "groups": [
+     {
+      "name": "nothing",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Education",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "MN",
     "n": 1,
     "groups": [
@@ -7957,7 +8061,7 @@
   "groups": [
    {
     "name": "thegentlemen",
-    "n": 201,
+    "n": 200,
     "last": "2026-12-28",
     "sectors": [
      {
@@ -8000,7 +8104,7 @@
    },
    {
     "name": "n0n",
-    "n": 156,
+    "n": 157,
     "last": "2026-12-30",
     "sectors": [
      {
@@ -8009,7 +8113,7 @@
      },
      {
       "name": "Healthcare",
-      "n": 35
+      "n": 36
      },
      {
       "name": "Financial Services",
@@ -8019,7 +8123,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 75
+      "n": 76
      },
      {
       "cc": "GB",
@@ -8294,49 +8398,6 @@
     "origin": ""
    },
    {
-    "name": "incransom",
-    "n": 34,
-    "last": "2026-12-28",
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 6
-     },
-     {
-      "name": "Professional Services",
-      "n": 5
-     },
-     {
-      "name": "Manufacturing",
-      "n": 4
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 22
-     },
-     {
-      "cc": "CA",
-      "n": 2
-     },
-     {
-      "cc": "CH",
-      "n": 2
-     },
-     {
-      "cc": "KR",
-      "n": 1
-     },
-     {
-      "cc": "AU",
-      "n": 1
-     }
-    ],
-    "about": "INC Ransom is a prolific ransomware-as-a-service operation active since July 2023. It targets healthcare, government, education, and manufacturing in North America and Europe, with no sector excluded. It posted over 200 victims in 2025 alone.",
-    "origin": ""
-   },
-   {
     "name": "vortex",
     "n": 34,
     "last": "2026-12-21",
@@ -8368,6 +8429,49 @@
       "n": 1
      }
     ]
+   },
+   {
+    "name": "incransom",
+    "n": 33,
+    "last": "2026-12-28",
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 6
+     },
+     {
+      "name": "Professional Services",
+      "n": 5
+     },
+     {
+      "name": "Manufacturing",
+      "n": 3
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 22
+     },
+     {
+      "cc": "CH",
+      "n": 2
+     },
+     {
+      "cc": "KR",
+      "n": 1
+     },
+     {
+      "cc": "AU",
+      "n": 1
+     },
+     {
+      "cc": "MY",
+      "n": 1
+     }
+    ],
+    "about": "INC Ransom is a prolific ransomware-as-a-service operation active since July 2023. It targets healthcare, government, education, and manufacturing in North America and Europe, with no sector excluded. It posted over 200 victims in 2025 alone.",
+    "origin": ""
    },
    {
     "name": "redwire",
@@ -8940,9 +9044,21 @@
   "recent": [
    {
     "d": "2026-12-30",
+    "cc": "MM",
+    "g": "nothing",
+    "s": "Education"
+   },
+   {
+    "d": "2026-12-30",
     "cc": "US",
     "g": "n0n",
     "s": "Healthcare"
+   },
+   {
+    "d": "2026-12-30",
+    "cc": "",
+    "g": "sub-rosa",
+    "s": ""
    },
    {
     "d": "2026-12-30",
@@ -8961,6 +9077,18 @@
     "cc": "US",
     "g": "n0n",
     "s": "Healthcare"
+   },
+   {
+    "d": "2026-12-30",
+    "cc": "US",
+    "g": "n0n",
+    "s": "Healthcare"
+   },
+   {
+    "d": "2026-12-30",
+    "cc": "MX",
+    "g": "exodus",
+    "s": "Technology"
    },
    {
     "d": "2026-12-29",
@@ -9153,36 +9281,12 @@
     "cc": "US",
     "g": "n0n",
     "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-29",
-    "cc": "ZA",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-29",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Professional Services"
-   },
-   {
-    "d": "2026-12-29",
-    "cc": "US",
-    "g": "paradox",
-    "s": "Financial Services"
-   },
-   {
-    "d": "2026-12-29",
-    "cc": "JP",
-    "g": "wasp",
-    "s": "Retail & E-Commerce"
    }
   ],
   "days": [
    {
     "date": "2026-11-30",
-    "n": 18
+    "n": 14
    },
    {
     "date": "2026-12-01",
@@ -9270,7 +9374,7 @@
    },
    {
     "date": "2026-12-22",
-    "n": 80
+    "n": 81
    },
    {
     "date": "2026-12-23",
@@ -9294,15 +9398,15 @@
    },
    {
     "date": "2026-12-28",
-    "n": 27
+    "n": 28
    },
    {
     "date": "2026-12-29",
-    "n": 45
+    "n": 53
    },
    {
     "date": "2026-12-30",
-    "n": 4
+    "n": 8
    }
   ]
  },
@@ -9451,15 +9555,15 @@
   },
   "profiles_at": "2026-12-24T17:11:35.751791+00:00",
   "since": {
-   "209811713": "2138144601936683059",
-   "50026664": "2138011429009502220",
+   "209811713": "2138239804445999354",
+   "50026664": "2138273976673603803",
    "1290332482374598658": "2138000437962010763",
-   "41258937": "2138145557675925909",
+   "41258937": "2138199439798059141",
    "4487645412": "2138109072696090809",
    "54316357": "2133502563500581066",
    "935278274845974528": "2135782487263441127",
    "217462908": "2135865580137726251",
-   "1158139840866791424": "2138152216712143158",
+   "1158139840866791424": "2138176030460215688",
    "702994808181170176": "2133986812083511465",
    "1324374317484793856": "2137911469115101265",
    "6821102": "2137936771363262892",
@@ -9469,30 +9573,30 @@
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2026-12-30T06:01:34.853140+00:00",
-   "bleepincomputer": "2026-12-30T06:01:34.853140+00:00",
-   "therecord_media": "2026-12-30T06:01:34.853140+00:00",
-   "securityweek": "2026-12-30T06:01:34.853140+00:00",
-   "unit42_intel": "2026-12-30T06:01:34.853140+00:00",
-   "esetresearch": "2026-12-30T06:01:34.853140+00:00",
-   "ciscotalos": "2026-12-30T06:01:34.853140+00:00",
-   "googlecloudsec": "2026-12-30T06:01:34.853140+00:00",
-   "msftsecintel": "2026-12-30T06:01:34.853140+00:00",
-   "vxunderground": "2026-12-30T06:01:34.853140+00:00",
-   "projectzerobugs": "2026-12-30T06:01:34.853140+00:00",
-   "thezdi": "2026-12-30T06:01:34.853140+00:00",
-   "watchtowrcyber": "2026-12-30T06:01:34.853140+00:00",
-   "sans_isc": "2026-12-30T06:01:34.853140+00:00",
-   "cisagov": "2026-12-30T06:01:34.853140+00:00",
-   "enisa_eu": "2026-12-30T06:01:34.853140+00:00",
-   "cert_eu": "2026-12-30T06:01:34.853140+00:00",
-   "shadowserver": "2026-12-30T06:01:34.853140+00:00",
-   "gossithedog": "2026-12-30T06:01:34.853140+00:00",
-   "malwaretechblog": "2026-12-30T06:01:34.853140+00:00"
+   "thehackersnews": "2026-12-30T14:05:03.422684+00:00",
+   "bleepincomputer": "2026-12-30T14:05:03.422684+00:00",
+   "therecord_media": "2026-12-30T14:05:03.422684+00:00",
+   "securityweek": "2026-12-30T14:05:03.422684+00:00",
+   "unit42_intel": "2026-12-30T14:05:03.422684+00:00",
+   "esetresearch": "2026-12-30T14:05:03.422684+00:00",
+   "ciscotalos": "2026-12-30T14:05:03.422684+00:00",
+   "googlecloudsec": "2026-12-30T14:05:03.422684+00:00",
+   "msftsecintel": "2026-12-30T14:05:03.422684+00:00",
+   "vxunderground": "2026-12-30T14:05:03.422684+00:00",
+   "projectzerobugs": "2026-12-30T14:05:03.422684+00:00",
+   "thezdi": "2026-12-30T14:05:03.422684+00:00",
+   "watchtowrcyber": "2026-12-30T14:05:03.422684+00:00",
+   "sans_isc": "2026-12-30T14:05:03.422684+00:00",
+   "cisagov": "2026-12-30T14:05:03.422684+00:00",
+   "enisa_eu": "2026-12-30T14:05:03.422684+00:00",
+   "cert_eu": "2026-12-30T14:05:03.422684+00:00",
+   "shadowserver": "2026-12-30T14:05:03.422684+00:00",
+   "gossithedog": "2026-12-30T14:05:03.422684+00:00",
+   "malwaretechblog": "2026-12-30T14:05:03.422684+00:00"
   },
   "budget": {
    "day": "2026-12-30",
-   "used": 12
+   "used": 23
   },
   "accounts": [
    {
@@ -9578,6 +9682,246 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2138273976673603803",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-30T14:00:17.000Z",
+    "text": "Apache Software Foundation discloses breach, resets credentials\nhttps://t.co/EKQjFshOS8\n\nhttps://t.co/EKQjFshOS8",
+    "urls": [
+     {
+      "u": "https://t.co/EKQjFshOS8",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/EKQjFshOS8",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2138266358228144468",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-30T13:30:01.000Z",
+    "text": "🔓Attackers don't always need to steal passwords to compromise corporate accounts.\n\nJoin our webinar to learn how browser-based attacks expose gaps in traditional security defenses.\n\n📅 January 14 | 12 PM ET\n\n🎯 https://t.co/1wDZPS3Iyw\n#webinar #cybersecurity https://t.co/xs1w5bPSzV",
+    "urls": [
+     {
+      "u": "https://t.co/1wDZPS3Iyw",
+      "d": "bleepingcomputer.com/rd/109/"
+     },
+     {
+      "u": "https://t.co/xs1w5bPSzV",
+      "d": "pic.x.com/xs1w5bPSzV"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "cybersecurity",
+     "webinar"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2138256823245271165",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-30T12:52:08.000Z",
+    "text": "26-year-old Linux glibc flaw gives hackers root on most distros\nhttps://t.co/hhkXHKNO8s\n\nhttps://t.co/hhkXHKNO8s",
+    "urls": [
+     {
+      "u": "https://t.co/hhkXHKNO8s",
+      "d": "bleepingcomputer.com/news/linux/26-…"
+     },
+     {
+      "u": "https://t.co/hhkXHKNO8s",
+      "d": "bleepingcomputer.com/news/linux/26-…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2138245274929594388",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-30T12:06:14.000Z",
+    "text": "H&R Block Deluxe + State 2026 drops to $40 ahead of tax season\nhttps://t.co/LmRlMGedGM\n\nhttps://t.co/LmRlMGedGM",
+    "urls": [
+     {
+      "u": "https://t.co/LmRlMGedGM",
+      "d": "bleepingcomputer.com/offer/deals/ha…"
+     },
+     {
+      "u": "https://t.co/LmRlMGedGM",
+      "d": "bleepingcomputer.com/offer/deals/ha…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2138239804445999354",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-30T11:44:30.000Z",
+    "text": "🚨 A fake Chrome update can let hackers access your logged-in accounts without anything appearing on your Mac’s screen.\n\nNew #macOS malware RPG Stealer also steals passwords, crypto wallet data and credentials for Claude Code, Codex and GitHub Copilot.\n\nRead more ↓ https://t.co/BLqQFVL2BW",
+    "urls": [
+     {
+      "u": "https://t.co/BLqQFVL2BW",
+      "d": "thehackernews.com/2026/12/new-ma…"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "macOS"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2138202986312548582",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-30T09:18:12.000Z",
+    "text": "Coinbase says Christmas Day hack didn't affect customer funds\nhttps://t.co/lNSgJViDZp\n\nhttps://t.co/lNSgJViDZp",
+    "urls": [
+     {
+      "u": "https://t.co/lNSgJViDZp",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/lNSgJViDZp",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2138199439798059141",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-30T09:04:06.000Z",
+    "text": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December https://t.co/HPX1g2eSx1",
+    "urls": [
+     {
+      "u": "https://t.co/HPX1g2eSx1",
+      "d": "securityweek.com/wyoming-become…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2138189245638664405",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-30T08:23:36.000Z",
+    "text": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks https://t.co/fO57efZ06P",
+    "urls": [
+     {
+      "u": "https://t.co/fO57efZ06P",
+      "d": "securityweek.com/critical-byted…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Exploited in the wild"
+    ]
+   },
+   {
+    "id": "2138183350372499746",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2026-12-30T08:00:10.000Z",
+    "text": "🚨 Thousands of iPhones infected across 90+ countries and territories.\n\nThe P7 malware uses Nike, Facebook and Telegram logos to conceal its command-and-control servers while stealing passwords, crypto wallet data and private messages.\n\nHere's how the attack works: https://t.co/k3P3TrM6uO",
+    "urls": [
+     {
+      "u": "https://t.co/k3P3TrM6uO",
+      "d": "thehackernews.com/2026/12/thousa…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2138176030460215688",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2026-12-30T07:31:05.000Z",
+    "text": "UTF-7 was used a few years back by a suspected state-sponsored malware campaign deriving from India.\n\nThe payload was UTF-7 encoded and proved to be a collosal pain in the ass for detection because not very many applications (including newer versions of .NET) support it.\n\nCan't flag a script as malware if you can't parse it\n\nUTF-7 is cool and badass.",
+    "urls": [
+     {
+      "u": "https://t.co/ZU13JSPguN",
+      "d": "x.com/tahabiyikli/st…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2138174277438345497",
+    "uid": "41258937",
+    "cat": "News",
+    "at": "2026-12-30T07:24:07.000Z",
+    "text": "ezTaxReturn Data Breach Impacts 2.6 Million People https://t.co/AKKDNcA8ds",
+    "urls": [
+     {
+      "u": "https://t.co/AKKDNcA8ds",
+      "d": "securityweek.com/eztaxreturn-da…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Data breach"
+    ]
+   },
    {
     "id": "2138152216712143158",
     "uid": "1158139840866791424",
@@ -11988,116 +12332,51 @@
     "signals": [
      "Data breach"
     ]
-   },
-   {
-    "id": "2137174711373009012",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-27T13:12:12.000Z",
-    "text": "AutoCAD with seven industry toolsets is $289.97 for a year at StackCommerce\nhttps://t.co/g6xZxihjGp\n\nhttps://t.co/g6xZxihjGp",
-    "urls": [
-     {
-      "u": "https://t.co/g6xZxihjGp",
-      "d": "bleepingcomputer.com/offer/deals/au…"
-     },
-     {
-      "u": "https://t.co/g6xZxihjGp",
-      "d": "bleepingcomputer.com/offer/deals/au…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2137121763599487018",
-    "uid": "6821102",
-    "cat": "Vulnerabilities",
-    "at": "2026-12-27T09:41:48.000Z",
-    "text": "Wireshark 5.0.1 Released https://t.co/k6qiVW0n4g https://t.co/Mq1nIkS5OH",
-    "urls": [
-     {
-      "u": "https://t.co/k6qiVW0n4g",
-      "d": "isc.sans.edu/diary/33656"
-     },
-     {
-      "u": "https://t.co/Mq1nIkS5OH",
-      "d": "pic.x.com/Mq1nIkS5OH"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2137085239436456279",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-27T07:16:40.000Z",
-    "text": "Because people asked, and keep telling me stupid shit, I'll share something with all of you.\n\nI have a rare medical condition called Erythrodermic psoriasis.\n\nA lot of people have Psoriasis, or it's sister Eczema, but mine is psoriasis cranked up to dangerous fuck off levels.\n\nBasically, any psoriasis that covers like, 10% or more of your body is considered severe. Mine covers roughly 80% of my body.\n\nI have Psoriasis completely covering my:\n- Feet\n- Ankles \n- Calves\n- Knees (front and back)\n- Thighs\n- Private parts\n- Hips\n- Lower back \n- Middle back\n- Stomach\n- Collar bone area\n- Hands\n- Wrist\n- Forearm\n- Bicep area\n- Neck\n- Scalp\n\nThe only place I do not have it, for reasons literally body knows, is my upper back and my chest.\n\nMy psoriasis is so severe, it cracks, bleeds, fluids ooze out of it. Anything touching it hurts. If it's warm out, it itches and burns. If it's cold out, it dries up, bleeds, oozes.\n\nInterestingly also, for reasons many do not understand, is that I was not born with this. When I was younger I got Strep Throat and there is like, a 1/300000000 chance it somehow activates some weird genes in your body and your body suddenly thinks your body is the Strep Virus, or something, and begins to attack it trying to kill your skin.\n\nMy psoriasis is so severe, it makes physical intimacy painful, wearing clothes painful, showering painful, laying down to sleep painful, .. It makes my entire existence painful.\n\nI have seen dozens of doctors and dermatologists and specialists. I have taken probably hundreds of different medications. My psoriasis is resistant to virtually everything. The only thing that actually \"treats it\" is by turning my immune system off.\n\nIt's so rare, that there has been times I've gone to doctors for something unrelated and the doctor is like YO WHAT THE FUCK IS THIS SHIT? YO TOMMY LOOK AT THIS FUCKIN DUDE, HES ALL FUCKED UP. Then they call in the nurses too to look at my rare condition.\n\nI've had doctors tell me I should just get on disability because I'm so cooked. I said nah I'm not soft blooded. I thought being on disability for a skin disease was lame when there are probably people worse off.\n\nAnyway, the only thing that works is by basically shutting down my immune system with weird shots of mystery goo. It is like black magic. My skin heals. My skin is soft. Nothing hurts. Showers feel amazing. Sex doesn't hurt. I can go outside and not look like a freak. But, unfortunately, because my immune system is effectively turned off, I am EXTREMELY susceptible to illness.\n\nFrom my mystery goo shots I've been hospitalized for pneumonia 3 times. I've contracted influenza dozen of times, even during the summer like a loser. I've had strep throat months in a row back to back. It's also done other weird stuff like make my bones brittle, including my teeth.\n\nOnce I get tired of being sick I say, fuck it I don't give a fuck, give me the oof owie skin again, and once mystery goo shots stop, I am in nonstop pain. Then I say, fuck it, give me mystery goo shots again.\n\nBut, I was gifted by God a medicine called Otezla which cured me. My pain was gone and I wasn't sick. I was so happy I wanted to cry, but it's thousands of dollars a month, my health insurance company kept fighting me over it saying I didn't need it because it's \"cosmetic\", I always had tons of paperwork to do. I ended up fucking up on some paperwork and then they refused to help me out with the meds. So, for the time being I'm on some other different mystery goo.\n\nThis mystery goo is giving me nodular acne, my skin is super super thin, so if I so much as bump into something I have a big ass bruise, and it's giving me other weird problems I don't feel like explaining. I now have to stop this mystery goo.\n\nYeah, so that's my life. I am constantly juggling either being in nonstop agony pain, or hiding so I don't get sick. It is not cool and it is not badass.\n\nPlease don't say some dumb shit like HAVE U TRIED EATING LESS BREAD? Dawg, this is a fucking genetic disorder. If bread was the fucking problem Id stop bread this split nanosecond I knew that was the problem. I promise you I have tried EVERYTHING. You think I like being in pain nonstop? No, I don't. It fucking sucks and it's also super embarrassing to have.\n\nOkay, that's why I get sick a lot. I usually choose mystery goo shots and praying I don't get sick. I just hide in my room",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
    }
   ],
   "digest": {
-   "key": "v1|2137796413136285777,2137811330430271899,2137818915996832177,2137824754182623614,2137826948055175586,2137831774646403387,2137840598006497710,2137864352485052897,2137872757908267011,2137883633989902530,2137888599525720507,2137891025003950148,2137893542345506816,2137896775159779518,2137897196293177766,2137904695058587952,2137904927145869654,2137905026634776814,2137911467726762166,2137911469115101265,2137922446741176334,2137927421022122245,2137928389721829438,2137936771363262892,2137941484976632224,2137944053782347978,2137945488527925403,2137946821276397902,2137950035148935252,2137952041016193431,2137953038883074548,2137961286331936871,2137967052904120766,2137971775568810494,2137985164420788276,2137985699282317474,2137989330886934982,2137991503427301497,2138000437962010763,2138011429009502220,2138017988242809199,2138029046164337039,2138034082369913338,2138064531599266134,2138100262048817343,2138102883245854910,2138109072696090809,2138119132918985058,2138122913018777849,2138130459670221217,2138144601936683059,2138145557675925909,2138149545523503242,2138150332203250008,2138152216712143158",
-   "overview": "Active exploitation of edge and business software flaws, breaches at Citrix, Apache and Red Hat, and a Google AI code theft dominate; several posts are non-security content and were excluded.",
+   "key": "v1|2137922446741176334,2137927421022122245,2137928389721829438,2137936771363262892,2137941484976632224,2137944053782347978,2137945488527925403,2137946821276397902,2137950035148935252,2137952041016193431,2137953038883074548,2137961286331936871,2137967052904120766,2137971775568810494,2137985164420788276,2137985699282317474,2137989330886934982,2137991503427301497,2138000437962010763,2138011429009502220,2138017988242809199,2138029046164337039,2138034082369913338,2138064531599266134,2138100262048817343,2138102883245854910,2138109072696090809,2138119132918985058,2138122913018777849,2138130459670221217,2138144601936683059,2138145557675925909,2138149545523503242,2138150332203250008,2138152216712143158,2138174277438345497,2138176030460215688,2138183350372499746,2138189245638664405,2138199439798059141,2138202986312548582,2138239804445999354,2138245274929594388,2138256823245271165,2138266358228144468,2138273976673603803",
+   "overview": "Actively exploited enterprise zero-days lead the picture, followed by breaches at Apache and Google and new malware campaigns hitting Macs, iPhones and developer credentials.",
    "themes": [
     {
-     "title": "Actively exploited edge and VPN zero-days",
-     "summary": "CISA confirmed the SonicWall SMA1000 authentication bypass (CVE-2026-152654) is exploited and added it to KEV. watchTowr says its clients were warned 11 days earlier. Separately, PaperCut patched seven flaws used in zero-day attacks. The Hacker News reports CISA flagged four exploited vulnerabilities, including one tied to the W3C breach, with federal patches due Jan 1.",
+     "title": "Exploited zero-days in PaperCut, HaloPSA and CISA list",
+     "summary": "PaperCut patched seven flaws used in zero-day attacks, per BleepingComputer and SecurityWeek. HaloPSA's Halo2Shell zero-day was exploited one day after disclosure. TheHackersNews reports CISA flagged four actively exploited vulnerabilities, including a critical flaw tied to a W3C breach, with federal patch deadline of Jan 1.",
      "posts": [
-      "2137840598006497710",
-      "2137911467726762166",
       "2138011429009502220",
-      "2138144601936683059"
-     ],
-     "cves": [
-      "CVE-2026-152654"
-     ],
-     "level": "red",
-     "sources": 3
-    },
-    {
-     "title": "Exploited RCE in AI agents and business software",
-     "summary": "Hackers are actively exploiting a CVSS 10.0 remote code execution flaw in ByteDance's UI-TARS AI agent, and three npm packages remain vulnerable after the GitHub patch. HaloPSA's zero-day Halo2Shell was exploited one day after disclosure. A critical unauthenticated RCE in Laravel Livewire was patched, with no workaround.",
-     "posts": [
-      "2137818915996832177",
-      "2137991503427301497",
       "2138130459670221217",
-      "2137891025003950148"
+      "2138144601936683059",
+      "2138119132918985058"
      ],
      "cves": [],
      "level": "red",
      "sources": 3
     },
     {
-     "title": "Citrix, Apache and Red Hat platform breaches",
-     "summary": "Citrix disclosed a breach of a cloud service and urged customers to rotate credentials, as stolen data may expose keys used to manage employee devices. Apache Software Foundation says an attacker exploited its identity management software through a public demo to reach internal systems and backups. Red Hat took Ansible Galaxy offline after a security breach.",
+     "title": "Critical ByteDance AI agent RCE exploited; glibc root flaw",
+     "summary": "BleepingComputer and SecurityWeek report hackers are exploiting a critical remote code execution flaw in a ByteDance AI agent. Separately, BleepingComputer reports a 26-year-old Linux glibc flaw that gives attackers root on most distributions. The posts do not say the glibc flaw is being exploited.",
      "posts": [
-      "2137824754182623614",
-      "2137905026634776814",
+      "2137991503427301497",
+      "2138189245638664405",
+      "2138256823245271165"
+     ],
+     "cves": [],
+     "level": "red",
+     "sources": 2
+    },
+    {
+     "title": "Apache Software Foundation breached via identity software flaw",
+     "summary": "TheHackersNews and BleepingComputer both report that Apache Software Foundation was breached. Per TheHackersNews, an attacker exploited a flaw in Apache's identity management software through a public demo, reaching internal systems, backups and stored credentials. BleepingComputer says the foundation reset credentials in response.",
+     "posts": [
       "2138102883245854910",
-      "2138100262048817343"
+      "2138273976673603803"
      ],
      "cves": [],
      "level": "orange",
-     "sources": 4
+     "sources": 2
     },
     {
-     "title": "Google Gemini model code stolen via credential",
-     "summary": "Google confirmed that attackers stole code for Gemini 4 Hydrogen and Carbon from a cloud testing environment. Multiple outlets report that an employee credential flaw enabled the breach. Reporting says the attacker is still being identified, and it is unknown whether AI tools were used.",
+     "title": "Google confirms theft of Gemini 4 model code",
+     "summary": "Multiple outlets, including TheHackersNews, TheRecord and BleepingComputer, report Google confirmed attackers stole code for Gemini 4 Hydrogen and Carbon models during a Christmas cyberattack. The posts say an employee credential weakness let intruders breach a cloud testing environment. BleepingComputer notes it is unknown whether AI tools were used.",
      "posts": [
       "2137946821276397902",
       "2137941484976632224",
@@ -12108,20 +12387,20 @@
      "sources": 3
     },
     {
-     "title": "Malware campaigns: SynkLoader, HTA lures, Com extortion",
-     "summary": "Unit 42 reports SynkLoader, delivered through fake IT support scams, now uses batch and MSI droppers to run a portable Python backdoor and exfiltrate 28 file types to cloud storage. Separately, fake PDF-to-Excel HTA lures deliver a 64-bit RMM implant. Unit 42 also tracked six Com-affiliated clusters running identity-focused extortion using OAuth token theft and malicious browser extensions.",
+     "title": "New malware targeting macOS, iPhones and developers",
+     "summary": "TheHackersNews reports a fake Chrome update delivering RPG Stealer, a macOS malware that takes passwords, crypto wallet data and developer tool credentials. It also reports P7 malware infecting thousands of iPhones across 90+ countries. Unit 42 reports SynkLoader delivered via batch and MSI droppers that run a Python backdoor and exfiltrate files.",
      "posts": [
-      "2138109072696090809",
-      "2138034082369913338",
-      "2138064531599266134"
+      "2138239804445999354",
+      "2138183350372499746",
+      "2138109072696090809"
      ],
      "cves": [],
      "level": "green",
-     "sources": 1
+     "sources": 2
     }
    ],
-   "based_on": 55,
-   "at": "2026-12-30T06:01:34Z",
+   "based_on": 46,
+   "at": "2026-12-30T14:05:03Z",
    "model": "claude-haiku-5-5"
   }
  },
