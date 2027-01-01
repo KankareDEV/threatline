@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T20:52:47Z",
+ "generated": "2027-01-01T02:39:13Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1883,
  "counts": {
   "red": 27,
-  "orange": 53,
+  "orange": 54,
   "green": 42
  },
  "sources": [
@@ -23,7 +23,7 @@
   },
   {
    "name": "CVE Program (CVSS)",
-   "ok": true
+   "ok": false
   },
   {
    "name": "BleepingComputer",
@@ -56,13 +56,9 @@
    "ransomware": 1,
    "epss_high": 13,
    "epss_known": 72,
-   "news": 49
+   "news": 50
   },
   "timeline": [
-   {
-    "date": "2026-12-01",
-    "n": 0
-   },
    {
     "date": "2026-12-02",
     "n": 0
@@ -182,6 +178,10 @@
    {
     "date": "2026-12-31",
     "n": 1
+   },
+   {
+    "date": "2027-01-01",
+    "n": 0
    }
   ],
   "severity": [
@@ -306,21 +306,6 @@
   ],
   "deadlines": [
    {
-    "cve": "CVE-2026-152654",
-    "title": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-    "due": "2026-12-31"
-   },
-   {
-    "cve": "CVE-2026-139968",
-    "title": "Six Apart Movable Type Code Injection Vulnerability",
-    "due": "2026-12-31"
-   },
-   {
-    "cve": "CVE-2026-155261",
-    "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-    "due": "2026-12-31"
-   },
-   {
     "cve": "CVE-2020-15175",
     "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
     "due": "2027-01-01"
@@ -364,6 +349,21 @@
     "cve": "CVE-2026-13403",
     "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
     "due": "2027-01-02"
+   },
+   {
+    "cve": "CVE-2026-107101",
+    "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+    "due": "2027-01-02"
+   },
+   {
+    "cve": "CVE-2026-94182",
+    "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+    "due": "2027-01-02"
+   },
+   {
+    "cve": "CVE-2026-149566",
+    "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "due": "2027-01-02"
    }
   ],
   "signals": [
@@ -376,8 +376,12 @@
     "n": 2
    },
    {
+    "name": "Ransomware",
+    "n": 1
+   },
+   {
     "name": "Data breach",
-    "n": 10
+    "n": 11
    },
    {
     "name": "Critical flaw",
@@ -491,7 +495,7 @@
   "by_source": [
    {
     "name": "The Hacker News",
-    "n": 29
+    "n": 30
    },
    {
     "name": "BleepingComputer",
@@ -2068,61 +2072,6 @@
    }
   },
   {
-   "id": "CVE-2026-151754",
-   "type": "vuln",
-   "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "cve": "CVE-2026-151754",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "date": "2026-12-17",
-   "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-20",
-   "epss": 0.07256,
-   "cvss": {
-    "score": 9.2,
-    "version": "4.0",
-    "severity": "CRITICAL",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
-    }
-   ],
-   "cwes": [
-    "CWE-78",
-    "CWE-306"
-   ],
-   "score": 67,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 7% chance of exploitation in 30 days",
-     "points": 2
-    },
-    {
-     "label": "CVSS 9.2 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Email security appliance",
-    "summary": "Someone with web access to the device, no login needed, can run system commands on it, possibly gaining full control. Anyone running this email gateway should act urgently."
-   }
-  },
-  {
    "id": "CVE-2026-156441",
    "type": "vuln",
    "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
@@ -2336,60 +2285,6 @@
    "ai": {
     "what": "Business phone and collaboration system",
     "summary": "A logged-in user can upload a booby-trapped file that runs code on the server, exposing sensitive data, changing settings and disrupting services. Administrators of business phone systems should patch quickly."
-   }
-  },
-  {
-   "id": "CVE-2026-133146",
-   "type": "vuln",
-   "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "cve": "CVE-2026-133146",
-   "vendor": "Ping Identity",
-   "product": "PingAM",
-   "date": "2026-12-17",
-   "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-20",
-   "epss": 0.02874,
-   "cvss": {
-    "score": 9.5,
-    "version": "4.0",
-    "severity": "CRITICAL",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
-    }
-   ],
-   "cwes": [
-    "CWE-184"
-   ],
-   "score": 66,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 3% chance of exploitation in 30 days",
-     "points": 1
-    },
-    {
-     "label": "CVSS 9.5 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Single sign-on and access management software",
-    "summary": "Attackers can register a reserved account name and briefly gain access they should not have. Affects default, unprotected sign-up setups; those running them should fix or restrict self-registration promptly."
    }
   },
   {
@@ -2749,6 +2644,57 @@
    }
   },
   {
+   "id": "CVE-2026-151754",
+   "type": "vuln",
+   "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "cve": "CVE-2026-151754",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "date": "2026-12-17",
+   "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-20",
+   "epss": 0.07256,
+   "cvss": {
+    "score": 9.2,
+    "version": "4.0",
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    }
+   ],
+   "cwes": [
+    "CWE-78",
+    "CWE-306"
+   ],
+   "score": 62,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 7% chance of exploitation in 30 days",
+     "points": 2
+    },
+    {
+     "label": "CVSS 9.2 critical severity",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "Email security appliance",
+    "summary": "Someone with web access to the device, no login needed, can run system commands on it, possibly gaining full control. Anyone running this email gateway should act urgently."
+   }
+  },
+  {
    "id": "CVE-2026-156442",
    "type": "vuln",
    "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
@@ -2965,33 +2911,33 @@
    }
   },
   {
-   "id": "CVE-2026-154269",
+   "id": "CVE-2026-133146",
    "type": "vuln",
-   "title": "Drupal Core Missing Authorization Vulnerability",
-   "cve": "CVE-2026-154269",
-   "vendor": "Drupal",
-   "product": "Core",
+   "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "cve": "CVE-2026-133146",
+   "vendor": "Ping Identity",
+   "product": "PingAM",
    "date": "2026-12-17",
-   "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+   "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "due": "2026-12-20",
-   "epss": 0.23955,
+   "epss": 0.02874,
    "cvss": {
-    "score": 5.3,
-    "version": "3.1",
-    "severity": "MEDIUM",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-    "by": "CISA"
+    "score": 9.5,
+    "version": "4.0",
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
+    "by": "CNA"
    },
    "ransomware": false,
    "links": [
     {
      "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
     }
    ],
    "cwes": [
-    "CWE-862"
+    "CWE-184"
    ],
    "score": 61,
    "level": "orange",
@@ -3001,17 +2947,17 @@
      "points": 50
     },
     {
-     "label": "EPSS 24% chance of exploitation in 30 days",
-     "points": 6
+     "label": "EPSS 3% chance of exploitation in 30 days",
+     "points": 1
     },
     {
-     "label": "Added in the last 14 days",
-     "points": 5
+     "label": "CVSS 9.5 critical severity",
+     "points": 10
     }
    ],
    "ai": {
-    "what": "Website content management system",
-    "summary": "Anyone on the internet, without logging in, can view information that should stay restricted on affected websites. Site owners and administrators should apply the update promptly."
+    "what": "Single sign-on and access management software",
+    "summary": "Attackers can register a reserved account name and briefly gain access they should not have. Affects default, unprotected sign-up setups; those running them should fix or restrict self-registration promptly."
    }
   },
   {
@@ -3726,6 +3672,52 @@
    "ai": {
     "what": "Content management system for websites",
     "summary": "A low-privileged user can make the server send requests on their behalf, bypassing controls and reading data they should not see. Website teams running it should patch."
+   }
+  },
+  {
+   "id": "CVE-2026-154269",
+   "type": "vuln",
+   "title": "Drupal Core Missing Authorization Vulnerability",
+   "cve": "CVE-2026-154269",
+   "vendor": "Drupal",
+   "product": "Core",
+   "date": "2026-12-17",
+   "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-20",
+   "epss": 0.23955,
+   "cvss": {
+    "score": 5.3,
+    "version": "3.1",
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "by": "CISA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    }
+   ],
+   "cwes": [
+    "CWE-862"
+   ],
+   "score": 56,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 24% chance of exploitation in 30 days",
+     "points": 6
+    }
+   ],
+   "ai": {
+    "what": "Website content management system",
+    "summary": "Anyone on the internet, without logging in, can view information that should stay restricted on affected websites. Site owners and administrators should apply the update promptly."
    }
   },
   {
@@ -4501,6 +4493,52 @@
     "actors": [],
     "malware": [],
     "tactic": "Initial Access",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "type": "news",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "date": "2027-01-01",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [],
+   "ransomware": true,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+    }
+   ],
+   "signals": [
+    "Ransomware",
+    "Data breach"
+   ],
+   "actors": [],
+   "score": 45,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    },
+    {
+     "label": "Ransomware in the headline",
+     "points": 15
+    },
+    {
+     "label": "Data breach in the headline",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "summary": "A weekly roundup of cybercrime news covering an FBI data breach, OpenSSH fixes, AI-run ransomware, abuse of remote support tools, and a wallet upgrade that cost users millions.",
+    "sector": "",
+    "actors": [],
+    "malware": [],
+    "tactic": "",
     "countries": []
    }
   },
@@ -5418,6 +5456,43 @@
    }
   },
   {
+   "id": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "type": "news",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "date": "2026-12-31",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "cves": [],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+    }
+   ],
+   "signals": [],
+   "actors": [],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "Virginia's governor declared a state of emergency over escalating AI-fueled cyberattacks targeting state agencies and the threats they face.",
+    "sector": "Government",
+    "actors": [],
+    "malware": [],
+    "tactic": "Impact",
+    "countries": [
+     "US"
+    ]
+   }
+  },
+  {
    "id": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
    "type": "news",
    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
@@ -6206,59 +6281,24 @@
     "tactic": "Exfiltration",
     "countries": []
    }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-   "type": "news",
-   "title": "Wyoming declares state of emergency after flood of cyberattacks",
-   "date": "2026-12-29",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Wyoming declared a state of emergency after a series of cyberattacks, the latest hitting state government systems this month.",
-    "sector": "Government",
-    "actors": [],
-    "malware": [],
-    "tactic": "Impact",
-    "countries": []
-   }
   }
  ],
  "geo": {
   "window_days": 30,
-  "total": 1607,
-  "located": 1444,
+  "total": 1538,
+  "located": 1384,
   "countries": [
    {
     "cc": "US",
-    "n": 635,
+    "n": 589,
     "groups": [
-     {
-      "name": "n0n",
-      "n": 75
-     },
      {
       "name": "thegentlemen",
       "n": 62
+     },
+     {
+      "name": "n0n",
+      "n": 57
      },
      {
       "name": "2027 dataleaks",
@@ -6268,25 +6308,25 @@
     "sectors": [
      {
       "name": "Healthcare",
-      "n": 141
+      "n": 129
      },
      {
       "name": "Professional Services",
-      "n": 106
+      "n": 97
      },
      {
-      "name": "Manufacturing",
-      "n": 57
+      "name": "Technology",
+      "n": 53
      }
     ]
    },
    {
     "cc": "GB",
-    "n": 110,
+    "n": 108,
     "groups": [
      {
       "name": "n0n",
-      "n": 45
+      "n": 43
      },
      {
       "name": "2027 dataleaks",
@@ -6300,7 +6340,7 @@
     "sectors": [
      {
       "name": "Retail & E-Commerce",
-      "n": 36
+      "n": 34
      },
      {
       "name": "Professional Services",
@@ -6314,7 +6354,7 @@
    },
    {
     "cc": "DE",
-    "n": 71,
+    "n": 69,
     "groups": [
      {
       "name": "thegentlemen",
@@ -6339,22 +6379,22 @@
       "n": 12
      },
      {
-      "name": "Professional Services",
-      "n": 8
+      "name": "Other",
+      "n": 7
      }
     ]
    },
    {
     "cc": "CA",
-    "n": 50,
+    "n": 48,
     "groups": [
-     {
-      "name": "n0n",
-      "n": 12
-     },
      {
       "name": "braincipher",
       "n": 11
+     },
+     {
+      "name": "n0n",
+      "n": 10
      },
      {
       "name": "thegentlemen",
@@ -6372,7 +6412,7 @@
      },
      {
       "name": "Technology",
-      "n": 6
+      "n": 5
      }
     ]
    },
@@ -6410,7 +6450,7 @@
    },
    {
     "cc": "BR",
-    "n": 39,
+    "n": 40,
     "groups": [
      {
       "name": "thegentlemen",
@@ -6442,7 +6482,7 @@
    },
    {
     "cc": "AU",
-    "n": 36,
+    "n": 35,
     "groups": [
      {
       "name": "2027 dataleaks",
@@ -6468,13 +6508,13 @@
      },
      {
       "name": "Retail & E-Commerce",
-      "n": 4
+      "n": 3
      }
     ]
    },
    {
     "cc": "IT",
-    "n": 33,
+    "n": 32,
     "groups": [
      {
       "name": "emperador",
@@ -6698,7 +6738,7 @@
    },
    {
     "cc": "NL",
-    "n": 15,
+    "n": 14,
     "groups": [
      {
       "name": "booba project",
@@ -6724,38 +6764,6 @@
      },
      {
       "name": "Healthcare",
-      "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "PH",
-    "n": 14,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 4
-     },
-     {
-      "name": "qilin",
-      "n": 2
-     },
-     {
-      "name": "soulgroup",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 3
-     },
-     {
-      "name": "Government & Defense",
-      "n": 2
-     },
-     {
-      "name": "Manufacturing",
       "n": 2
      }
     ]
@@ -6816,6 +6824,38 @@
      },
      {
       "name": "Technology",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "cc": "PH",
+    "n": 13,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 4
+     },
+     {
+      "name": "soulgroup",
+      "n": 2
+     },
+     {
+      "name": "qilin",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "n": 3
+     },
+     {
+      "name": "Government & Defense",
+      "n": 2
+     },
+     {
+      "name": "Manufacturing",
       "n": 2
      }
     ]
@@ -6885,38 +6925,6 @@
     ]
    },
    {
-    "cc": "TH",
-    "n": 11,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 4
-     },
-     {
-      "name": "lamashtu",
-      "n": 3
-     },
-     {
-      "name": "qilin",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 3
-     },
-     {
-      "name": "Hospitality",
-      "n": 2
-     },
-     {
-      "name": "Other",
-      "n": 2
-     }
-    ]
-   },
-   {
     "cc": "CN",
     "n": 10,
     "groups": [
@@ -6945,6 +6953,38 @@
      {
       "name": "Professional Services",
       "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "TH",
+    "n": 10,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 4
+     },
+     {
+      "name": "lamashtu",
+      "n": 2
+     },
+     {
+      "name": "qilin",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Hospitality",
+      "n": 2
+     },
+     {
+      "name": "Manufacturing",
+      "n": 2
+     },
+     {
+      "name": "Other",
+      "n": 2
      }
     ]
    },
@@ -7297,38 +7337,6 @@
     ]
    },
    {
-    "cc": "CZ",
-    "n": 5,
-    "groups": [
-     {
-      "name": "n0n",
-      "n": 1
-     },
-     {
-      "name": "memory hole",
-      "n": 1
-     },
-     {
-      "name": "thegentlemen",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 2
-     },
-     {
-      "name": "Manufacturing",
-      "n": 2
-     },
-     {
-      "name": "Hospitality",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "FI",
     "n": 5,
     "groups": [
@@ -7521,6 +7529,38 @@
     ]
    },
    {
+    "cc": "CZ",
+    "n": 4,
+    "groups": [
+     {
+      "name": "n0n",
+      "n": 1
+     },
+     {
+      "name": "memory hole",
+      "n": 1
+     },
+     {
+      "name": "thegentlemen",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 2
+     },
+     {
+      "name": "Hospitality",
+      "n": 1
+     },
+     {
+      "name": "Manufacturing",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "IE",
     "n": 4,
     "groups": [
@@ -7580,38 +7620,6 @@
      },
      {
       "name": "Professional Services",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "RO",
-    "n": 4,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 1
-     },
-     {
-      "name": "safepay",
-      "n": 1
-     },
-     {
-      "name": "m3rx",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "n": 2
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 1
-     },
-     {
-      "name": "Other",
       "n": 1
      }
     ]
@@ -7732,6 +7740,34 @@
      },
      {
       "name": "Manufacturing",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "RO",
+    "n": 3,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 1
+     },
+     {
+      "name": "safepay",
+      "n": 1
+     },
+     {
+      "name": "m3rx",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "n": 2
+     },
+     {
+      "name": "Retail & E-Commerce",
       "n": 1
      }
     ]
@@ -7972,22 +8008,6 @@
     "sectors": [
      {
       "name": "Financial Services",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "AI",
-    "n": 1,
-    "groups": [
-     {
-      "name": "qilin",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
       "n": 1
      }
     ]
@@ -8313,22 +8333,6 @@
     ]
    },
    {
-    "cc": "PS",
-    "n": 1,
-    "groups": [
-     {
-      "name": "qilin",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Transportation",
-      "n": 1
-     }
-    ]
-   },
-   {
     "cc": "RE",
     "n": 1,
     "groups": [
@@ -8454,47 +8458,6 @@
     "origin": ""
    },
    {
-    "name": "n0n",
-    "n": 156,
-    "last": "2026-12-30",
-    "sectors": [
-     {
-      "name": "Retail & E-Commerce",
-      "n": 52
-     },
-     {
-      "name": "Healthcare",
-      "n": 36
-     },
-     {
-      "name": "Financial Services",
-      "n": 15
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 75
-     },
-     {
-      "cc": "GB",
-      "n": 45
-     },
-     {
-      "cc": "CA",
-      "n": 12
-     },
-     {
-      "cc": "FR",
-      "n": 3
-     },
-     {
-      "cc": "ZA",
-      "n": 2
-     }
-    ]
-   },
-   {
     "name": "2027 dataleaks",
     "n": 146,
     "last": "2026-12-29",
@@ -8536,31 +8499,72 @@
     ]
    },
    {
-    "name": "qilin",
-    "n": 101,
+    "name": "n0n",
+    "n": 131,
     "last": "2026-12-30",
     "sectors": [
      {
-      "name": "Professional Services",
-      "n": 19
+      "name": "Retail & E-Commerce",
+      "n": 38
      },
      {
-      "name": "Manufacturing",
-      "n": 16
+      "name": "Healthcare",
+      "n": 36
      },
      {
-      "name": "Technology",
-      "n": 13
+      "name": "Financial Services",
+      "n": 15
      }
     ],
     "countries": [
      {
       "cc": "US",
-      "n": 44
+      "n": 57
+     },
+     {
+      "cc": "GB",
+      "n": 43
+     },
+     {
+      "cc": "CA",
+      "n": 10
+     },
+     {
+      "cc": "FR",
+      "n": 3
+     },
+     {
+      "cc": "ZA",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "name": "qilin",
+    "n": 89,
+    "last": "2026-12-30",
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 15
+     },
+     {
+      "name": "Technology",
+      "n": 13
+     },
+     {
+      "name": "Other",
+      "n": 12
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 39
      },
      {
       "cc": "DE",
-      "n": 7
+      "n": 6
      },
      {
       "cc": "GB",
@@ -8623,13 +8627,9 @@
    },
    {
     "name": "rhysida",
-    "n": 42,
+    "n": 41,
     "last": "2026-12-30",
     "sectors": [
-     {
-      "name": "Government & Defense",
-      "n": 6
-     },
      {
       "name": "Healthcare",
       "n": 6
@@ -8637,6 +8637,10 @@
      {
       "name": "Technology",
       "n": 6
+     },
+     {
+      "name": "Manufacturing",
+      "n": 5
      }
     ],
     "countries": [
@@ -8708,39 +8712,6 @@
     "origin": ""
    },
    {
-    "name": "vortex",
-    "n": 34,
-    "last": "2026-12-21",
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 25
-     },
-     {
-      "name": "Manufacturing",
-      "n": 2
-     },
-     {
-      "name": "Government & Defense",
-      "n": 1
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 24
-     },
-     {
-      "cc": "DE",
-      "n": 2
-     },
-     {
-      "cc": "ES",
-      "n": 1
-     }
-    ]
-   },
-   {
     "name": "booba project",
     "n": 33,
     "last": "2026-12-29",
@@ -8783,12 +8754,12 @@
    },
    {
     "name": "redwire",
-    "n": 30,
+    "n": 29,
     "last": "2026-12-26",
     "sectors": [
      {
       "name": "Healthcare",
-      "n": 18
+      "n": 17
      },
      {
       "name": "Financial Services",
@@ -8802,7 +8773,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 27
+      "n": 26
      },
      {
       "cc": "IN",
@@ -8817,49 +8788,6 @@
       "n": 1
      }
     ]
-   },
-   {
-    "name": "incransom",
-    "n": 28,
-    "last": "2026-12-28",
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 5
-     },
-     {
-      "name": "Professional Services",
-      "n": 3
-     },
-     {
-      "name": "Manufacturing",
-      "n": 3
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 19
-     },
-     {
-      "cc": "CH",
-      "n": 2
-     },
-     {
-      "cc": "KR",
-      "n": 1
-     },
-     {
-      "cc": "AU",
-      "n": 1
-     },
-     {
-      "cc": "MY",
-      "n": 1
-     }
-    ],
-    "about": "INC Ransom is a prolific ransomware-as-a-service operation active since July 2023. It targets healthcare, government, education, and manufacturing in North America and Europe, with no sector excluded. It posted over 200 victims in 2025 alone.",
-    "origin": ""
    },
    {
     "name": "everest",
@@ -8902,6 +8830,49 @@
      }
     ],
     "about": "Everest collects and analyzes victim information, focusing on customer privacy data, financial information, databases and payment card data. It leaks stolen data on the darknet and threatens to keep files and publish data if victims do not make contact.",
+    "origin": ""
+   },
+   {
+    "name": "incransom",
+    "n": 27,
+    "last": "2026-12-28",
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 5
+     },
+     {
+      "name": "Manufacturing",
+      "n": 3
+     },
+     {
+      "name": "Professional Services",
+      "n": 2
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 18
+     },
+     {
+      "cc": "CH",
+      "n": 2
+     },
+     {
+      "cc": "KR",
+      "n": 1
+     },
+     {
+      "cc": "AU",
+      "n": 1
+     },
+     {
+      "cc": "MY",
+      "n": 1
+     }
+    ],
+    "about": "INC Ransom is a prolific ransomware-as-a-service operation active since July 2023. It targets healthcare, government, education, and manufacturing in North America and Europe, with no sector excluded. It posted over 200 victims in 2025 alone.",
     "origin": ""
    },
    {
@@ -9060,15 +9031,15 @@
    },
    {
     "name": "play",
-    "n": 21,
+    "n": 20,
     "last": "2026-12-28",
     "sectors": [
      {
-      "name": "Other",
-      "n": 3
+      "name": "Professional Services",
+      "n": 2
      },
      {
-      "name": "Professional Services",
+      "name": "Other",
       "n": 2
      },
      {
@@ -9102,8 +9073,41 @@
     "origin": ""
    },
    {
+    "name": "vortex",
+    "n": 20,
+    "last": "2026-12-21",
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 14
+     },
+     {
+      "name": "Government & Defense",
+      "n": 1
+     },
+     {
+      "name": "Manufacturing",
+      "n": 1
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 12
+     },
+     {
+      "cc": "DE",
+      "n": 2
+     },
+     {
+      "cc": "ES",
+      "n": 1
+     }
+    ]
+   },
+   {
     "name": "safepay",
-    "n": 19,
+    "n": 18,
     "last": "2026-12-22",
     "sectors": [
      {
@@ -9112,7 +9116,7 @@
      },
      {
       "name": "Manufacturing",
-      "n": 4
+      "n": 3
      },
      {
       "name": "Professional Services",
@@ -9121,15 +9125,15 @@
     ],
     "countries": [
      {
-      "cc": "US",
-      "n": 3
-     },
-     {
       "cc": "DE",
       "n": 3
      },
      {
       "cc": "ES",
+      "n": 2
+     },
+     {
+      "cc": "US",
       "n": 2
      },
      {
@@ -9266,41 +9270,6 @@
     ]
    },
    {
-    "name": "akira",
-    "n": 16,
-    "last": "2026-12-14",
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 4
-     },
-     {
-      "name": "Technology",
-      "n": 2
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 2
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 7
-     },
-     {
-      "cc": "IT",
-      "n": 2
-     },
-     {
-      "cc": "GB",
-      "n": 1
-     }
-    ],
-    "about": "Akira emerged in March 2023 and has speculated ties to the former Conti group. Its first version was C++ and later versions are Rust-based. Initial access has involved brute-force attempts on single-factor Cisco VPNs and several CVEs. Some affiliates reportedly overlap with Snatch and BlackByte.",
-    "origin": ""
-   },
-   {
     "name": "gorgona",
     "n": 16,
     "last": "2026-12-17",
@@ -9408,9 +9377,54 @@
       "n": 1
      }
     ]
+   },
+   {
+    "name": "exodus",
+    "n": 14,
+    "last": "2026-12-30",
+    "sectors": [
+     {
+      "name": "Education",
+      "n": 4
+     },
+     {
+      "name": "Government & Defense",
+      "n": 3
+     },
+     {
+      "name": "Financial Services",
+      "n": 3
+     }
+    ],
+    "countries": [
+     {
+      "cc": "MX",
+      "n": 12
+     },
+     {
+      "cc": "AR",
+      "n": 1
+     },
+     {
+      "cc": "BR",
+      "n": 1
+     }
+    ]
    }
   ],
   "recent": [
+   {
+    "d": "2026-12-31",
+    "cc": "US",
+    "g": "iah6477",
+    "s": "Agriculture and Food Production"
+   },
+   {
+    "d": "2026-12-31",
+    "cc": "BR",
+    "g": "kodot",
+    "s": "Education"
+   },
    {
     "d": "2026-12-31",
     "cc": "",
@@ -9638,28 +9652,12 @@
     "cc": "US",
     "g": "booba project",
     "s": "Energy & Utilities"
-   },
-   {
-    "d": "2026-12-29",
-    "cc": "US",
-    "g": "booba project",
-    "s": "Other"
-   },
-   {
-    "d": "2026-12-29",
-    "cc": "US",
-    "g": "booba project",
-    "s": "Other"
    }
   ],
   "days": [
    {
-    "date": "2026-12-01",
-    "n": 14
-   },
-   {
     "date": "2026-12-02",
-    "n": 105
+    "n": 48
    },
    {
     "date": "2026-12-03",
@@ -9775,7 +9773,11 @@
    },
    {
     "date": "2026-12-31",
-    "n": 6
+    "n": 8
+   },
+   {
+    "date": "2027-01-01",
+    "n": 0
    }
   ]
  },
@@ -9924,15 +9926,15 @@
   },
   "profiles_at": "2026-12-31T20:52:47.686115+00:00",
   "since": {
-   "209811713": "2138656085196276115",
-   "50026664": "2138714862561743318",
+   "209811713": "2138819240811753632",
+   "50026664": "2138741269346017468",
    "1290332482374598658": "2138647701533131240",
    "41258937": "2138658942901227911",
-   "4487645412": "2138726973992026473",
+   "4487645412": "2138767926178017346",
    "54316357": "2133502563500581066",
    "935278274845974528": "2135782487263441127",
    "217462908": "2135865580137726251",
-   "1158139840866791424": "2138734174454390892",
+   "1158139840866791424": "2138826972180644145",
    "702994808181170176": "2133986812083511465",
    "1324374317484793856": "2138601506714607821",
    "6821102": "2138616632062967926",
@@ -9942,30 +9944,30 @@
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2026-12-31T20:52:47.686115+00:00",
-   "bleepincomputer": "2026-12-31T20:52:47.686115+00:00",
-   "therecord_media": "2026-12-31T20:52:47.686115+00:00",
-   "securityweek": "2026-12-31T20:52:47.686115+00:00",
-   "unit42_intel": "2026-12-31T20:52:47.686115+00:00",
-   "esetresearch": "2026-12-31T20:52:47.686115+00:00",
-   "ciscotalos": "2026-12-31T20:52:47.686115+00:00",
-   "googlecloudsec": "2026-12-31T20:52:47.686115+00:00",
-   "msftsecintel": "2026-12-31T20:52:47.686115+00:00",
-   "vxunderground": "2026-12-31T20:52:47.686115+00:00",
-   "projectzerobugs": "2026-12-31T20:52:47.686115+00:00",
-   "thezdi": "2026-12-31T20:52:47.686115+00:00",
-   "watchtowrcyber": "2026-12-31T20:52:47.686115+00:00",
-   "sans_isc": "2026-12-31T20:52:47.686115+00:00",
-   "cisagov": "2026-12-31T20:52:47.686115+00:00",
-   "enisa_eu": "2026-12-31T20:52:47.686115+00:00",
-   "cert_eu": "2026-12-31T20:52:47.686115+00:00",
-   "shadowserver": "2026-12-31T20:52:47.686115+00:00",
-   "gossithedog": "2026-12-31T20:52:47.686115+00:00",
-   "malwaretechblog": "2026-12-31T20:52:47.686115+00:00"
+   "thehackersnews": "2027-01-01T02:39:13.309988+00:00",
+   "bleepincomputer": "2027-01-01T02:39:13.309988+00:00",
+   "therecord_media": "2027-01-01T02:39:13.309988+00:00",
+   "securityweek": "2027-01-01T02:39:13.309988+00:00",
+   "unit42_intel": "2027-01-01T02:39:13.309988+00:00",
+   "esetresearch": "2027-01-01T02:39:13.309988+00:00",
+   "ciscotalos": "2027-01-01T02:39:13.309988+00:00",
+   "googlecloudsec": "2027-01-01T02:39:13.309988+00:00",
+   "msftsecintel": "2027-01-01T02:39:13.309988+00:00",
+   "vxunderground": "2027-01-01T02:39:13.309988+00:00",
+   "projectzerobugs": "2027-01-01T02:39:13.309988+00:00",
+   "thezdi": "2027-01-01T02:39:13.309988+00:00",
+   "watchtowrcyber": "2027-01-01T02:39:13.309988+00:00",
+   "sans_isc": "2027-01-01T02:39:13.309988+00:00",
+   "cisagov": "2027-01-01T02:39:13.309988+00:00",
+   "enisa_eu": "2027-01-01T02:39:13.309988+00:00",
+   "cert_eu": "2027-01-01T02:39:13.309988+00:00",
+   "shadowserver": "2027-01-01T02:39:13.309988+00:00",
+   "gossithedog": "2027-01-01T02:39:13.309988+00:00",
+   "malwaretechblog": "2027-01-01T02:39:13.309988+00:00"
   },
   "budget": {
-   "day": "2026-12-31",
-   "used": 41
+   "day": "2027-01-01",
+   "used": 4
   },
   "accounts": [
    {
@@ -10051,6 +10053,110 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2138826972180644145",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2027-01-01T02:37:42.000Z",
+    "text": "Genie: you have 3 wishes\nMe: i wish to lose 3 wishes\n\nThe genie when he realizes he stores his wishes as UINT32 https://t.co/W0xy8TtrrO",
+    "urls": [
+     {
+      "u": "https://t.co/W0xy8TtrrO",
+      "d": "pic.x.com/W0xy8TtrrO"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2138819240811753632",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2027-01-01T02:06:59.000Z",
+    "text": "⚡ Before you start breaking your #NewYear's resolutions, here's what hackers have been breaking.\n\n▪ FBI breach: 100K+ exposed\n▪ $36M crypto heist\n▪ Record OpenSSH fixes\n▪ Suspected AI-run ransomware\n▪ 14K+ forum accounts leaked\n▪ HTTPS interception risk\n▪ AI agent security flaws\n\nThe first ThreatsDay of 2027 — all 20 stories: https://t.co/99cqy3tARw",
+    "urls": [
+     {
+      "u": "https://t.co/99cqy3tARw",
+      "d": "thehackernews.com/2027/01/threat…"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "NewYear"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": [
+     "Ransomware",
+     "Data breach"
+    ]
+   },
+   {
+    "id": "2138767926178017346",
+    "uid": "4487645412",
+    "cat": "CTI",
+    "at": "2026-12-31T22:43:04.000Z",
+    "text": "Fake software portals are spreading #malware through a signed installer. It drops a trojanized Electron app that starts a DLL sideloading chain, with C2 tied to #SnappyClient, and a parallel WebView2 client. Details: https://t.co/BrPa4AheZg https://t.co/6kzT1grvDj",
+    "urls": [
+     {
+      "u": "https://t.co/BrPa4AheZg",
+      "d": "bit.ly/3VRVbyY"
+     },
+     {
+      "u": "https://t.co/6kzT1grvDj",
+      "d": "pic.x.com/6kzT1grvDj"
+     },
+     {
+      "u": "https://t.co/6kzT1grvDj",
+      "d": "pic.x.com/6kzT1grvDj"
+     },
+     {
+      "u": "https://t.co/6kzT1grvDj",
+      "d": "pic.x.com/6kzT1grvDj"
+     },
+     {
+      "u": "https://t.co/6kzT1grvDj",
+      "d": "pic.x.com/6kzT1grvDj"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "SnappyClient",
+     "malware"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2138741269346017468",
+    "uid": "50026664",
+    "cat": "News",
+    "at": "2026-12-31T20:57:09.000Z",
+    "text": "Virginia declares state of emergency over escalating AI cyberattacks\nhttps://t.co/GkmyHem3Cx\n\nhttps://t.co/GkmyHem3Cx",
+    "urls": [
+     {
+      "u": "https://t.co/GkmyHem3Cx",
+      "d": "bleepingcomputer.com/news/security/…"
+     },
+     {
+      "u": "https://t.co/GkmyHem3Cx",
+      "d": "bleepingcomputer.com/news/security/…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2138734174454390892",
     "uid": "1158139840866791424",
@@ -12759,252 +12865,89 @@
     "signals": [
      "Data breach"
     ]
-   },
-   {
-    "id": "2137735078029496597",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-29T02:18:54.000Z",
-    "text": "Uploaded 120,000 malwares to the internet today.\n\nThis is all-natural, locally sourced malware, antibiotic free.\n\nIt is safe for human consumption",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2137682853353624018",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-28T22:51:23.000Z",
-    "text": "Japan suspends some online services after My Number Portal breach\nhttps://t.co/yVeYHUhrTV\n\nhttps://t.co/yVeYHUhrTV",
-    "urls": [
-     {
-      "u": "https://t.co/yVeYHUhrTV",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/yVeYHUhrTV",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2137676740868690093",
-    "uid": "4487645412",
-    "cat": "CTI",
-    "at": "2026-12-28T22:27:05.000Z",
-    "text": "What connects a fake #TRON #USDT AML checker, a crypto game and a wallet demo? We traced all three to a shared backend and uncovered seven sites that domain-only hunts would miss. The common thread? /enc/start and /send_log. More info at: https://t.co/m1Cfmap0Bs https://t.co/beMlCQYwXO",
-    "urls": [
-     {
-      "u": "https://t.co/m1Cfmap0Bs",
-      "d": "bit.ly/3YSMAwI"
-     },
-     {
-      "u": "https://t.co/beMlCQYwXO",
-      "d": "pic.x.com/beMlCQYwXO"
-     },
-     {
-      "u": "https://t.co/beMlCQYwXO",
-      "d": "pic.x.com/beMlCQYwXO"
-     },
-     {
-      "u": "https://t.co/beMlCQYwXO",
-      "d": "pic.x.com/beMlCQYwXO"
-     },
-     {
-      "u": "https://t.co/beMlCQYwXO",
-      "d": "pic.x.com/beMlCQYwXO"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "TRON",
-     "USDT"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2137664376261759106",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-28T21:37:57.000Z",
-    "text": "Blackboard confirms security breach behind global LMS outage\nhttps://t.co/F0DMRwcl9F\n\nhttps://t.co/F0DMRwcl9F",
-    "urls": [
-     {
-      "u": "https://t.co/F0DMRwcl9F",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/F0DMRwcl9F",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2137663407088431397",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-28T21:34:06.000Z",
-    "text": "Ugh, you guys, just stay out of goop city, okay? You're fresh blood. You're easily spooped. I understand it can be spoopy.\n\nGo back to your vibe coding, it'll be okay.",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2137661624529895736",
-    "uid": "4487645412",
-    "cat": "CTI",
-    "at": "2026-12-28T21:27:01.000Z",
-    "text": "Following community disclosures about malicious web pages impersonating gaming console emulators, we investigated a Go RAT and cryptocurrency miner campaign. Details at https://t.co/42Uuu5IiEJ https://t.co/tKNbDcIois",
-    "urls": [
-     {
-      "u": "https://t.co/42Uuu5IiEJ",
-      "d": "bit.ly/4DuEElw"
-     },
-     {
-      "u": "https://t.co/tKNbDcIois",
-      "d": "pic.x.com/tKNbDcIois"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2137658688974606436",
-    "uid": "1540951016",
-    "cat": "Researchers",
-    "at": "2026-12-28T21:15:21.000Z",
-    "text": "Isn't there a symptom ofAlzheimer's where people lose recent memories and sort of revert back to an earlier version of themselves? \n\nWould certainly explain why the US seems to be reliving the cold war + red scare. Either way, definitely need age caps for all elected officials.",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
    }
   ],
   "digest": {
-   "key": "v1|2138395525502136511,2138406833731563672,2138412366962594168,2138419632692232392,2138444032263258385,2138445075600584759,2138461157195125116,2138463094536040594,2138463494152339790,2138470224059920555,2138502271885537505,2138535466140061972,2138550276512452893,2138554635166298595,2138555949757640928,2138558189365067819,2138559077110423778,2138559078872006689,2138578915006247161,2138584242812821914,2138588274083999855,2138601506714607821,2138604763004719361,2138609161071931603,2138616632062967926,2138621573170917425,2138647701533131240,2138647815811125751,2138656085196276115,2138658942901227911,2138663981615026597,2138670129051246876,2138687386112454762,2138697905167073478,2138700853045342320,2138707275200057825,2138714862561743318,2138726973992026473,2138731222478266572,2138734174454390892",
-   "overview": "Actively exploited enterprise flaws lead the picture, alongside vendor breaches, AI-enabled attacks on finance, malicious developer packages, and a push to move off weakened cryptography.",
+   "key": "v1|2138470224059920555,2138502271885537505,2138535466140061972,2138550276512452893,2138554635166298595,2138555949757640928,2138558189365067819,2138559077110423778,2138559078872006689,2138578915006247161,2138584242812821914,2138588274083999855,2138601506714607821,2138604763004719361,2138609161071931603,2138616632062967926,2138621573170917425,2138647701533131240,2138647815811125751,2138656085196276115,2138658942901227911,2138663981615026597,2138670129051246876,2138687386112454762,2138697905167073478,2138700853045342320,2138707275200057825,2138714862561743318,2138726973992026473,2138731222478266572,2138734174454390892,2138741269346017468,2138767926178017346,2138819240811753632,2138826972180644145",
+   "overview": "Key risks this week: CISA-flagged exploited enterprise flaws with a near-term patch deadline, breaches at ZeroTier and Zoho, AI-enabled attacks hitting banks, and active malware campaigns.",
    "themes": [
     {
-     "title": "Actively exploited enterprise and AI-agent flaws",
-     "summary": "CISA flagged eight actively exploited flaws in Trellix HX, VMware vCenter and PaperCut, with federal patching due Jan. 2. SecurityWeek reports a third vCenter flaw exploited in two months. AI-assisted actors probed HaloPSA 24 days before the Halo2Shell flaw went public, and a critical ByteDance AI agent flaw is being exploited.",
+     "title": "CISA flags eight exploited enterprise flaws",
+     "summary": "CISA flagged eight actively exploited vulnerabilities in Trellix HX, VMware vCenter and PaperCut, including a CVSS 10.0 flaw and zero-day exploitation. Federal agencies must patch six of the eight by Jan. 2. SecurityWeek reports a third vCenter flaw exploited within two months.",
      "posts": [
       "2138558189365067819",
-      "2138584242812821914",
-      "2138444032263258385",
-      "2138470224059920555"
+      "2138584242812821914"
      ],
      "cves": [],
      "level": "red",
      "sources": 2
     },
     {
-     "title": "Zoho and ZeroTier vendor breaches",
-     "summary": "Zoho confirmed hackers stole customer data after social engineering compromised two employee accounts; SecurityWeek and The Hacker News report it, with affected customer numbers undisclosed. ZeroTier confirmed a breach tied to a suspected zero-day that may have exposed hosted controller keys, and urges users to recreate networks and reset MFA.",
+     "title": "ZeroTier and Zoho breaches, GitHub CI/CD flaw",
+     "summary": "ZeroTier confirmed a breach tied to a suspected zero-day that may have exposed hosted controller keys, and urges customers to recreate networks and reset MFA. Zoho confirmed a breach via compromised employee accounts, with BleepinComputer and SecurityWeek both reporting customer data exfiltration through social engineering. GitHub patched a control-plane flaw that could have compromised CI/CD workflows, with details ",
      "posts": [
-      "2138445075600584759",
       "2138656085196276115",
-      "2138578915006247161"
+      "2138647815811125751",
+      "2138578915006247161",
+      "2138604763004719361"
      ],
      "cves": [],
      "level": "red",
-     "sources": 2
-    },
-    {
-     "title": "AI-enabled attacks hitting banks and AI labs",
-     "summary": "At least 18 banks in six European countries restricted online services over two weeks amid fears of AI-enabled cyberattacks. Anthropic said it blocked an attack similar to the one behind Google's Gemini source code theft, with no evidence of data, code or model theft.",
-     "posts": [
-      "2138621573170917425",
-      "2138559077110423778",
-      "2138670129051246876"
-     ],
-     "cves": [],
-     "level": "orange",
      "sources": 3
     },
     {
-     "title": "Malicious PyPI and npm packages target developers",
-     "summary": "More than 50 malicious PyPI packages over 12 days abused a build-backend hook to plant admins, patch live processes and steal databases and bot tokens. Unit42 separately tracked an npm infostealer and described correlating process, command-line and network data to separate malicious activity from developer work.",
+     "title": "AI-enabled attacks pressure banks and AI tools",
+     "summary": "At least 18 European banks in six countries restricted online services over two weeks amid fears of AI-enabled attacks. Anthropic says it blocked a similar attack to the one behind a Google Gemini source code theft, with no evidence of data loss. A critical ByteDance AI agent vulnerability is reported as exploited, and Virginia declared a state of emergency over escalating AI cyberattacks.",
      "posts": [
-      "2138419632692232392",
+      "2138621573170917425",
+      "2138559077110423778",
+      "2138470224059920555",
+      "2138741269346017468"
+     ],
+     "cves": [],
+     "level": "red",
+     "sources": 4
+    },
+    {
+     "title": "Active malware campaigns targeting users and developers",
+     "summary": "Unit42 reports fake software portals distributing malware via a signed installer that sideloads a trojanized Electron app, with C2 tied to SnappyClient. Unit42 also describes Encore, a Windows family that hijacks AI coding assistants and runs as a RAT, with 48 samples and 16 versions in under 60 hours. Unit42 separately covers an npm infostealer and how to separate malicious runs from developer activity.",
+     "posts": [
+      "2138726973992026473",
+      "2138767926178017346",
       "2138707275200057825"
      ],
      "cves": [],
      "level": "green",
      "sources": 1
-    },
-    {
-     "title": "Weakened cryptography prompts migration to post-quantum",
-     "summary": "NSA and CISA urge organizations to accelerate moving off three cryptographic algorithms as AI-assisted codebreaking advances. BleepingComputer reports NSA confirmed weaknesses in ECC, DSA and Diffie-Hellman, making this a longer-term migration rather than an immediate patch.",
-     "posts": [
-      "2138463094536040594",
-      "2138406833731563672"
-     ],
-     "cves": [],
-     "level": "green",
-     "sources": 2
     }
    ],
-   "based_on": 40,
-   "at": "2026-12-31T20:52:47Z",
+   "based_on": 35,
+   "at": "2027-01-01T02:39:13Z",
    "model": "claude-haiku-5-5"
   }
  },
  "brief": {
-  "key": "v3|2026-12-31|CVE-2026-142748,CVE-2020-15175,CVE-2026-125615,CVE-2025-29927,CVE-2022-0342,CVE-2026-123903",
+  "key": "v3|2027-01-01|CVE-2026-142748,CVE-2020-15175,CVE-2026-125615,CVE-2025-29927,CVE-2022-0342,CVE-2026-123903",
   "points": [
    {
     "title": "Microsoft .NET Framework code injection flaw",
-    "why": "Confirmed exploited in the wild and used in ransomware campaigns; exploitation likely within 30 days.",
+    "why": "Confirmed exploited and used in ransomware campaigns, with exploitation near-certain within 30 days.",
     "ref": "CVE-2026-142748",
     "find": "CVE-2026-142748",
     "level": "red"
    },
    {
-    "title": "Zyxel firewall improper authentication flaw",
-    "why": "Confirmed exploited in the wild; exploitation highly likely within the next 30 days.",
+    "title": "Zyxel multiple firewalls improper authentication flaw",
+    "why": "Confirmed exploited in the wild, with exploitation virtually certain within 30 days; rated critical.",
     "ref": "CVE-2022-0342",
     "find": "CVE-2022-0342",
     "level": "red"
    },
    {
-    "title": "Vercel Next.js improper authorization flaw",
-    "why": "Confirmed exploited in the wild; exploitation very likely within 30 days, so prioritize patching.",
-    "ref": "CVE-2025-29927",
-    "find": "CVE-2025-29927",
+    "title": "VMware vCenter Server authentication flaw",
+    "why": "Confirmed exploited and rated critical, with a high chance of exploitation within 30 days.",
+    "ref": "CVE-2026-123903",
+    "find": "CVE-2026-123903",
     "level": "red"
    }
   ],
