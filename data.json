@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:16:36Z",
+ "generated": "2027-01-02T02:37:49Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1883,
@@ -59,10 +59,6 @@
    "news": 40
   },
   "timeline": [
-   {
-    "date": "2026-12-02",
-    "n": 0
-   },
    {
     "date": "2026-12-03",
     "n": 1
@@ -182,6 +178,10 @@
    {
     "date": "2027-01-01",
     "n": 0
+   },
+   {
+    "date": "2027-01-02",
+    "n": 0
    }
   ],
   "severity": [
@@ -254,11 +254,11 @@
     "n": 3
    },
    {
-    "name": "Acronis",
+    "name": "Apple",
     "n": 3
    },
    {
-    "name": "Apple",
+    "name": "Acronis",
     "n": 3
    }
   ],
@@ -306,36 +306,6 @@
   ],
   "deadlines": [
    {
-    "cve": "CVE-2020-15175",
-    "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-    "due": "2027-01-01"
-   },
-   {
-    "cve": "CVE-2026-161211",
-    "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-    "due": "2027-01-01"
-   },
-   {
-    "cve": "CVE-2026-149358",
-    "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-    "due": "2027-01-01"
-   },
-   {
-    "cve": "CVE-2026-52728",
-    "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-    "due": "2027-01-01"
-   },
-   {
-    "cve": "CVE-2026-152079",
-    "title": "Acronis Backup OS Command Injection Vulnerability",
-    "due": "2027-01-01"
-   },
-   {
-    "cve": "CVE-2026-152070",
-    "title": "Acronis Backup Improper Authorization Vulnerability",
-    "due": "2027-01-01"
-   },
-   {
     "cve": "CVE-2026-13403",
     "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
     "due": "2027-01-02"
@@ -364,6 +334,21 @@
     "cve": "CVE-2026-149566",
     "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
     "due": "2027-01-02"
+   },
+   {
+    "cve": "CVE-2026-160777",
+    "title": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "due": "2027-01-03"
+   },
+   {
+    "cve": "CVE-2026-160616",
+    "title": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+    "due": "2027-01-13"
+   },
+   {
+    "cve": "CVE-2026-160618",
+    "title": "PaperCut MF External Control of File Name or Path Vulnerability",
+    "due": "2027-01-13"
    }
   ],
   "signals": [
@@ -2220,114 +2205,6 @@
    }
   },
   {
-   "id": "CVE-2026-146888",
-   "type": "vuln",
-   "title": "Mitel MiCollab OS Command Injection Vulnerability",
-   "cve": "CVE-2026-146888",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "date": "2026-12-18",
-   "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-21",
-   "epss": 0.03843,
-   "cvss": {
-    "score": 9.0,
-    "version": "3.1",
-    "severity": "CRITICAL",
-    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
-    }
-   ],
-   "cwes": [
-    "CWE-78"
-   ],
-   "score": 66,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 4% chance of exploitation in 30 days",
-     "points": 1
-    },
-    {
-     "label": "CVSS 9.0 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Business collaboration and conferencing server",
-    "summary": "An outside attacker with no login can run arbitrary commands on the server and take full control of it. Anyone running this business communications system should patch urgently."
-   }
-  },
-  {
-   "id": "CVE-2026-146868",
-   "type": "vuln",
-   "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-   "cve": "CVE-2026-146868",
-   "vendor": "Mitel",
-   "product": "MiCollab and MiVoice",
-   "date": "2026-12-18",
-   "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-21",
-   "epss": 0.02451,
-   "cvss": {
-    "score": 9.9,
-    "version": "3.1",
-    "severity": "CRITICAL",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
-    }
-   ],
-   "cwes": [
-    "CWE-434"
-   ],
-   "score": 66,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 2% chance of exploitation in 30 days",
-     "points": 1
-    },
-    {
-     "label": "CVSS 9.9 critical severity",
-     "points": 10
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Business phone and collaboration system",
-    "summary": "A logged-in user can upload a booby-trapped file that runs code on the server, exposing sensitive data, changing settings and disrupting services. Administrators of business phone systems should patch quickly."
-   }
-  },
-  {
    "id": "CVE-2026-160618",
    "type": "vuln",
    "title": "PaperCut MF External Control of File Name or Path Vulnerability",
@@ -2741,83 +2618,29 @@
    }
   },
   {
-   "id": "CVE-2026-152079",
-   "type": "vuln",
-   "title": "Acronis Backup OS Command Injection Vulnerability",
-   "cve": "CVE-2026-152079",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "date": "2026-12-18",
-   "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2027-01-01",
-   "epss": 0.03171,
-   "cvss": {
-    "score": 8.8,
-    "version": "3.0",
-    "severity": "HIGH",
-    "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
-    }
-   ],
-   "cwes": [
-    "CWE-78"
-   ],
-   "score": 61,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 3% chance of exploitation in 30 days",
-     "points": 1
-    },
-    {
-     "label": "CVSS 8.8 high severity",
-     "points": 5
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Backup add-on for web hosting control panels",
-    "summary": "A local user can slip operating system commands into the backup add-on and gain administrator-level control of the server. Hosting providers and server administrators should patch promptly."
-   }
-  },
-  {
-   "id": "CVE-2026-146859",
+   "id": "CVE-2026-146888",
    "type": "vuln",
    "title": "Mitel MiCollab OS Command Injection Vulnerability",
-   "cve": "CVE-2026-146859",
+   "cve": "CVE-2026-146888",
    "vendor": "Mitel",
    "product": "MiCollab",
    "date": "2026-12-18",
-   "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+   "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "due": "2026-12-21",
-   "epss": 0.0556,
+   "epss": 0.03843,
    "cvss": {
-    "score": 7.2,
+    "score": 9.0,
     "version": "3.1",
-    "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "by": "CNA"
    },
    "ransomware": false,
    "links": [
     {
      "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
     }
    ],
    "cwes": [
@@ -2831,51 +2654,47 @@
      "points": 50
     },
     {
-     "label": "EPSS 6% chance of exploitation in 30 days",
+     "label": "EPSS 4% chance of exploitation in 30 days",
      "points": 1
     },
     {
-     "label": "CVSS 7.2 high severity",
-     "points": 5
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
+     "label": "CVSS 9.0 critical severity",
+     "points": 10
     }
    ],
    "ai": {
     "what": "Business collaboration and conferencing server",
-    "summary": "A logged-in administrator can run arbitrary commands on the server, potentially gaining full control of the system. Those managing this system should patch and limit who holds administrator accounts."
+    "summary": "An outside attacker with no login can run arbitrary commands on the server and take full control of it. Anyone running this business communications system should patch urgently."
    }
   },
   {
-   "id": "CVE-2026-155112",
+   "id": "CVE-2026-146868",
    "type": "vuln",
-   "title": "Mitel MiCollab OS Command Injection Vulnerability",
-   "cve": "CVE-2026-155112",
+   "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "cve": "CVE-2026-146868",
    "vendor": "Mitel",
-   "product": "MiCollab",
+   "product": "MiCollab and MiVoice",
    "date": "2026-12-18",
-   "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+   "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "due": "2026-12-21",
-   "epss": 0.03128,
+   "epss": 0.02451,
    "cvss": {
-    "score": 8.8,
+    "score": 9.9,
     "version": "3.1",
-    "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "by": "CNA"
    },
    "ransomware": false,
    "links": [
     {
      "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
     }
    ],
    "cwes": [
-    "CWE-78"
+    "CWE-434"
    ],
    "score": 61,
    "level": "orange",
@@ -2885,21 +2704,17 @@
      "points": 50
     },
     {
-     "label": "EPSS 3% chance of exploitation in 30 days",
+     "label": "EPSS 2% chance of exploitation in 30 days",
      "points": 1
     },
     {
-     "label": "CVSS 8.8 high severity",
-     "points": 5
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
+     "label": "CVSS 9.9 critical severity",
+     "points": 10
     }
    ],
    "ai": {
-    "what": "Business collaboration and conferencing server",
-    "summary": "A logged-in user can run commands on the server through unchecked input, potentially taking full control and affecting data and availability. Administrators should patch and review user accounts."
+    "what": "Business phone and collaboration system",
+    "summary": "A logged-in user can upload a booby-trapped file that runs code on the server, exposing sensitive data, changing settings and disrupting services. Administrators of business phone systems should patch quickly."
    }
   },
   {
@@ -3208,222 +3023,6 @@
    }
   },
   {
-   "id": "CVE-2026-152070",
-   "type": "vuln",
-   "title": "Acronis Backup Improper Authorization Vulnerability",
-   "cve": "CVE-2026-152070",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "date": "2026-12-18",
-   "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2027-01-01",
-   "epss": 0.00916,
-   "cvss": {
-    "score": 8.8,
-    "version": "3.0",
-    "severity": "HIGH",
-    "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
-    }
-   ],
-   "cwes": [
-    "CWE-863"
-   ],
-   "score": 60,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 1% chance of exploitation in 30 days",
-     "points": 0
-    },
-    {
-     "label": "CVSS 8.8 high severity",
-     "points": 5
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Backup add-on for web hosting control panels",
-    "summary": "A logged-in user on the server can gain higher privileges because of weak access checks in system log collection. Hosting providers and server administrators running this backup add-on should apply the fix promptly."
-   }
-  },
-  {
-   "id": "CVE-2026-146857",
-   "type": "vuln",
-   "title": "Mitel MiCollab SQL Injection Vulnerability",
-   "cve": "CVE-2026-146857",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "date": "2026-12-18",
-   "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-21",
-   "epss": 0.01634,
-   "cvss": {
-    "score": 7.2,
-    "version": "3.1",
-    "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
-    }
-   ],
-   "cwes": [
-    "CWE-89"
-   ],
-   "score": 60,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 2% chance of exploitation in 30 days",
-     "points": 0
-    },
-    {
-     "label": "CVSS 7.2 high severity",
-     "points": 5
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Business collaboration and conferencing server",
-    "summary": "A logged-in administrator can manipulate database queries to run operating system commands on the server. Administrators should patch and restrict who holds administrator accounts."
-   }
-  },
-  {
-   "id": "CVE-2026-155117",
-   "type": "vuln",
-   "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
-   "cve": "CVE-2026-155117",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "date": "2026-12-18",
-   "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-21",
-   "epss": 0.0057,
-   "cvss": {
-    "score": 7.8,
-    "version": "3.1",
-    "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
-    }
-   ],
-   "cwes": [
-    "CWE-426"
-   ],
-   "score": 60,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 1% chance of exploitation in 30 days",
-     "points": 0
-    },
-    {
-     "label": "CVSS 7.8 high severity",
-     "points": 5
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Voicemail component of business phone suite",
-    "summary": "A local user can plant configuration files that make the system run commands with higher privileges, gaining greater control of the server. Those running the voicemail service should patch promptly."
-   }
-  },
-  {
-   "id": "CVE-2026-155111",
-   "type": "vuln",
-   "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-   "cve": "CVE-2026-155111",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "date": "2026-12-18",
-   "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-21",
-   "epss": 0.01739,
-   "cvss": {
-    "score": 8.1,
-    "version": "3.1",
-    "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
-    }
-   ],
-   "cwes": [
-    "CWE-1188"
-   ],
-   "score": 60,
-   "level": "orange",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 2% chance of exploitation in 30 days",
-     "points": 0
-    },
-    {
-     "label": "CVSS 8.1 high severity",
-     "points": 5
-    },
-    {
-     "label": "Added in the last 14 days",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "Business collaboration and conferencing server",
-    "summary": "An outsider without a login can run pre-placed malicious content because the web server is insecurely configured, potentially exposing data and disrupting services. Anyone running this system should patch urgently."
-   }
-  },
-  {
    "id": "CVE-2026-120017",
    "type": "vuln",
    "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
@@ -3713,6 +3312,156 @@
    "ai": {
     "what": "Content management system for websites",
     "summary": "A low-privileged user can make the server send requests on their behalf, bypassing controls and reading data they should not see. Website teams running it should patch."
+   }
+  },
+  {
+   "id": "CVE-2026-152079",
+   "type": "vuln",
+   "title": "Acronis Backup OS Command Injection Vulnerability",
+   "cve": "CVE-2026-152079",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "date": "2026-12-18",
+   "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2027-01-01",
+   "epss": 0.03171,
+   "cvss": {
+    "score": 8.8,
+    "version": "3.0",
+    "severity": "HIGH",
+    "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+    }
+   ],
+   "cwes": [
+    "CWE-78"
+   ],
+   "score": 56,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 3% chance of exploitation in 30 days",
+     "points": 1
+    },
+    {
+     "label": "CVSS 8.8 high severity",
+     "points": 5
+    }
+   ],
+   "ai": {
+    "what": "Backup add-on for web hosting control panels",
+    "summary": "A local user can slip operating system commands into the backup add-on and gain administrator-level control of the server. Hosting providers and server administrators should patch promptly."
+   }
+  },
+  {
+   "id": "CVE-2026-146859",
+   "type": "vuln",
+   "title": "Mitel MiCollab OS Command Injection Vulnerability",
+   "cve": "CVE-2026-146859",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "date": "2026-12-18",
+   "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-21",
+   "epss": 0.0556,
+   "cvss": {
+    "score": 7.2,
+    "version": "3.1",
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+    }
+   ],
+   "cwes": [
+    "CWE-78"
+   ],
+   "score": 56,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 6% chance of exploitation in 30 days",
+     "points": 1
+    },
+    {
+     "label": "CVSS 7.2 high severity",
+     "points": 5
+    }
+   ],
+   "ai": {
+    "what": "Business collaboration and conferencing server",
+    "summary": "A logged-in administrator can run arbitrary commands on the server, potentially gaining full control of the system. Those managing this system should patch and limit who holds administrator accounts."
+   }
+  },
+  {
+   "id": "CVE-2026-155112",
+   "type": "vuln",
+   "title": "Mitel MiCollab OS Command Injection Vulnerability",
+   "cve": "CVE-2026-155112",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "date": "2026-12-18",
+   "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-21",
+   "epss": 0.03128,
+   "cvss": {
+    "score": 8.8,
+    "version": "3.1",
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+    }
+   ],
+   "cwes": [
+    "CWE-78"
+   ],
+   "score": 56,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 3% chance of exploitation in 30 days",
+     "points": 1
+    },
+    {
+     "label": "CVSS 8.8 high severity",
+     "points": 5
+    }
+   ],
+   "ai": {
+    "what": "Business collaboration and conferencing server",
+    "summary": "A logged-in user can run commands on the server through unchecked input, potentially taking full control and affecting data and availability. Administrators should patch and review user accounts."
    }
   },
   {
@@ -4062,33 +3811,33 @@
    }
   },
   {
-   "id": "CVE-2026-146879",
+   "id": "CVE-2026-152070",
    "type": "vuln",
-   "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-   "cve": "CVE-2026-146879",
-   "vendor": "Mitel",
-   "product": "MiCollab",
+   "title": "Acronis Backup Improper Authorization Vulnerability",
+   "cve": "CVE-2026-152070",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
    "date": "2026-12-18",
-   "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+   "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2026-12-21",
-   "epss": 0.01376,
+   "due": "2027-01-01",
+   "epss": 0.00916,
    "cvss": {
-    "score": 6.5,
-    "version": "3.1",
-    "severity": "MEDIUM",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+    "score": 8.8,
+    "version": "3.0",
+    "severity": "HIGH",
+    "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "by": "CNA"
    },
    "ransomware": false,
    "links": [
     {
      "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
     }
    ],
    "cwes": [
-    "CWE-798"
+    "CWE-863"
    ],
    "score": 55,
    "level": "orange",
@@ -4102,13 +3851,163 @@
      "points": 0
     },
     {
-     "label": "Added in the last 14 days",
+     "label": "CVSS 8.8 high severity",
+     "points": 5
+    }
+   ],
+   "ai": {
+    "what": "Backup add-on for web hosting control panels",
+    "summary": "A logged-in user on the server can gain higher privileges because of weak access checks in system log collection. Hosting providers and server administrators running this backup add-on should apply the fix promptly."
+   }
+  },
+  {
+   "id": "CVE-2026-146857",
+   "type": "vuln",
+   "title": "Mitel MiCollab SQL Injection Vulnerability",
+   "cve": "CVE-2026-146857",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "date": "2026-12-18",
+   "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-21",
+   "epss": 0.01634,
+   "cvss": {
+    "score": 7.2,
+    "version": "3.1",
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+    }
+   ],
+   "cwes": [
+    "CWE-89"
+   ],
+   "score": 55,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 2% chance of exploitation in 30 days",
+     "points": 0
+    },
+    {
+     "label": "CVSS 7.2 high severity",
      "points": 5
     }
    ],
    "ai": {
     "what": "Business collaboration and conferencing server",
-    "summary": "Built-in hidden service passwords let outsiders without any login create and schedule conferences and view meeting details. Organisations using these meeting features should patch and review access."
+    "summary": "A logged-in administrator can manipulate database queries to run operating system commands on the server. Administrators should patch and restrict who holds administrator accounts."
+   }
+  },
+  {
+   "id": "CVE-2026-155117",
+   "type": "vuln",
+   "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
+   "cve": "CVE-2026-155117",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "date": "2026-12-18",
+   "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-21",
+   "epss": 0.0057,
+   "cvss": {
+    "score": 7.8,
+    "version": "3.1",
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+    }
+   ],
+   "cwes": [
+    "CWE-426"
+   ],
+   "score": 55,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 1% chance of exploitation in 30 days",
+     "points": 0
+    },
+    {
+     "label": "CVSS 7.8 high severity",
+     "points": 5
+    }
+   ],
+   "ai": {
+    "what": "Voicemail component of business phone suite",
+    "summary": "A local user can plant configuration files that make the system run commands with higher privileges, gaining greater control of the server. Those running the voicemail service should patch promptly."
+   }
+  },
+  {
+   "id": "CVE-2026-155111",
+   "type": "vuln",
+   "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "cve": "CVE-2026-155111",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "date": "2026-12-18",
+   "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-21",
+   "epss": 0.01739,
+   "cvss": {
+    "score": 8.1,
+    "version": "3.1",
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+    }
+   ],
+   "cwes": [
+    "CWE-1188"
+   ],
+   "score": 55,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 2% chance of exploitation in 30 days",
+     "points": 0
+    },
+    {
+     "label": "CVSS 8.1 high severity",
+     "points": 5
+    }
+   ],
+   "ai": {
+    "what": "Business collaboration and conferencing server",
+    "summary": "An outsider without a login can run pre-placed malicious content because the web server is insecurely configured, potentially exposing data and disrupting services. Anyone running this system should patch urgently."
    }
   },
   {
@@ -4535,6 +4434,52 @@
     "malware": [],
     "tactic": "Initial Access",
     "countries": []
+   }
+  },
+  {
+   "id": "CVE-2026-146879",
+   "type": "vuln",
+   "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "cve": "CVE-2026-146879",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "date": "2026-12-18",
+   "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2026-12-21",
+   "epss": 0.01376,
+   "cvss": {
+    "score": 6.5,
+    "version": "3.1",
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+    }
+   ],
+   "cwes": [
+    "CWE-798"
+   ],
+   "score": 50,
+   "level": "orange",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 1% chance of exploitation in 30 days",
+     "points": 0
+    }
+   ],
+   "ai": {
+    "what": "Business collaboration and conferencing server",
+    "summary": "Built-in hidden service passwords let outsiders without any login create and schedule conferences and view meeting details. Organisations using these meeting features should patch and review access."
    }
   },
   {
@@ -5914,11 +5859,11 @@
  "geo": {
   "window_days": 30,
   "total": 1517,
-  "located": 1365,
+  "located": 1356,
   "countries": [
    {
     "cc": "US",
-    "n": 590,
+    "n": 581,
     "groups": [
      {
       "name": "n0n",
@@ -5936,7 +5881,7 @@
     "sectors": [
      {
       "name": "Healthcare",
-      "n": 129
+      "n": 127
      },
      {
       "name": "Professional Services",
@@ -5950,7 +5895,7 @@
    },
    {
     "cc": "GB",
-    "n": 107,
+    "n": 106,
     "groups": [
      {
       "name": "n0n",
@@ -5982,15 +5927,15 @@
    },
    {
     "cc": "DE",
-    "n": 69,
+    "n": 70,
     "groups": [
      {
-      "name": "thegentlemen",
+      "name": "payload",
       "n": 12
      },
      {
-      "name": "payload",
-      "n": 10
+      "name": "thegentlemen",
+      "n": 12
      },
      {
       "name": "2027 dataleaks",
@@ -6000,7 +5945,7 @@
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 18
+      "n": 20
      },
      {
       "name": "Healthcare",
@@ -6046,7 +5991,7 @@
    },
    {
     "cc": "CH",
-    "n": 46,
+    "n": 45,
     "groups": [
      {
       "name": "ven0m",
@@ -6063,12 +6008,12 @@
     ],
     "sectors": [
      {
-      "name": "Healthcare",
+      "name": "Professional Services",
       "n": 5
      },
      {
-      "name": "Professional Services",
-      "n": 5
+      "name": "Healthcare",
+      "n": 4
      },
      {
       "name": "Agriculture and Food Production",
@@ -6159,12 +6104,12 @@
     ],
     "sectors": [
      {
-      "name": "Retail & E-Commerce",
-      "n": 7
+      "name": "Technology",
+      "n": 6
      },
      {
-      "name": "Technology",
-      "n": 5
+      "name": "Retail & E-Commerce",
+      "n": 6
      },
      {
       "name": "Professional Services",
@@ -6173,12 +6118,44 @@
     ]
    },
    {
+    "cc": "IN",
+    "n": 25,
+    "groups": [
+     {
+      "name": "orova",
+      "n": 4
+     },
+     {
+      "name": "netrunner",
+      "n": 2
+     },
+     {
+      "name": "medusalocker",
+      "n": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 5
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 4
+     },
+     {
+      "name": "Healthcare",
+      "n": 3
+     }
+    ]
+   },
+   {
     "cc": "FR",
-    "n": 26,
+    "n": 24,
     "groups": [
      {
       "name": "alduin",
-      "n": 6
+      "n": 5
      },
      {
       "name": "n0n",
@@ -6195,62 +6172,30 @@
       "n": 4
      },
      {
-      "name": "Manufacturing",
-      "n": 4
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "n": 4
-     }
-    ]
-   },
-   {
-    "cc": "IN",
-    "n": 26,
-    "groups": [
-     {
-      "name": "orova",
-      "n": 4
-     },
-     {
-      "name": "netrunner",
-      "n": 2
-     },
-     {
-      "name": "qilin",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 6
-     },
-     {
       "name": "Retail & E-Commerce",
       "n": 4
      },
      {
-      "name": "Healthcare",
+      "name": "Technology",
       "n": 3
      }
     ]
    },
    {
     "cc": "ES",
-    "n": 24,
+    "n": 23,
     "groups": [
      {
       "name": "thegentlemen",
       "n": 5
      },
      {
-      "name": "qilin",
+      "name": "safepay",
       "n": 2
      },
      {
-      "name": "safepay",
-      "n": 2
+      "name": "osiris",
+      "n": 1
      }
     ],
     "sectors": [
@@ -6263,14 +6208,14 @@
       "n": 3
      },
      {
-      "name": "Other",
-      "n": 3
+      "name": "Education",
+      "n": 2
      }
     ]
    },
    {
     "cc": "MX",
-    "n": 22,
+    "n": 23,
     "groups": [
      {
       "name": "exodus",
@@ -6287,15 +6232,15 @@
     ],
     "sectors": [
      {
+      "name": "Manufacturing",
+      "n": 4
+     },
+     {
       "name": "Government & Defense",
       "n": 4
      },
      {
       "name": "Education",
-      "n": 4
-     },
-     {
-      "name": "Financial Services",
       "n": 4
      }
     ]
@@ -6333,12 +6278,44 @@
     ]
    },
    {
-    "cc": "KR",
+    "cc": "RU",
     "n": 17,
     "groups": [
      {
+      "name": "gorgona",
+      "n": 13
+     },
+     {
+      "name": "redpipe",
+      "n": 3
+     },
+     {
+      "name": "rooklocker",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Transportation",
+      "n": 3
+     },
+     {
+      "name": "Technology",
+      "n": 3
+     },
+     {
+      "name": "Hospitality",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "cc": "KR",
+    "n": 15,
+    "groups": [
+     {
       "name": "metaencryptor",
-      "n": 7
+      "n": 5
      },
      {
       "name": "gunra",
@@ -6355,11 +6332,11 @@
       "n": 6
      },
      {
-      "name": "Technology",
-      "n": 4
+      "name": "Healthcare",
+      "n": 2
      },
      {
-      "name": "Healthcare",
+      "name": "Professional Services",
       "n": 2
      }
     ]
@@ -6397,29 +6374,33 @@
     ]
    },
    {
-    "cc": "RU",
+    "cc": "TR",
     "n": 14,
     "groups": [
      {
-      "name": "gorgona",
-      "n": 13
+      "name": "thegentlemen",
+      "n": 6
      },
      {
-      "name": "rooklocker",
+      "name": "soulgroup",
+      "n": 2
+     },
+     {
+      "name": "wasp",
       "n": 1
      }
     ],
     "sectors": [
+     {
+      "name": "Financial Services",
+      "n": 3
+     },
      {
       "name": "Transportation",
       "n": 3
      },
      {
       "name": "Technology",
-      "n": 3
-     },
-     {
-      "name": "Agriculture and Food Production",
       "n": 2
      }
     ]
@@ -6452,70 +6433,6 @@
      },
      {
       "name": "Technology",
-      "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "TR",
-    "n": 13,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 6
-     },
-     {
-      "name": "soulgroup",
-      "n": 2
-     },
-     {
-      "name": "lockbit5",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Transportation",
-      "n": 3
-     },
-     {
-      "name": "Financial Services",
-      "n": 2
-     },
-     {
-      "name": "Technology",
-      "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "JP",
-    "n": 12,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "braincipher",
-      "n": 1
-     },
-     {
-      "name": "red john",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 4
-     },
-     {
-      "name": "Healthcare",
-      "n": 2
-     },
-     {
-      "name": "Professional Services",
       "n": 2
      }
     ]
@@ -6585,6 +6502,38 @@
     ]
    },
    {
+    "cc": "JP",
+    "n": 10,
+    "groups": [
+     {
+      "name": "braincipher",
+      "n": 1
+     },
+     {
+      "name": "red john",
+      "n": 1
+     },
+     {
+      "name": "wasp",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 4
+     },
+     {
+      "name": "Healthcare",
+      "n": 2
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "TH",
     "n": 10,
     "groups": [
@@ -6644,38 +6593,6 @@
      },
      {
       "name": "Technology",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "AR",
-    "n": 7,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 3
-     },
-     {
-      "name": "qilin",
-      "n": 2
-     },
-     {
-      "name": "exodus",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Financial Services",
-      "n": 4
-     },
-     {
-      "name": "Government & Defense",
-      "n": 1
-     },
-     {
-      "name": "Healthcare",
       "n": 1
      }
     ]
@@ -6769,6 +6686,70 @@
      {
       "name": "Energy & Utilities",
       "n": 2
+     }
+    ]
+   },
+   {
+    "cc": "ZA",
+    "n": 7,
+    "groups": [
+     {
+      "name": "n0n",
+      "n": 2
+     },
+     {
+      "name": "eclipse",
+      "n": 1
+     },
+     {
+      "name": "bluewhale",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 3
+     },
+     {
+      "name": "Energy & Utilities",
+      "n": 2
+     },
+     {
+      "name": "Technology",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "AR",
+    "n": 6,
+    "groups": [
+     {
+      "name": "thegentlemen",
+      "n": 3
+     },
+     {
+      "name": "exodus",
+      "n": 1
+     },
+     {
+      "name": "n0n",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Financial Services",
+      "n": 3
+     },
+     {
+      "name": "Government & Defense",
+      "n": 1
+     },
+     {
+      "name": "Healthcare",
+      "n": 1
      }
     ]
    },
@@ -6869,33 +6850,33 @@
     ]
    },
    {
-    "cc": "ZA",
+    "cc": "PT",
     "n": 6,
     "groups": [
      {
-      "name": "n0n",
+      "name": "thegentlemen",
       "n": 2
      },
      {
-      "name": "eclipse",
+      "name": "wasp",
       "n": 1
      },
      {
-      "name": "scarlettgroup",
+      "name": "n0n",
       "n": 1
      }
     ],
     "sectors": [
      {
+      "name": "Government & Defense",
+      "n": 1
+     },
+     {
       "name": "Healthcare",
-      "n": 3
+      "n": 1
      },
      {
-      "name": "Energy & Utilities",
-      "n": 2
-     },
-     {
-      "name": "Professional Services",
+      "name": "Financial Services",
       "n": 1
      }
     ]
@@ -7024,38 +7005,6 @@
      },
      {
       "name": "Hospitality",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "PT",
-    "n": 5,
-    "groups": [
-     {
-      "name": "thegentlemen",
-      "n": 2
-     },
-     {
-      "name": "wasp",
-      "n": 1
-     },
-     {
-      "name": "n0n",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Government & Defense",
-      "n": 1
-     },
-     {
-      "name": "Healthcare",
-      "n": 1
-     },
-     {
-      "name": "Financial Services",
       "n": 1
      }
     ]
@@ -7333,6 +7282,58 @@
     ]
    },
    {
+    "cc": "KH",
+    "n": 3,
+    "groups": [
+     {
+      "name": "kodot",
+      "n": 3
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Government & Defense",
+      "n": 2
+     },
+     {
+      "name": "Education",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "cc": "LU",
+    "n": 3,
+    "groups": [
+     {
+      "name": "payload",
+      "n": 1
+     },
+     {
+      "name": "booba project",
+      "n": 1
+     },
+     {
+      "name": "m3rx",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 1
+     },
+     {
+      "name": "Other",
+      "n": 1
+     },
+     {
+      "name": "Professional Services",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "PK",
     "n": 3,
     "groups": [
@@ -7556,46 +7557,6 @@
      },
      {
       "name": "Energy & Utilities",
-      "n": 1
-     }
-    ]
-   },
-   {
-    "cc": "KH",
-    "n": 2,
-    "groups": [
-     {
-      "name": "kodot",
-      "n": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Government & Defense",
-      "n": 2
-     }
-    ]
-   },
-   {
-    "cc": "LU",
-    "n": 2,
-    "groups": [
-     {
-      "name": "booba project",
-      "n": 1
-     },
-     {
-      "name": "m3rx",
-      "n": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Other",
-      "n": 1
-     },
-     {
-      "name": "Professional Services",
       "n": 1
      }
     ]
@@ -7885,6 +7846,22 @@
     ]
    },
    {
+    "cc": "MC",
+    "n": 1,
+    "groups": [
+     {
+      "name": "h4x0r laab",
+      "n": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Hospitality",
+      "n": 1
+     }
+    ]
+   },
+   {
     "cc": "MM",
     "n": 1,
     "groups": [
@@ -8032,7 +8009,7 @@
   "groups": [
    {
     "name": "thegentlemen",
-    "n": 165,
+    "n": 164,
     "last": "2026-12-28",
     "sectors": [
      {
@@ -8041,7 +8018,7 @@
      },
      {
       "name": "Professional Services",
-      "n": 20
+      "n": 19
      },
      {
       "name": "Technology",
@@ -8157,34 +8134,34 @@
    },
    {
     "name": "qilin",
-    "n": 89,
+    "n": 82,
     "last": "2026-12-30",
     "sectors": [
      {
       "name": "Manufacturing",
-      "n": 15
-     },
-     {
-      "name": "Technology",
       "n": 13
      },
      {
-      "name": "Other",
+      "name": "Technology",
       "n": 12
+     },
+     {
+      "name": "Other",
+      "n": 11
      }
     ],
     "countries": [
      {
       "cc": "US",
-      "n": 39
+      "n": 38
      },
      {
       "cc": "DE",
-      "n": 6
+      "n": 5
      },
      {
       "cc": "GB",
-      "n": 5
+      "n": 4
      },
      {
       "cc": "TW",
@@ -8329,7 +8306,7 @@
    },
    {
     "name": "booba project",
-    "n": 33,
+    "n": 32,
     "last": "2026-12-29",
     "sectors": [
      {
@@ -8406,47 +8383,45 @@
     ]
    },
    {
-    "name": "incransom",
+    "name": "wasp",
     "n": 28,
     "last": "2027-01-01",
     "sectors": [
      {
+      "name": "Government & Defense",
+      "n": 9
+     },
+     {
       "name": "Healthcare",
-      "n": 6
+      "n": 8
      },
      {
-      "name": "Manufacturing",
+      "name": "Financial Services",
       "n": 3
-     },
-     {
-      "name": "Professional Services",
-      "n": 2
      }
     ],
     "countries": [
      {
       "cc": "US",
-      "n": 19
+      "n": 14
      },
      {
-      "cc": "CH",
+      "cc": "CA",
       "n": 2
      },
      {
-      "cc": "KR",
+      "cc": "TR",
+      "n": 1
+     },
+     {
+      "cc": "SE",
       "n": 1
      },
      {
       "cc": "AU",
       "n": 1
-     },
-     {
-      "cc": "MY",
-      "n": 1
      }
-    ],
-    "about": "INC Ransom is a prolific ransomware-as-a-service operation active since July 2023. It targets healthcare, government, education, and manufacturing in North America and Europe, with no sector excluded. It posted over 200 victims in 2025 alone.",
-    "origin": ""
+    ]
    },
    {
     "name": "everest",
@@ -8492,34 +8467,34 @@
     "origin": ""
    },
    {
-    "name": "wasp",
+    "name": "incransom",
     "n": 27,
     "last": "2027-01-01",
     "sectors": [
      {
-      "name": "Government & Defense",
-      "n": 9
-     },
-     {
       "name": "Healthcare",
-      "n": 8
+      "n": 6
      },
      {
-      "name": "Transportation",
+      "name": "Manufacturing",
+      "n": 3
+     },
+     {
+      "name": "Professional Services",
       "n": 2
      }
     ],
     "countries": [
      {
       "cc": "US",
-      "n": 14
+      "n": 18
      },
      {
-      "cc": "CA",
+      "cc": "CH",
       "n": 2
      },
      {
-      "cc": "SE",
+      "cc": "KR",
       "n": 1
      },
      {
@@ -8527,10 +8502,12 @@
       "n": 1
      },
      {
-      "cc": "JP",
+      "cc": "MY",
       "n": 1
      }
-    ]
+    ],
+    "about": "INC Ransom is a prolific ransomware-as-a-service operation active since July 2023. It targets healthcare, government, education, and manufacturing in North America and Europe, with no sector excluded. It posted over 200 victims in 2025 alone.",
+    "origin": ""
    },
    {
     "name": "lockbit5",
@@ -8845,6 +8822,45 @@
     ]
    },
    {
+    "name": "payload",
+    "n": 17,
+    "last": "2027-01-01",
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "n": 11
+     },
+     {
+      "name": "Technology",
+      "n": 2
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "n": 2
+     }
+    ],
+    "countries": [
+     {
+      "cc": "DE",
+      "n": 12
+     },
+     {
+      "cc": "IT",
+      "n": 2
+     },
+     {
+      "cc": "ES",
+      "n": 1
+     },
+     {
+      "cc": "LU",
+      "n": 1
+     }
+    ],
+    "about": "Emerged in early 2026, Payload uses source code derived from Babuk and targets both Windows and ESXi systems. It runs double-extortion attacks against healthcare, energy, real estate, and agriculture sectors, and claimed 12 victims across seven countries shortly after launching its leak site.",
+    "origin": ""
+   },
+   {
     "name": "sanguis",
     "n": 17,
     "last": "2026-12-29",
@@ -8915,45 +8931,6 @@
     ]
    },
    {
-    "name": "metaencryptor",
-    "n": 16,
-    "last": "2026-12-22",
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "n": 4
-     },
-     {
-      "name": "Technology",
-      "n": 4
-     },
-     {
-      "name": "Professional Services",
-      "n": 3
-     }
-    ],
-    "countries": [
-     {
-      "cc": "KR",
-      "n": 7
-     },
-     {
-      "cc": "US",
-      "n": 6
-     },
-     {
-      "cc": "GB",
-      "n": 2
-     },
-     {
-      "cc": "MX",
-      "n": 1
-     }
-    ],
-    "about": "MetaEncryptor is a ransomware group first observed in mid-2023. It targets medium-to-large enterprises in legal, technology, logistics, manufacturing, and finance sectors, mainly in the UK, Europe, and Southeast Asia. It uses AES-256/RSA-2048 encryption and double extortion.",
-    "origin": ""
-   },
-   {
     "name": "orova",
     "n": 15,
     "last": "2026-12-12",
@@ -8995,48 +8972,76 @@
     ]
    },
    {
-    "name": "eclipse",
+    "name": "exodus",
     "n": 14,
-    "last": "2027-01-01",
+    "last": "2026-12-30",
     "sectors": [
      {
-      "name": "Manufacturing",
-      "n": 6
+      "name": "Education",
+      "n": 4
      },
      {
-      "name": "Transportation",
+      "name": "Government & Defense",
       "n": 3
      },
      {
-      "name": "Energy & Utilities",
-      "n": 1
+      "name": "Financial Services",
+      "n": 3
      }
     ],
     "countries": [
      {
-      "cc": "US",
-      "n": 5
+      "cc": "MX",
+      "n": 12
      },
      {
-      "cc": "CN",
-      "n": 2
-     },
-     {
-      "cc": "IN",
+      "cc": "AR",
       "n": 1
      },
      {
-      "cc": "DE",
-      "n": 1
-     },
-     {
-      "cc": "NL",
+      "cc": "BR",
       "n": 1
      }
     ]
    }
   ],
   "recent": [
+   {
+    "d": "2027-01-01",
+    "cc": "MC",
+    "g": "h4x0r laab",
+    "s": "Hospitality"
+   },
+   {
+    "d": "2027-01-01",
+    "cc": "IT",
+    "g": "h4x0r laab",
+    "s": "Hospitality"
+   },
+   {
+    "d": "2027-01-01",
+    "cc": "KH",
+    "g": "kodot",
+    "s": "Education"
+   },
+   {
+    "d": "2027-01-01",
+    "cc": "FR",
+    "g": "kodot",
+    "s": "Government & Defense"
+   },
+   {
+    "d": "2027-01-01",
+    "cc": "DE",
+    "g": "payload",
+    "s": "Manufacturing"
+   },
+   {
+    "d": "2027-01-01",
+    "cc": "DE",
+    "g": "payload",
+    "s": "Manufacturing"
+   },
    {
     "d": "2027-01-01",
     "cc": "",
@@ -9084,6 +9089,18 @@
     "cc": "US",
     "g": "paradox",
     "s": "Professional Services"
+   },
+   {
+    "d": "2027-01-01",
+    "cc": "TR",
+    "g": "wasp",
+    "s": "Financial Services"
+   },
+   {
+    "d": "2027-01-01",
+    "cc": "",
+    "g": "redpipe",
+    "s": ""
    },
    {
     "d": "2027-01-01",
@@ -9228,72 +9245,20 @@
     "cc": "",
     "g": "sub-rosa",
     "s": ""
-   },
-   {
-    "d": "2026-12-30",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-30",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-30",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-30",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-30",
-    "cc": "DE",
-    "g": "qilin",
-    "s": "Transportation"
-   },
-   {
-    "d": "2026-12-30",
-    "cc": "US",
-    "g": "qilin",
-    "s": "Hospitality"
-   },
-   {
-    "d": "2026-12-30",
-    "cc": "US",
-    "g": "qilin",
-    "s": "Retail & E-Commerce"
-   },
-   {
-    "d": "2026-12-30",
-    "cc": "",
-    "g": "red john",
-    "s": "Technology"
    }
   ],
   "days": [
    {
-    "date": "2026-12-02",
-    "n": 6
-   },
-   {
     "date": "2026-12-03",
-    "n": 52
+    "n": 29
    },
    {
     "date": "2026-12-04",
-    "n": 107
+    "n": 109
    },
    {
     "date": "2026-12-05",
-    "n": 21
+    "n": 22
    },
    {
     "date": "2026-12-06",
@@ -9305,11 +9270,11 @@
    },
    {
     "date": "2026-12-08",
-    "n": 58
+    "n": 59
    },
    {
     "date": "2026-12-09",
-    "n": 63
+    "n": 64
    },
    {
     "date": "2026-12-10",
@@ -9337,11 +9302,11 @@
    },
    {
     "date": "2026-12-16",
-    "n": 138
+    "n": 139
    },
    {
     "date": "2026-12-17",
-    "n": 52
+    "n": 54
    },
    {
     "date": "2026-12-18",
@@ -9377,23 +9342,23 @@
    },
    {
     "date": "2026-12-26",
-    "n": 29
+    "n": 31
    },
    {
     "date": "2026-12-27",
-    "n": 39
+    "n": 42
    },
    {
     "date": "2026-12-28",
-    "n": 32
+    "n": 33
    },
    {
     "date": "2026-12-29",
-    "n": 54
+    "n": 55
    },
    {
     "date": "2026-12-30",
-    "n": 18
+    "n": 24
    },
    {
     "date": "2026-12-31",
@@ -9401,7 +9366,11 @@
    },
    {
     "date": "2027-01-01",
-    "n": 15
+    "n": 23
+   },
+   {
+    "date": "2027-01-02",
+    "n": 0
    }
   ]
  },
@@ -9550,11 +9519,11 @@
   },
   "profiles_at": "2026-12-31T20:52:47.686115+00:00",
   "since": {
-   "209811713": "2139002459456737683",
+   "209811713": "2139178535935943123",
    "50026664": "2139047831851679839",
    "1290332482374598658": "2138647701533131240",
    "41258937": "2138976032762069409",
-   "4487645412": "2139098853143871670",
+   "4487645412": "2139152446337261987",
    "54316357": "2133502563500581066",
    "935278274845974528": "2135782487263441127",
    "217462908": "2135865580137726251",
@@ -9568,30 +9537,30 @@
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2027-01-01T21:16:36.160954+00:00",
-   "bleepincomputer": "2027-01-01T21:16:36.160954+00:00",
-   "therecord_media": "2027-01-01T21:16:36.160954+00:00",
-   "securityweek": "2027-01-01T21:16:36.160954+00:00",
-   "unit42_intel": "2027-01-01T21:16:36.160954+00:00",
-   "esetresearch": "2027-01-01T21:16:36.160954+00:00",
-   "ciscotalos": "2027-01-01T21:16:36.160954+00:00",
-   "googlecloudsec": "2027-01-01T21:16:36.160954+00:00",
-   "msftsecintel": "2027-01-01T21:16:36.160954+00:00",
-   "vxunderground": "2027-01-01T21:16:36.160954+00:00",
-   "projectzerobugs": "2027-01-01T21:16:36.160954+00:00",
-   "thezdi": "2027-01-01T21:16:36.160954+00:00",
-   "watchtowrcyber": "2027-01-01T21:16:36.160954+00:00",
-   "sans_isc": "2027-01-01T21:16:36.160954+00:00",
-   "cisagov": "2027-01-01T21:16:36.160954+00:00",
-   "enisa_eu": "2027-01-01T21:16:36.160954+00:00",
-   "cert_eu": "2027-01-01T21:16:36.160954+00:00",
-   "shadowserver": "2027-01-01T21:16:36.160954+00:00",
-   "gossithedog": "2027-01-01T21:16:36.160954+00:00",
-   "malwaretechblog": "2027-01-01T21:16:36.160954+00:00"
+   "thehackersnews": "2027-01-02T02:37:49.976352+00:00",
+   "bleepincomputer": "2027-01-02T02:37:49.976352+00:00",
+   "therecord_media": "2027-01-02T02:37:49.976352+00:00",
+   "securityweek": "2027-01-02T02:37:49.976352+00:00",
+   "unit42_intel": "2027-01-02T02:37:49.976352+00:00",
+   "esetresearch": "2027-01-02T02:37:49.976352+00:00",
+   "ciscotalos": "2027-01-02T02:37:49.976352+00:00",
+   "googlecloudsec": "2027-01-02T02:37:49.976352+00:00",
+   "msftsecintel": "2027-01-02T02:37:49.976352+00:00",
+   "vxunderground": "2027-01-02T02:37:49.976352+00:00",
+   "projectzerobugs": "2027-01-02T02:37:49.976352+00:00",
+   "thezdi": "2027-01-02T02:37:49.976352+00:00",
+   "watchtowrcyber": "2027-01-02T02:37:49.976352+00:00",
+   "sans_isc": "2027-01-02T02:37:49.976352+00:00",
+   "cisagov": "2027-01-02T02:37:49.976352+00:00",
+   "enisa_eu": "2027-01-02T02:37:49.976352+00:00",
+   "cert_eu": "2027-01-02T02:37:49.976352+00:00",
+   "shadowserver": "2027-01-02T02:37:49.976352+00:00",
+   "gossithedog": "2027-01-02T02:37:49.976352+00:00",
+   "malwaretechblog": "2027-01-02T02:37:49.976352+00:00"
   },
   "budget": {
-   "day": "2027-01-01",
-   "used": 23
+   "day": "2027-01-02",
+   "used": 2
   },
   "accounts": [
    {
@@ -9677,6 +9646,50 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2139178535935943123",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2027-01-02T01:54:41.000Z",
+    "text": "The first known iOS 27 exploit kit, dubbed d0wnp0ur, is now being tested on real #iPhone users.\n\nSimply visiting a hacked website can trigger it—no downloads or extra clicks required.\n\nHackers made 449+ code changes in 55 hours, aiming to steal Safari cookies and hijack accounts.\n\nFull story: https://t.co/1X3DUW2p0b",
+    "urls": [
+     {
+      "u": "https://t.co/1X3DUW2p0b",
+      "d": "thehackernews.com/2027/01/new-d0…"
+     }
+    ],
+    "mentions": [],
+    "tags": [
+     "iPhone"
+    ],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2139152446337261987",
+    "uid": "4487645412",
+    "cat": "CTI",
+    "at": "2027-01-02T00:11:01.000Z",
+    "text": "Attackers deploy legitimate RMM clients to gain the same control as a RAT. We analyzed a criminal campaign deploying the Digger RAT and a targeted intrusion persisting on a government server, then mapped both to a four-layer hunting model: https://t.co/twdQOKhFfN https://t.co/d5gOvsH1vp",
+    "urls": [
+     {
+      "u": "https://t.co/twdQOKhFfN",
+      "d": "bit.ly/4arsAE0"
+     },
+     {
+      "u": "https://t.co/d5gOvsH1vp",
+      "d": "pic.x.com/d5gOvsH1vp"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2139098853143871670",
     "uid": "4487645412",
@@ -11820,131 +11833,39 @@
     "signals": [
      "Data breach"
     ]
-   },
-   {
-    "id": "2138100262048817343",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-30T02:30:01.000Z",
-    "text": "Red Hat Investigating Ansible Galaxy Hack https://t.co/YO888HBYvL",
-    "urls": [
-     {
-      "u": "https://t.co/YO888HBYvL",
-      "d": "securityweek.com/red-hat-invest…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2138064531599266134",
-    "uid": "4487645412",
-    "cat": "CTI",
-    "at": "2026-12-30T00:08:02.000Z",
-    "text": "In 2026, we tracked six Com-affiliated clusters performing identity-centric extortion operations. We examine two intrusions, one using OAuth token theft and another using a malicious browser extension. Read the article for our full analysis: https://t.co/wwThXmhNqP https://t.co/c0xvfNCuph",
-    "urls": [
-     {
-      "u": "https://t.co/wwThXmhNqP",
-      "d": "bit.ly/3XBEfgD"
-     },
-     {
-      "u": "https://t.co/c0xvfNCuph",
-      "d": "pic.x.com/c0xvfNCuph"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2138034082369913338",
-    "uid": "4487645412",
-    "cat": "CTI",
-    "at": "2026-12-29T22:07:02.000Z",
-    "text": "We've tracked fake PDF-to-Excel HTA lures delivering a custom 64-bit C++ RMM implant transitioning from InfraSync to SysCore Agent (v1.0.0-2.0.21), using /hta_smuggling/, HTTPS APIs, and TCP ports 9500/9501. Details at: https://t.co/oOQ6xD9o2F https://t.co/YIZO5o9m5L",
-    "urls": [
-     {
-      "u": "https://t.co/oOQ6xD9o2F",
-      "d": "bit.ly/4k3NMWz"
-     },
-     {
-      "u": "https://t.co/YIZO5o9m5L",
-      "d": "pic.x.com/YIZO5o9m5L"
-     },
-     {
-      "u": "https://t.co/YIZO5o9m5L",
-      "d": "pic.x.com/YIZO5o9m5L"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2138029046164337039",
-    "uid": "964227358218649600",
-    "cat": "Official",
-    "at": "2026-12-29T21:47:01.000Z",
-    "text": "Many New Year's resolutions focus on being more mindful. The same habit can help online. Before clicking a link or opening an attachment, take a moment to make sure it's legitimate.🎣Learn more: https://t.co/IlehweFhtT. https://t.co/btq4rI7jkT",
-    "urls": [
-     {
-      "u": "https://t.co/IlehweFhtT",
-      "d": "cisa.gov/audiences/indi…"
-     },
-     {
-      "u": "https://t.co/btq4rI7jkT",
-      "d": "pic.x.com/btq4rI7jkT"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
    }
   ],
   "digest": {
-   "key": "v1|2138767926178017346,2138819240811753632,2138826972180644145,2138838365952946491,2138847693740937480,2138866651336724775,2138875135268712456,2138875418962698482,2138894043715096581,2138900531460591630,2138918440811286910,2138947076327133487,2138958843782803747,2138968488651772404,2138976032762069409,2138991936883011991,2138996373458649116,2139002459456737683,2139024120155123833,2139047831851679839,2139053045824508205,2139098853143871670",
-   "overview": "Actively exploited enterprise flaws in HaloPSA and VMware vCenter lead, alongside vendor breaches exposing credentials, fake-installer malware campaigns, and AI/supply-chain security incidents.",
+   "key": "v1|2138838365952946491,2138847693740937480,2138866651336724775,2138875135268712456,2138875418962698482,2138894043715096581,2138900531460591630,2138918440811286910,2138947076327133487,2138958843782803747,2138968488651772404,2138976032762069409,2138991936883011991,2138996373458649116,2139002459456737683,2139024120155123833,2139047831851679839,2139053045824508205,2139098853143871670,2139152446337261987,2139178535935943123",
+   "overview": "Actively exploited infrastructure flaws and several vendor breaches with exposed credentials dominate, alongside an iOS exploit kit, unpatched AI tooling flaws, and fake-software malware lures.",
    "themes": [
     {
-     "title": "Vendor breaches expose customer credentials",
-     "summary": "Foxit confirms an Admin Console breach in which attackers accessed integration credentials, and Huntress reports 237 malicious logins. The emergency patch does not revoke exposed secrets. Zapier disclosed a breach spanning nearly four months that may expose API keys and tokens. Zoho customer data was exfiltrated in a social engineering attack.",
+     "title": "Vendor breaches expose credentials and customer data",
+     "summary": "Foxit confirmed an Admin Console breach, and Huntress counted 237 malicious logins; the emergency patch does not revoke exposed secrets. Zapier disclosed a nearly four-month breach that may expose API keys and tokens. Zoho customer data was exfiltrated via social engineering, and Notion disabled PDF imports during an undisclosed incident.",
      "posts": [
       "2138894043715096581",
       "2138900531460591630",
-      "2138847693740937480"
+      "2138847693740937480",
+      "2139002459456737683"
      ],
      "cves": [],
      "level": "orange",
      "sources": 2
     },
     {
-     "title": "AI agent and supply chain security incidents",
-     "summary": "Two unpatched ByteDance UI-TARS flaws let attackers read and modify files outside permitted directories, exposing credentials; switching to stdio does not mitigate them. ProjectDiscovery says its AI agents pushed credential-stealing code into Nuclei templates. Anthropic admits sharing Claude chat titles with a fraud detection firm for 2.5 years.",
+     "title": "Unpatched AI agent flaws and poisoned scanner templates",
+     "summary": "Two unpatched flaws in ByteDance's UI-TARS AI agent let attackers read and modify files outside permitted directories, exposing credentials; switching to stdio does not mitigate them. Separately, ProjectDiscovery's AI agents pushed credential-stealing code into the widely used Nuclei scanner's templates, a supply-chain incident.",
      "posts": [
       "2138996373458649116",
-      "2138958843782803747",
-      "2138947076327133487"
+      "2138958843782803747"
      ],
      "cves": [],
      "level": "orange",
      "sources": 1
     },
     {
-     "title": "Actively exploited flaws in HaloPSA and vCenter",
-     "summary": "CISA orders federal agencies to patch HaloPSA by January 3 as attackers actively exploit the critical 9.3-rated Halo2Shell flaw. Halo urges self-hosted customers to take affected instances offline and patch. A third VMware vCenter flaw was flagged as exploited within two months.",
+     "title": "Actively exploited HaloPSA and vCenter flaws",
+     "summary": "CISA ordered federal agencies to patch HaloPSA by January 3 as attackers actively exploit Halo2Shell, a critical 9.3-rated flaw. Halo urges self-hosted customers to take instances offline and patch. A third VMware vCenter flaw was also flagged as exploited in two months.",
      "posts": [
       "2138875135268712456",
       "2138968488651772404"
@@ -11954,45 +11875,57 @@
      "sources": 2
     },
     {
-     "title": "Fake software installers spread malware",
-     "summary": "Unit42 reports a fake PDF converter site delivering malware through HTA files, persisting via two SYSTEM scheduled tasks. Separately, Unit42 describes fake software portals using signed installers to sideload a trojanized Electron app tied to SnappyClient. SANS ISC reports another impersonation site distributing malware.",
+     "title": "d0wnp0ur iOS exploit kit steals Safari sessions",
+     "summary": "Two news sources report d0wnp0ur, described as the first known iOS 27 exploit kit, is being tested on real iPhone users. Visiting a compromised website can trigger it without downloads or extra clicks. Its goal is stealing Safari cookies to hijack accounts.",
+     "posts": [
+      "2139178535935943123",
+      "2138991936883011991"
+     ],
+     "cves": [],
+     "level": "green",
+     "sources": 2
+    },
+    {
+     "title": "Fake software sites and RAT campaigns spread malware",
+     "summary": "A fake PDF converter site uses HTA files to deploy an unsigned SysCore agent persisting via two SYSTEM scheduled tasks. The ISC diary reports another site impersonating a legitimate software company. Unit42 reports the Digger RAT via legitimate RMM clients and Chis, a Go C2 framework using ClickFix phishing.",
      "posts": [
       "2139053045824508205",
-      "2138767926178017346",
-      "2138866651336724775"
+      "2138866651336724775",
+      "2139152446337261987",
+      "2139098853143871670"
      ],
      "cves": [],
      "level": "green",
      "sources": 2
     }
    ],
-   "based_on": 22,
-   "at": "2027-01-01T21:16:36Z",
+   "based_on": 21,
+   "at": "2027-01-02T02:37:49Z",
    "model": "claude-haiku-5-5"
   }
  },
  "brief": {
-  "key": "v3|2027-01-01|CVE-2026-142748,CVE-2020-15175,CVE-2026-125615,CVE-2025-29927,CVE-2022-0342,CVE-2026-123903",
+  "key": "v3|2027-01-02|CVE-2026-142748,CVE-2020-15175,CVE-2026-125615,CVE-2025-29927,CVE-2022-0342,CVE-2026-123903",
   "points": [
    {
     "title": "Microsoft .NET Framework code injection flaw",
-    "why": "Confirmed exploited and used in ransomware campaigns, with exploitation near-certain within 30 days.",
+    "why": "Confirmed exploited and used in ransomware campaigns; exploitation within 30 days is near-certain.",
     "ref": "CVE-2026-142748",
     "find": "CVE-2026-142748",
     "level": "red"
    },
    {
-    "title": "Zyxel multiple firewalls improper authentication flaw",
-    "why": "Confirmed exploited in the wild, with exploitation virtually certain within 30 days; rated critical.",
+    "title": "Zyxel firewall improper authentication flaw",
+    "why": "Confirmed exploited in the wild on edge firewalls; critical severity, with exploitation in 30 days near-certain.",
     "ref": "CVE-2022-0342",
     "find": "CVE-2022-0342",
     "level": "red"
    },
    {
-    "title": "VMware vCenter Server authentication flaw",
-    "why": "Confirmed exploited and rated critical, with a high chance of exploitation within 30 days.",
-    "ref": "CVE-2026-123903",
-    "find": "CVE-2026-123903",
+    "title": "Vercel Next.js improper authorization flaw",
+    "why": "Confirmed exploited in the wild; critical severity, with exploitation within 30 days near-certain.",
+    "ref": "CVE-2025-29927",
+    "find": "CVE-2025-29927",
     "level": "red"
    }
   ],
