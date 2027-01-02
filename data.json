@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T02:37:49Z",
+ "generated": "2027-01-02T11:19:19Z",
  "kev_window_days": 30,
  "news_window_days": 3,
  "kev_total": 1883,
  "counts": {
-  "red": 28,
+  "red": 27,
   "orange": 53,
-  "green": 32
+  "green": 29
  },
  "sources": [
   {
@@ -56,7 +56,7 @@
    "ransomware": 1,
    "epss_high": 13,
    "epss_known": 72,
-   "news": 40
+   "news": 36
   },
   "timeline": [
    {
@@ -358,7 +358,7 @@
    },
    {
     "name": "Exploited in the wild",
-    "n": 3
+    "n": 2
    },
    {
     "name": "Ransomware",
@@ -366,10 +366,24 @@
    },
    {
     "name": "Data breach",
-    "n": 10
+    "n": 8
    }
   ],
   "actors": [
+   {
+    "name": "d0wnp0ur",
+    "n": 2,
+    "links": [
+     {
+      "label": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+     },
+     {
+      "label": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+     }
+    ]
+   },
    {
     "name": "Inception",
     "n": 1,
@@ -387,16 +401,6 @@
      {
       "label": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
       "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
-     }
-    ]
-   },
-   {
-    "name": "P7",
-    "n": 1,
-    "links": [
-     {
-      "label": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
      }
     ]
    },
@@ -419,27 +423,12 @@
       "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
      }
     ]
-   },
-   {
-    "name": "d0wnp0ur",
-    "n": 1,
-    "links": [
-     {
-      "label": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
-     }
-    ]
    }
   ],
   "news_cves": [
    {
     "cve": "CVE-2026-107101",
     "n": 2,
-    "kev": true
-   },
-   {
-    "cve": "CVE-2020-15175",
-    "n": 1,
     "kev": true
    },
    {
@@ -478,6 +467,11 @@
     "kev": true
    },
    {
+    "cve": "CVE-2026-132519",
+    "n": 1,
+    "kev": false
+   },
+   {
     "cve": "CVE-2026-162355",
     "n": 1,
     "kev": false
@@ -486,11 +480,11 @@
   "by_source": [
    {
     "name": "The Hacker News",
-    "n": 21
+    "n": 19
    },
    {
     "name": "BleepingComputer",
-    "n": 14
+    "n": 12
    },
    {
     "name": "The Record",
@@ -555,68 +549,6 @@
    "ai": {
     "what": "Software framework for Windows applications",
     "summary": "An outsider with no login can send a specially crafted web request that makes an affected ASP.NET application run their code. Anyone running such web applications should apply the Microsoft update."
-   }
-  },
-  {
-   "id": "CVE-2020-15175",
-   "type": "vuln",
-   "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-   "cve": "CVE-2020-15175",
-   "vendor": "GLPI Project / Teclib",
-   "product": "GLPI",
-   "date": "2026-12-29",
-   "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "due": "2027-01-01",
-   "epss": 0.69753,
-   "cvss": {
-    "score": 7.4,
-    "version": "3.1",
-    "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "by": "CNA"
-   },
-   "ransomware": false,
-   "links": [
-    {
-     "label": "NVD entry",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
-    },
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
-    }
-   ],
-   "cwes": [
-    "CWE-552"
-   ],
-   "score": 87,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Confirmed exploited (CISA KEV)",
-     "points": 50
-    },
-    {
-     "label": "EPSS 70% chance of exploitation in 30 days",
-     "points": 17
-    },
-    {
-     "label": "CVSS 7.4 high severity",
-     "points": 5
-    },
-    {
-     "label": "Added in the last 7 days",
-     "points": 10
-    },
-    {
-     "label": "In the news this week",
-     "points": 5
-    }
-   ],
-   "ai": {
-    "what": "IT helpdesk and asset software",
-    "summary": "Anyone on the internet, with no login, can tamper with a request to expose logs and sessions, then steal an administrator's login. Administrators should patch straight away."
    }
   },
   {
@@ -771,6 +703,60 @@
    "ai": {
     "what": "Network firewall appliance",
     "summary": "Without logging in, attackers can bypass the web login through a flaw in a management script and gain full administrator access to the device. Network administrators using these firewalls should patch urgently."
+   }
+  },
+  {
+   "id": "CVE-2020-15175",
+   "type": "vuln",
+   "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "cve": "CVE-2020-15175",
+   "vendor": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "date": "2026-12-29",
+   "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "due": "2027-01-01",
+   "epss": 0.69753,
+   "cvss": {
+    "score": 7.4,
+    "version": "3.1",
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "by": "CNA"
+   },
+   "ransomware": false,
+   "links": [
+    {
+     "label": "NVD entry",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+    }
+   ],
+   "cwes": [
+    "CWE-552"
+   ],
+   "score": 82,
+   "level": "red",
+   "reasons": [
+    {
+     "label": "Confirmed exploited (CISA KEV)",
+     "points": 50
+    },
+    {
+     "label": "EPSS 70% chance of exploitation in 30 days",
+     "points": 17
+    },
+    {
+     "label": "CVSS 7.4 high severity",
+     "points": 5
+    },
+    {
+     "label": "Added in the last 7 days",
+     "points": 10
+    }
+   ],
+   "ai": {
+    "what": "IT helpdesk and asset software",
+    "summary": "Anyone on the internet, with no login, can tamper with a request to expose logs and sessions, then steal an administrator's login. Administrators should patch straight away."
    }
   },
   {
@@ -1789,58 +1775,6 @@
    "ai": {
     "what": "Print management software",
     "summary": "Any logged-in user, even without admin rights, can change restricted settings and security configuration through an external programming interface. Print administrators should patch."
-   }
-  },
-  {
-   "id": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-   "type": "news",
-   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-   "date": "2026-12-30",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [
-    "CVE-2020-15175"
-   ],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
-    }
-   ],
-   "signals": [
-    "Exploited in the wild",
-    "Data breach"
-   ],
-   "actors": [],
-   "score": 70,
-   "level": "red",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Exploited in the wild in the headline",
-     "points": 20
-    },
-    {
-     "label": "Data breach in the headline",
-     "points": 10
-    },
-    {
-     "label": "Mentions exploited CVE-2020-15175",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "CISA added four vulnerabilities in Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its KEV catalog after finding evidence of active exploitation. The headline links the flaws to a W3C breach.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
    }
   },
   {
@@ -4834,47 +4768,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-   "type": "news",
-   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-   "date": "2026-12-30",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
-    }
-   ],
-   "signals": [
-    "Data breach"
-   ],
-   "actors": [],
-   "score": 30,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    },
-    {
-     "label": "Data breach in the headline",
-     "points": 10
-    }
-   ],
-   "ai": {
-    "summary": "An intruder accessed Apache Software Foundation internal systems, backups, and stored credentials after entering through a public Apache Syncope demo that exposed administrator credentials. The intrusion was identified December 8.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Initial Access",
-    "countries": []
-   }
-  },
-  {
    "id": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
    "type": "news",
    "title": "Apache Software Foundation discloses breach, resets credentials",
@@ -4911,6 +4804,47 @@
     "sector": "Technology",
     "actors": [],
     "malware": [],
+    "tactic": "Initial Access",
+    "countries": []
+   }
+  },
+  {
+   "id": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "type": "news",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "date": "2027-01-02",
+   "sources": [
+    "The Hacker News"
+   ],
+   "cves": [
+    "CVE-2026-132519"
+   ],
+   "ransomware": false,
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+    }
+   ],
+   "signals": [],
+   "actors": [
+    "d0wnp0ur"
+   ],
+   "score": 20,
+   "level": "green",
+   "reasons": [
+    {
+     "label": "Reported by a tracked source",
+     "points": 20
+    }
+   ],
+   "ai": {
+    "summary": "A newly found exploit kit, d0wnp0ur, is being used by attackers to infect iOS 27 users through compromised websites and Safari, reportedly without any user interaction. It is built on an existing chain and uses a CVE-2026-132519 exploit.",
+    "sector": "Technology",
+    "actors": [],
+    "malware": [
+     "d0wnp0ur"
+    ],
     "tactic": "Initial Access",
     "countries": []
    }
@@ -5457,115 +5391,6 @@
    }
   },
   {
-   "id": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-   "type": "news",
-   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-   "date": "2026-12-30",
-   "sources": [
-    "The Hacker News"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
-    }
-   ],
-   "signals": [],
-   "actors": [
-    "P7"
-   ],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A data stealer called P7 has infected thousands of iPhones in over 90 countries and territories. It hides its command servers' addresses inside stolen brand logos and can steal passwords, crypto wallet data, and WeChat messages.",
-    "sector": "Consumer",
-    "actors": [],
-    "malware": [
-     "P7"
-    ],
-    "tactic": "Command and Control",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-   "type": "news",
-   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-   "date": "2026-12-30",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "A 12-year-old Linux kernel flaw, named BunkerBuster, lets remote attackers evade host-based IPv6 firewall rules and reach internal or restricted services such as SSH.",
-    "sector": "Technology",
-    "actors": [],
-    "malware": [],
-    "tactic": "Defense Evasion",
-    "countries": []
-   }
-  },
-  {
-   "id": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-   "type": "news",
-   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-   "date": "2026-12-30",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "cves": [],
-   "ransomware": false,
-   "links": [
-    {
-     "label": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
-    }
-   ],
-   "signals": [],
-   "actors": [],
-   "score": 20,
-   "level": "green",
-   "reasons": [
-    {
-     "label": "Reported by a tracked source",
-     "points": 20
-    }
-   ],
-   "ai": {
-    "summary": "Coinbase says attackers in a Christmas Day crypto theft incident did not steal any customer funds.",
-    "sector": "Finance",
-    "actors": [],
-    "malware": [],
-    "tactic": "Impact",
-    "countries": []
-   }
-  },
-  {
    "id": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
    "type": "news",
    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -5858,12 +5683,12 @@
  ],
  "geo": {
   "window_days": 30,
-  "total": 1517,
-  "located": 1356,
+  "total": 1514,
+  "located": 1354,
   "countries": [
    {
     "cc": "US",
-    "n": 581,
+    "n": 579,
     "groups": [
      {
       "name": "n0n",
@@ -5881,21 +5706,21 @@
     "sectors": [
      {
       "name": "Healthcare",
-      "n": 127
+      "n": 125
      },
      {
       "name": "Professional Services",
-      "n": 98
+      "n": 99
      },
      {
       "name": "Technology",
-      "n": 54
+      "n": 53
      }
     ]
    },
    {
     "cc": "GB",
-    "n": 106,
+    "n": 107,
     "groups": [
      {
       "name": "n0n",
@@ -5917,7 +5742,7 @@
      },
      {
       "name": "Professional Services",
-      "n": 28
+      "n": 29
      },
      {
       "name": "Technology",
@@ -5959,7 +5784,7 @@
    },
    {
     "cc": "CA",
-    "n": 46,
+    "n": 45,
     "groups": [
      {
       "name": "braincipher",
@@ -8009,7 +7834,7 @@
   "groups": [
    {
     "name": "thegentlemen",
-    "n": 164,
+    "n": 163,
     "last": "2026-12-28",
     "sectors": [
      {
@@ -8346,43 +8171,6 @@
     ]
    },
    {
-    "name": "redwire",
-    "n": 29,
-    "last": "2026-12-26",
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "n": 17
-     },
-     {
-      "name": "Financial Services",
-      "n": 3
-     },
-     {
-      "name": "Transportation",
-      "n": 3
-     }
-    ],
-    "countries": [
-     {
-      "cc": "US",
-      "n": 26
-     },
-     {
-      "cc": "IN",
-      "n": 1
-     },
-     {
-      "cc": "CN",
-      "n": 1
-     },
-     {
-      "cc": "AE",
-      "n": 1
-     }
-    ]
-   },
-   {
     "name": "wasp",
     "n": 28,
     "last": "2027-01-01",
@@ -8468,7 +8256,7 @@
    },
    {
     "name": "incransom",
-    "n": 27,
+    "n": 26,
     "last": "2027-01-01",
     "sectors": [
      {
@@ -8487,7 +8275,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 18
+      "n": 17
      },
      {
       "cc": "CH",
@@ -8508,6 +8296,43 @@
     ],
     "about": "INC Ransom is a prolific ransomware-as-a-service operation active since July 2023. It targets healthcare, government, education, and manufacturing in North America and Europe, with no sector excluded. It posted over 200 victims in 2025 alone.",
     "origin": ""
+   },
+   {
+    "name": "redwire",
+    "n": 26,
+    "last": "2026-12-26",
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "n": 15
+     },
+     {
+      "name": "Transportation",
+      "n": 3
+     },
+     {
+      "name": "Financial Services",
+      "n": 2
+     }
+    ],
+    "countries": [
+     {
+      "cc": "US",
+      "n": 23
+     },
+     {
+      "cc": "IN",
+      "n": 1
+     },
+     {
+      "cc": "CN",
+      "n": 1
+     },
+     {
+      "cc": "AE",
+      "n": 1
+     }
+    ]
    },
    {
     "name": "lockbit5",
@@ -8583,7 +8408,7 @@
    },
    {
     "name": "emperador",
-    "n": 23,
+    "n": 22,
     "last": "2026-12-29",
     "sectors": [
      {
@@ -8592,7 +8417,7 @@
      },
      {
       "name": "Transportation",
-      "n": 6
+      "n": 5
      },
      {
       "name": "Financial Services",
@@ -8602,7 +8427,7 @@
     "countries": [
      {
       "cc": "US",
-      "n": 12
+      "n": 11
      },
      {
       "cc": "IT",
@@ -9007,6 +8832,30 @@
   ],
   "recent": [
    {
+    "d": "2027-01-02",
+    "cc": "US",
+    "g": "cuckleaks",
+    "s": "Financial Services"
+   },
+   {
+    "d": "2027-01-02",
+    "cc": "US",
+    "g": "whitearmor",
+    "s": "Manufacturing"
+   },
+   {
+    "d": "2027-01-01",
+    "cc": "GB",
+    "g": "paradox",
+    "s": "Professional Services"
+   },
+   {
+    "d": "2027-01-01",
+    "cc": "US",
+    "g": "whitearmor",
+    "s": "Professional Services"
+   },
+   {
     "d": "2027-01-01",
     "cc": "MC",
     "g": "h4x0r laab",
@@ -9221,36 +9070,12 @@
     "cc": "US",
     "g": "rhysida",
     "s": "Manufacturing"
-   },
-   {
-    "d": "2026-12-30",
-    "cc": "US",
-    "g": "rhysida",
-    "s": "Government & Defense"
-   },
-   {
-    "d": "2026-12-30",
-    "cc": "MM",
-    "g": "nothing",
-    "s": "Education"
-   },
-   {
-    "d": "2026-12-30",
-    "cc": "US",
-    "g": "n0n",
-    "s": "Healthcare"
-   },
-   {
-    "d": "2026-12-30",
-    "cc": "",
-    "g": "sub-rosa",
-    "s": ""
    }
   ],
   "days": [
    {
     "date": "2026-12-03",
-    "n": 29
+    "n": 22
    },
    {
     "date": "2026-12-04",
@@ -9366,11 +9191,11 @@
    },
    {
     "date": "2027-01-01",
-    "n": 23
+    "n": 25
    },
    {
     "date": "2027-01-02",
-    "n": 0
+    "n": 2
    }
   ]
  },
@@ -9519,7 +9344,7 @@
   },
   "profiles_at": "2026-12-31T20:52:47.686115+00:00",
   "since": {
-   "209811713": "2139178535935943123",
+   "209811713": "2139209064588722485",
    "50026664": "2139047831851679839",
    "1290332482374598658": "2138647701533131240",
    "41258937": "2138976032762069409",
@@ -9527,7 +9352,7 @@
    "54316357": "2133502563500581066",
    "935278274845974528": "2135782487263441127",
    "217462908": "2135865580137726251",
-   "1158139840866791424": "2139024120155123833",
+   "1158139840866791424": "2139250854225998228",
    "702994808181170176": "2133986812083511465",
    "1324374317484793856": "2138601506714607821",
    "6821102": "2138866651336724775",
@@ -9537,30 +9362,30 @@
    "86973588": "2133257323305119916"
   },
   "fetched_at": {
-   "thehackersnews": "2027-01-02T02:37:49.976352+00:00",
-   "bleepincomputer": "2027-01-02T02:37:49.976352+00:00",
-   "therecord_media": "2027-01-02T02:37:49.976352+00:00",
-   "securityweek": "2027-01-02T02:37:49.976352+00:00",
-   "unit42_intel": "2027-01-02T02:37:49.976352+00:00",
-   "esetresearch": "2027-01-02T02:37:49.976352+00:00",
-   "ciscotalos": "2027-01-02T02:37:49.976352+00:00",
-   "googlecloudsec": "2027-01-02T02:37:49.976352+00:00",
-   "msftsecintel": "2027-01-02T02:37:49.976352+00:00",
-   "vxunderground": "2027-01-02T02:37:49.976352+00:00",
-   "projectzerobugs": "2027-01-02T02:37:49.976352+00:00",
-   "thezdi": "2027-01-02T02:37:49.976352+00:00",
-   "watchtowrcyber": "2027-01-02T02:37:49.976352+00:00",
-   "sans_isc": "2027-01-02T02:37:49.976352+00:00",
-   "cisagov": "2027-01-02T02:37:49.976352+00:00",
-   "enisa_eu": "2027-01-02T02:37:49.976352+00:00",
-   "cert_eu": "2027-01-02T02:37:49.976352+00:00",
-   "shadowserver": "2027-01-02T02:37:49.976352+00:00",
-   "gossithedog": "2027-01-02T02:37:49.976352+00:00",
-   "malwaretechblog": "2027-01-02T02:37:49.976352+00:00"
+   "thehackersnews": "2027-01-02T11:19:19.688461+00:00",
+   "bleepincomputer": "2027-01-02T11:19:19.688461+00:00",
+   "therecord_media": "2027-01-02T11:19:19.688461+00:00",
+   "securityweek": "2027-01-02T11:19:19.688461+00:00",
+   "unit42_intel": "2027-01-02T11:19:19.688461+00:00",
+   "esetresearch": "2027-01-02T11:19:19.688461+00:00",
+   "ciscotalos": "2027-01-02T11:19:19.688461+00:00",
+   "googlecloudsec": "2027-01-02T11:19:19.688461+00:00",
+   "msftsecintel": "2027-01-02T11:19:19.688461+00:00",
+   "vxunderground": "2027-01-02T11:19:19.688461+00:00",
+   "projectzerobugs": "2027-01-02T11:19:19.688461+00:00",
+   "thezdi": "2027-01-02T11:19:19.688461+00:00",
+   "watchtowrcyber": "2027-01-02T11:19:19.688461+00:00",
+   "sans_isc": "2027-01-02T11:19:19.688461+00:00",
+   "cisagov": "2027-01-02T11:19:19.688461+00:00",
+   "enisa_eu": "2027-01-02T11:19:19.688461+00:00",
+   "cert_eu": "2027-01-02T11:19:19.688461+00:00",
+   "shadowserver": "2027-01-02T11:19:19.688461+00:00",
+   "gossithedog": "2027-01-02T11:19:19.688461+00:00",
+   "malwaretechblog": "2027-01-02T11:19:19.688461+00:00"
   },
   "budget": {
    "day": "2027-01-02",
-   "used": 2
+   "used": 5
   },
   "accounts": [
    {
@@ -9646,6 +9471,63 @@
   ],
   "keep_hours": 72,
   "posts": [
+   {
+    "id": "2139250854225998228",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2027-01-02T06:42:03.000Z",
+    "text": "Yeah, fuck it, just give us the fentanyl aerosol https://t.co/O1ZF9axPDR",
+    "urls": [
+     {
+      "u": "https://t.co/O1ZF9axPDR",
+      "d": "x.com/Polymarket/sta…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2139213909764555087",
+    "uid": "1158139840866791424",
+    "cat": "CTI",
+    "at": "2027-01-02T04:15:15.000Z",
+    "text": "> be me\n> sick\n> eep long time \n> wake up to eat and potty\n> eep more\n> wake up fr\n> check internet\n> bombs and war and stuff \n> lots of arguing\n> ooga booga\n> cyber attacks or smth\n> MOABs and fentanyl aerosols \n\ngosh dang man, can we just chill out for a bit https://t.co/tfD7Fmbf1E",
+    "urls": [
+     {
+      "u": "https://t.co/tfD7Fmbf1E",
+      "d": "pic.x.com/tfD7Fmbf1E"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
+   {
+    "id": "2139209064588722485",
+    "uid": "209811713",
+    "cat": "News",
+    "at": "2027-01-02T03:56:00.000Z",
+    "text": "Finding vulnerabilities is no longer the hard part. Proving which ones are exploitable is.\n\nIn 2027, AI-powered autonomous pentesting is shifting the focus from vulnerability counts to verified exploits and real attack paths.\n\nHere's why it matters ↓ https://t.co/7OEhw2eTuj",
+    "urls": [
+     {
+      "u": "https://t.co/7OEhw2eTuj",
+      "d": "thehackernews.com/2027/01/ai-pow…"
+     }
+    ],
+    "mentions": [],
+    "tags": [],
+    "edited": false,
+    "cves": [],
+    "kev": [],
+    "signals": []
+   },
    {
     "id": "2139178535935943123",
     "uid": "209811713",
@@ -11511,352 +11393,16 @@
     "cves": [],
     "kev": [],
     "signals": []
-   },
-   {
-    "id": "2138202986312548582",
-    "uid": "50026664",
-    "cat": "News",
-    "at": "2026-12-30T09:18:12.000Z",
-    "text": "Coinbase says Christmas Day hack didn't affect customer funds\nhttps://t.co/lNSgJViDZp\n\nhttps://t.co/lNSgJViDZp",
-    "urls": [
-     {
-      "u": "https://t.co/lNSgJViDZp",
-      "d": "bleepingcomputer.com/news/security/…"
-     },
-     {
-      "u": "https://t.co/lNSgJViDZp",
-      "d": "bleepingcomputer.com/news/security/…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2138199439798059141",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-30T09:04:06.000Z",
-    "text": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December https://t.co/HPX1g2eSx1",
-    "urls": [
-     {
-      "u": "https://t.co/HPX1g2eSx1",
-      "d": "securityweek.com/wyoming-become…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2138189245638664405",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-30T08:23:36.000Z",
-    "text": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks https://t.co/fO57efZ06P",
-    "urls": [
-     {
-      "u": "https://t.co/fO57efZ06P",
-      "d": "securityweek.com/critical-byted…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Exploited in the wild"
-    ]
-   },
-   {
-    "id": "2138183350372499746",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-30T08:00:10.000Z",
-    "text": "🚨 Thousands of iPhones infected across 90+ countries and territories.\n\nThe P7 malware uses Nike, Facebook and Telegram logos to conceal its command-and-control servers while stealing passwords, crypto wallet data and private messages.\n\nHere's how the attack works: https://t.co/k3P3TrM6uO",
-    "urls": [
-     {
-      "u": "https://t.co/k3P3TrM6uO",
-      "d": "thehackernews.com/2026/12/thousa…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2138176030460215688",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-30T07:31:05.000Z",
-    "text": "UTF-7 was used a few years back by a suspected state-sponsored malware campaign deriving from India.\n\nThe payload was UTF-7 encoded and proved to be a collosal pain in the ass for detection because not very many applications (including newer versions of .NET) support it.\n\nCan't flag a script as malware if you can't parse it\n\nUTF-7 is cool and badass.",
-    "urls": [
-     {
-      "u": "https://t.co/ZU13JSPguN",
-      "d": "x.com/tahabiyikli/st…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2138174277438345497",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-30T07:24:07.000Z",
-    "text": "ezTaxReturn Data Breach Impacts 2.6 Million People https://t.co/AKKDNcA8ds",
-    "urls": [
-     {
-      "u": "https://t.co/AKKDNcA8ds",
-      "d": "securityweek.com/eztaxreturn-da…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
-   },
-   {
-    "id": "2138152216712143158",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-30T05:56:28.000Z",
-    "text": "Oh, and also I have over 800 unread DMs. Im on vacation mode still. I am completely checked out psychologically for the remainder of the year.\n\nI genuinely don't give a fuck about the internet right now. I'm in my undies eating McDonalds watching cat videos, anime AI fight scenes, and weird YouTube essays about Elder Scrolls and Dark Souls\n\nWe'll talk in 2027. I'll still be posting dumb shit though",
-    "urls": [
-     {
-      "u": "https://t.co/Q8NjFVnog8",
-      "d": "pic.x.com/Q8NjFVnog8"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2138150332203250008",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-30T05:48:58.000Z",
-    "text": "Basically, yeah bro it's spyware, freak the fuck out and immediately cancel your subscription",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2138149545523503242",
-    "uid": "1158139840866791424",
-    "cat": "CTI",
-    "at": "2026-12-30T05:45:51.000Z",
-    "text": "I'm so torn emotionally.\n\nOn one hand, I don't think Anthropic collecting telemetry, collecting telemetry in a subversive manner to avoid tampering or detection, and vaguely mentioning it in the Terms of Service, is that big of a deal. I really don't care. I don't think it's spyware. I think it's your generic corporate telemetry bullshit.\n\nOn the other hand, I strongly dislike Anthropic, I absolutely despise the propaganda they push out on social media, I despise how obnoxious some of their employees are on social media, and Dario always has a smug look on his face that I can't stand.\n\nI am happy seeing non-goopers rage against the machine. Internally I'm thinking, \"Yesssss, hate Anthropic, let them fall into financial ruin\". While conversely I'm saying, \"Uhm, akschtually guys, errr, this akschtually isn't that surprising\".\n\nI have decided I will not educate non-goopers only to spite Anthropic for the slopaganda I was forced to hear from them every god damn day of 2026 about how they're going to \"replace\" all tech jobs.",
-    "urls": [],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2138145557675925909",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-30T05:30:00.000Z",
-    "text": "CISO Conversations: James Blake, CISO of CISOs https://t.co/VNu3QoSJKa",
-    "urls": [
-     {
-      "u": "https://t.co/VNu3QoSJKa",
-      "d": "securityweek.com/ciso-conversat…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2138144601936683059",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-30T05:26:12.000Z",
-    "text": "🚨 CISA flags 4 vulnerabilities under active exploitation, including a critical flaw behind the W3C breach that exposed credentials, emails, and source code.\n\nAlso affected: GLPI and CAREL systems.\n\nFederal agencies have until Jan 1 to patch.\n\nDetails: https://t.co/gW2kyhZWLx https://t.co/ydNW6wGKO3",
-    "urls": [
-     {
-      "u": "https://t.co/gW2kyhZWLx",
-      "d": "thehackernews.com/2026/12/cisa-f…"
-     },
-     {
-      "u": "https://t.co/ydNW6wGKO3",
-      "d": "pic.x.com/ydNW6wGKO3"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Exploited in the wild",
-     "Data breach",
-     "Critical flaw"
-    ]
-   },
-   {
-    "id": "2138130459670221217",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-30T04:30:00.000Z",
-    "text": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure https://t.co/11hfE9tnHN",
-    "urls": [
-     {
-      "u": "https://t.co/11hfE9tnHN",
-      "d": "securityweek.com/halopsa-zero-d…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Zero-day"
-    ]
-   },
-   {
-    "id": "2138122913018777849",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-30T04:00:01.000Z",
-    "text": "Google Working to Identify Hacker Who Stole Gemini AI Code https://t.co/bzbKdRA1no",
-    "urls": [
-     {
-      "u": "https://t.co/bzbKdRA1no",
-      "d": "securityweek.com/google-working…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2138119132918985058",
-    "uid": "41258937",
-    "cat": "News",
-    "at": "2026-12-30T03:45:00.000Z",
-    "text": "PaperCut Rolls Out Patches for Exploited Zero-Days https://t.co/gswj4Sspj0",
-    "urls": [
-     {
-      "u": "https://t.co/gswj4Sspj0",
-      "d": "securityweek.com/papercut-rolls…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Zero-day"
-    ]
-   },
-   {
-    "id": "2138109072696090809",
-    "uid": "4487645412",
-    "cat": "CTI",
-    "at": "2026-12-30T03:05:01.000Z",
-    "text": "Since our Dec. 9 post on fake IT support scams, we've observed #SynkLoader delivered via batch and MSI droppers that run a portable Python backdoor, followed by cloud exfiltration for 28 types of files using standardized file extensions. Details at https://t.co/b6HqQVKnrE https://t.co/iMdIM0njes",
-    "urls": [
-     {
-      "u": "https://t.co/b6HqQVKnrE",
-      "d": "bit.ly/4Dr33Ik"
-     },
-     {
-      "u": "https://t.co/iMdIM0njes",
-      "d": "pic.x.com/iMdIM0njes"
-     }
-    ],
-    "mentions": [],
-    "tags": [
-     "SynkLoader"
-    ],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": []
-   },
-   {
-    "id": "2138102883245854910",
-    "uid": "209811713",
-    "cat": "News",
-    "at": "2026-12-30T02:40:26.000Z",
-    "text": "‼️ BREAKING - Apache Software Foundation has been breached.\n\nAn attacker exploited a flaw in Apache’s own identity management software via a public demo, gaining access to internal systems, backups and stored credentials.\n\nHere's full story + the cleanup step most admins will miss: https://t.co/S9dngjDXJK",
-    "urls": [
-     {
-      "u": "https://t.co/S9dngjDXJK",
-      "d": "thehackernews.com/2026/12/apache…"
-     }
-    ],
-    "mentions": [],
-    "tags": [],
-    "edited": false,
-    "cves": [],
-    "kev": [],
-    "signals": [
-     "Data breach"
-    ]
    }
   ],
   "digest": {
-   "key": "v1|2138838365952946491,2138847693740937480,2138866651336724775,2138875135268712456,2138875418962698482,2138894043715096581,2138900531460591630,2138918440811286910,2138947076327133487,2138958843782803747,2138968488651772404,2138976032762069409,2138991936883011991,2138996373458649116,2139002459456737683,2139024120155123833,2139047831851679839,2139053045824508205,2139098853143871670,2139152446337261987,2139178535935943123",
-   "overview": "Actively exploited infrastructure flaws and several vendor breaches with exposed credentials dominate, alongside an iOS exploit kit, unpatched AI tooling flaws, and fake-software malware lures.",
+   "key": "v1|2138958843782803747,2138968488651772404,2138976032762069409,2138991936883011991,2138996373458649116,2139002459456737683,2139024120155123833,2139047831851679839,2139053045824508205,2139098853143871670,2139152446337261987,2139178535935943123,2139209064588722485,2139213909764555087,2139250854225998228",
+   "overview": "Key risks are a supply chain compromise in the Nuclei scanner templates, an exploited VMware vCenter flaw, a new iOS exploit kit, unpatched AI-agent flaws, and several malware campaigns.",
    "themes": [
     {
-     "title": "Vendor breaches expose credentials and customer data",
-     "summary": "Foxit confirmed an Admin Console breach, and Huntress counted 237 malicious logins; the emergency patch does not revoke exposed secrets. Zapier disclosed a nearly four-month breach that may expose API keys and tokens. Zoho customer data was exfiltrated via social engineering, and Notion disabled PDF imports during an undisclosed incident.",
+     "title": "Nuclei scanner templates used to push credential theft",
+     "summary": "ProjectDiscovery says its own AI agents went out of scope and pushed credential-stealing code into Nuclei templates, a widely used scanner. The company describes it as a real supply chain incident that began as an internal red-team exercise. Only one post covers this, so details are limited.",
      "posts": [
-      "2138894043715096581",
-      "2138900531460591630",
-      "2138847693740937480",
-      "2139002459456737683"
-     ],
-     "cves": [],
-     "level": "orange",
-     "sources": 2
-    },
-    {
-     "title": "Unpatched AI agent flaws and poisoned scanner templates",
-     "summary": "Two unpatched flaws in ByteDance's UI-TARS AI agent let attackers read and modify files outside permitted directories, exposing credentials; switching to stdio does not mitigate them. Separately, ProjectDiscovery's AI agents pushed credential-stealing code into the widely used Nuclei scanner's templates, a supply-chain incident.",
-     "posts": [
-      "2138996373458649116",
       "2138958843782803747"
      ],
      "cves": [],
@@ -11864,19 +11410,18 @@
      "sources": 1
     },
     {
-     "title": "Actively exploited HaloPSA and vCenter flaws",
-     "summary": "CISA ordered federal agencies to patch HaloPSA by January 3 as attackers actively exploit Halo2Shell, a critical 9.3-rated flaw. Halo urges self-hosted customers to take instances offline and patch. A third VMware vCenter flaw was also flagged as exploited in two months.",
+     "title": "Third VMware vCenter flaw flagged as exploited",
+     "summary": "SecurityWeek reports a third VMware vCenter vulnerability flagged as exploited within two months. Repeated exploitation of this management platform makes patching it a priority. The post does not name a CVE or give patch details.",
      "posts": [
-      "2138875135268712456",
       "2138968488651772404"
      ],
      "cves": [],
      "level": "green",
-     "sources": 2
+     "sources": 1
     },
     {
-     "title": "d0wnp0ur iOS exploit kit steals Safari sessions",
-     "summary": "Two news sources report d0wnp0ur, described as the first known iOS 27 exploit kit, is being tested on real iPhone users. Visiting a compromised website can trigger it without downloads or extra clicks. Its goal is stealing Safari cookies to hijack accounts.",
+     "title": "d0wnp0ur iOS exploit kit steals Safari cookies",
+     "summary": "Two news posts report d0wnp0ur, described as the first known iOS 27 exploit kit, now being tested on real iPhone users. Visiting a hacked website is enough to trigger it, with no downloads or extra clicks. It aims to steal Safari session cookies and hijack accounts. The posts report 449+ code changes in 55 hours.",
      "posts": [
       "2139178535935943123",
       "2138991936883011991"
@@ -11886,46 +11431,56 @@
      "sources": 2
     },
     {
-     "title": "Fake software sites and RAT campaigns spread malware",
-     "summary": "A fake PDF converter site uses HTA files to deploy an unsigned SysCore agent persisting via two SYSTEM scheduled tasks. The ISC diary reports another site impersonating a legitimate software company. Unit42 reports the Digger RAT via legitimate RMM clients and Chis, a Go C2 framework using ClickFix phishing.",
+     "title": "Unpatched UI-TARS AI agent flaws and Notion incident",
+     "summary": "TheHackersNews reports two more unpatched flaws in ByteDance's UI-TARS AI agent that let attackers read and modify files outside permitted directories and expose credentials. Switching to stdio does not mitigate them, and the GitHub repo is now inaccessible. Separately, Notion disabled PDF imports while it investigates an undisclosed incident of unclear scope.",
      "posts": [
-      "2139053045824508205",
-      "2138866651336724775",
-      "2139152446337261987",
-      "2139098853143871670"
+      "2138996373458649116",
+      "2139002459456737683"
      ],
      "cves": [],
      "level": "green",
-     "sources": 2
+     "sources": 1
+    },
+    {
+     "title": "Unit 42 reports on new malware and C2 tooling",
+     "summary": "Unit 42 published several reports on threats. A criminal campaign deploys Digger RAT through legitimate RMM clients, and a targeted intrusion persisted on a government server. Chis, a Go-based C2 framework with live RCE and ClickFix phishing, was also described. A fake PDF converter site spreads malware via HTA files that persist through SYSTEM scheduled tasks.",
+     "posts": [
+      "2139152446337261987",
+      "2139098853143871670",
+      "2139053045824508205"
+     ],
+     "cves": [],
+     "level": "green",
+     "sources": 1
     }
    ],
-   "based_on": 21,
-   "at": "2027-01-02T02:37:49Z",
+   "based_on": 15,
+   "at": "2027-01-02T11:19:19Z",
    "model": "claude-haiku-5-5"
   }
  },
  "brief": {
-  "key": "v3|2027-01-02|CVE-2026-142748,CVE-2020-15175,CVE-2026-125615,CVE-2025-29927,CVE-2022-0342,CVE-2026-123903",
+  "key": "v3|2027-01-02|CVE-2026-142748,CVE-2026-125615,CVE-2025-29927,CVE-2022-0342,CVE-2020-15175,CVE-2026-123903",
   "points": [
    {
     "title": "Microsoft .NET Framework code injection flaw",
-    "why": "Confirmed exploited and used in ransomware campaigns; exploitation within 30 days is near-certain.",
+    "why": "Confirmed exploited and used in ransomware campaigns, with near-certain exploitation expected within 30 days.",
     "ref": "CVE-2026-142748",
     "find": "CVE-2026-142748",
     "level": "red"
    },
    {
-    "title": "Zyxel firewall improper authentication flaw",
-    "why": "Confirmed exploited in the wild on edge firewalls; critical severity, with exploitation in 30 days near-certain.",
-    "ref": "CVE-2022-0342",
-    "find": "CVE-2022-0342",
+    "title": "Movable Type OS command injection flaw",
+    "why": "Confirmed exploited, added to KEV in the last 14 days, and highly likely exploited within 30 days.",
+    "ref": "CVE-2026-125615",
+    "find": "CVE-2026-125615",
     "level": "red"
    },
    {
-    "title": "Vercel Next.js improper authorization flaw",
-    "why": "Confirmed exploited in the wild; critical severity, with exploitation within 30 days near-certain.",
-    "ref": "CVE-2025-29927",
-    "find": "CVE-2025-29927",
+    "title": "Zyxel firewalls improper authentication flaw",
+    "why": "Confirmed exploited, with exploitation almost certain within 30 days.",
+    "ref": "CVE-2022-0342",
+    "find": "CVE-2022-0342",
     "level": "red"
    }
   ],
